@@ -1,10 +1,23 @@
 {
   "date": "2026-12-17",
   "checks": {
-    "byte_preserved_scientific_sources_and_reference_files": 120,
+    "byte_preserved_scientific_sources_and_reference_files": 121,
     "python_syntax": "passed",
     "repository_file_limit_mib": 45,
     "single_age_package_tests": {"passed": 5, "failed": 0},
+    "standalone_5ka_snapshot": {
+      "real_input_preparation": "passed",
+      "eligible_tiles": 961,
+      "training_tiles": 865,
+      "validation_tiles": 96,
+      "input_channels": 46,
+      "output_classes": 14,
+      "checkpoint_dependencies": 0,
+      "real_base64_unet_cpu_forward_backward": "passed",
+      "finite_loss": 4.121739864349365,
+      "optimizer_updates_performed": 0,
+      "full_1500_update_fit": "not started"
+    },
     "full_grid_5ka_postprocessing_replay": {
       "passed": true,
       "total_pixels": 149040000,

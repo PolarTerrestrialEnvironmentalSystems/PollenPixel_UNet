@@ -1,5 +1,9 @@
 # Single-age data package
 
+For a **fresh standalone snapshot**, use [snapshot.md](snapshot.md). It requires
+the included 5 ka labels/mask and five shared inputs, with no predecessor weights,
+map or confidence. The table below applies to exact sequential production replay.
+
 The full-grid 5 ka package needs:
 
 | Input | Reason |

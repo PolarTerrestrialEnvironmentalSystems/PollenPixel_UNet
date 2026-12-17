@@ -3,7 +3,8 @@
 Version D palaeo-land-cover reconstruction, with a **5,000 years BP** example.
 This is a new repository assembled from the code used for the December 2026 D
 reconstruction. The historical trainer and scientific adapters are preserved
-byte for byte; the new tools package and relocate a completed single-age run.
+byte for byte. The primary example trains a standalone 5 ka snapshot from fresh
+weights and the modern-map anchor. A separate tool replays the sequential run.
 
 ## Included
 
@@ -18,6 +19,8 @@ byte for byte; the new tools package and relocate a completed single-age run.
   source hashes, corrected observer votes and the frozen export masks.
 - `tools/single_age.py`: export, verify and replay a completed 5 ka production
   runtime with its exact inputs and predecessor weights.
+- `tools/snapshot_5ka.py`: prepare, check and train a fresh D snapshot without
+  any historical checkpoint or predecessor prediction/confidence.
 
 See [methods](docs/methods.md), [data requirements](docs/data.md) and
 [source provenance](provenance/sources.json).
@@ -38,7 +41,26 @@ Record your Python, CUDA and library versions with any new result. Full-grid
 inference uses substantial RAM (the probability cube alone is about 9 GB).
 The production allocation used one A100 and 64 GB host RAM.
 
-## Reproduce 5 ka
+## Train the standalone 5 ka snapshot
+
+Provide the five shared inputs listed in [the snapshot guide](docs/snapshot.md).
+No 4.5 ka files or 5 ka trained checkpoint are needed:
+
+```bash
+python tools/snapshot_5ka.py prepare --historical-inputs /path/to/shared-inputs --suite runs/5ka-snapshot
+python tools/snapshot_5ka.py preflight --suite runs/5ka-snapshot
+python tools/snapshot_5ka.py run --suite runs/5ka-snapshot --device cuda
+```
+
+The run trains the real base-64 D U-Net for 1500 optimizer updates with fresh
+AdamW, modern map in both categorical inputs, and the included corrected 5 ka
+observer votes. It writes the final checkpoint and four map/confidence pairs;
+`gaussian_overlap128` is the primary output. This independent snapshot will
+generally differ from the sequential manuscript map supplied as a reference.
+Preparation and real-input CPU forward/backward passed locally; the prepared
+run is at `runs/5ka-snapshot/` (ignored by Git). The full fit has not been started.
+
+## Replay the original sequential 5 ka run
 
 The 5 ka run is a continuation from **4.5 ka**. Observer labels alone cannot
 reproduce it. Export its completed production runtime on a machine that has all
@@ -91,9 +113,12 @@ archive is separate. Every repository file is below the project's 45 MiB limit.
 
 **Current completeness:** code, 5 ka labels, reference maps and export masks are
 included, and the final export can be replayed locally.
-The input inventory records what is available; exact D predecessor weights and
+The standalone snapshot uses the available shared predictors and modern map
+and does not require the missing sequential checkpoints. The 3.4 GB predictor
+and 34 MB modern map remain outside this Git repository.
+For replay of the original sequential map, exact D predecessor weights and
 confidence and the final D checkpoint must still be transferred from the
-production run. No complete D replay has been claimed. Older 5 ka checkpoints
+production run. No complete sequential D replay has been claimed. Older 5 ka checkpoints
 from other experiments must not be substituted.
 
 Publication still needs an author-selected code license, dataset redistribution

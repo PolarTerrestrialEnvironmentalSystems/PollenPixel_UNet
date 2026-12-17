@@ -1,0 +1,8 @@
+{
+  "age_bp": 5000,
+  "policy": "Raw D prediction == 220, frozen prescribed category; no learned class used",
+  "source_sha256": "ab7fa1ebf028c872a20c2061a82bbf311dbd57b871dce7d866cb04baae153b95",
+  "ice_pixels": 3795861,
+  "learned_class_codes_exclude_220": true,
+  "note": "Recovers the exact effective dynamic OR modern ice applied by archived inference. Does not use final label-assisted ice."
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "plan_sha256": "3bf6b2733ca99ddc0693f0a6a8132fcbd764f1ac14f36d9f318915b8978173e0",
+  "source_sha256": "5632d6cb611bc8d7c6b59684a659bc64d1e4b41c527d7ac7f853246f00b5e96a",
+  "python": "3.12.6",
+  "torch": "2.5.1+cpu",
+  "numpy": "2.5.5",
+  "rasterio": "1.5.2",
+  "checks": [
+    {
+      "id": "D_swept_onehot",
+      "channels": 46,
+      "sample_shape": [
+        46,
+        256,
+        256
+      ],
+      "loss": 4.121739864349365
+    }
+  ],
+  "optimizer_updates": 0
+}

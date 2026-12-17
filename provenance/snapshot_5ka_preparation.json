@@ -1,0 +1,14 @@
+{
+  "adapter_sha256": "3148b774c81dd3afc33430094fc73d9e16b36f4542a345af19c3de5d371fe616",
+  "checkpoint_dependencies": 0,
+  "eligible_tiles": 961,
+  "training_tiles": 865,
+  "validation_tiles": 96,
+  "channels": 46,
+  "classes": 14,
+  "labels": {
+    "eligible_pixels": 44007444,
+    "observed_ice_pixels": 2900141,
+    "raw_ice_votes_on_ice_free_land": 52120
+  }
+}

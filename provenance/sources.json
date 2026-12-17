@@ -495,6 +495,10 @@
     "provenance/natural_earth_source.json": {
       "bytes": 858,
       "sha256": "0503f090aa2cf9b4f7735eb8a078f37a7173a2aeefe674a860ff1e87e8b45266"
+    },
+    "examples/5ka/masks/prescribed_ice_5000.tif": {
+      "bytes": 441185,
+      "sha256": "7f2f27229b05e9b277b9eca093ea2f73fbaec8ef30ff7cabe390d73512f96430"
     }
   }
 }
