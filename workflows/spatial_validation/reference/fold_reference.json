@@ -1,0 +1,21 @@
+{
+  "fold_01_geometry_sha256": "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+  "classes": [
+    "65",
+    "75",
+    "85",
+    "90",
+    "105",
+    "125",
+    "130",
+    "140",
+    "155",
+    "165",
+    "180",
+    "205"
+  ],
+  "buffer_pixels": 256,
+  "width": 18000,
+  "height": 8280,
+  "source": "Archived sweep fold2/split/tuning_fold_01.json"
+}

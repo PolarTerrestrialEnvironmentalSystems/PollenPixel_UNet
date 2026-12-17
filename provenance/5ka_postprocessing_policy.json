@@ -1,0 +1,68 @@
+{
+  "policy": {
+    "id": "natural_earth_50m_land_envelope_and_label_ice_v2",
+    "source": "ne_50m_land",
+    "scale": "1:50,000,000; NOT 50-metre resolution",
+    "rasterization": "pixel center; all_touched=False; exact original prediction grid",
+    "land_domain": "polygon exteriors, with interior rings filled to include inland-lake holes",
+    "water_candidates": "registered original water_mask.tif == 1 only",
+    "freshwater": "water candidate inside Natural Earth land domain, excluding prescribed ice",
+    "ocean": "water candidate outside Natural Earth land domain, excluding prescribed ice",
+    "ice_rule": "original prescribed ice OR age-specific raw-label ice majority",
+    "label_ice_rule": "class 220 has positive raw votes strictly greater than every other class; no ties",
+    "label_ice_observation_mask": "include prescribed label ice regardless of observation-mask value",
+    "precedence": "expanded prescribed ice 220; freshwater 210; ocean 255; original model land",
+    "coastline": "static modern Natural Earth boundary at every age; no palaeoshoreline inference",
+    "confidence": "no confidence file produced or modified; imposed water has no model probability",
+    "feedback": "display/export copies only; never used as sequential training feedback",
+    "evaluation": "label-assisted presentation layer; retain original validation scores; do not score imposed label ice as independent prediction",
+    "schedule": "explicit manual postprocessing of a frozen completed-map export; includes an explicitly selected available subset"
+  },
+  "plan_sha256": "556d4b8697d07c25ae402c4c2fe0923fead2e36a3d17acbafbb0a05734f487ba",
+  "label_source": {
+    "labels": {
+      "path": "\\\\smb.isipd.dmawi.de\\projects\\bioing\\user\\lschild\\landcover_recon\\pixel_flow_code\\landcoverchange_redo\\observer_labels\\LCov_5000\\vote_counts_new.tif",
+      "bytes": 25860085,
+      "sha256": "0c6cfb8ca13425c24f342274660d4fd7e784e130f2aef17aa18d57db1e46f150"
+    },
+    "mapping": {
+      "path": "\\\\smb.isipd.dmawi.de\\projects\\bioing\\user\\lschild\\landcover_recon\\pixel_flow_code\\landcoverchange_redo\\observer_labels\\LCov_5000\\band_classes_new.csv",
+      "bytes": 168,
+      "sha256": "e618874b35e20a7c90c69d60c839f383f82405bbc66ed0a10479830712d99778"
+    },
+    "mask": {
+      "path": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\predictions\\sequential_D_ice_water_NE50m_1000_16500_final\\inputs\\label_ice_5000.tif",
+      "bytes": 396818,
+      "sha256": "200be5ba670c8f36ed3f17d1a7336b10159cacfaf15a00c942e7d2ad13b99a8a"
+    },
+    "audit": {
+      "rule": "class 220 has positive raw votes strictly greater than every other class; no ties",
+      "raw_label_class_order": [
+        "50",
+        "65",
+        "75",
+        "85",
+        "90",
+        "105",
+        "125",
+        "130",
+        "140",
+        "155",
+        "165",
+        "180",
+        "205",
+        "210",
+        "220"
+      ],
+      "counts": {
+        "label_ice_pixels": 3031708,
+        "label_ice_unanimous_pixels": 3030737,
+        "label_ice_mixed_but_dominant_pixels": 971,
+        "label_ice_not_over_half_of_all_votes_pixels": 0,
+        "label_ice_without_positive_observer_mask_pixels": 0
+      },
+      "observation_mask_policy": "not used to suppress prescribed label ice"
+    }
+  },
+  "note": "Derived masks preserve the completed export; label-assisted ice is not model validation."
+}

@@ -1,0 +1,8 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.sbatch text eol=lf
+*.tif binary
+# Scientific source snapshots are byte-preserved for SHA-256 verification.
+workflows/** -text

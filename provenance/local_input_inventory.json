@@ -1,0 +1,53 @@
+{
+  "environment": {
+    "available": true,
+    "bytes": 3425434511,
+    "local_source": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\pure-legacy-10000-bundle\\inputs\\paleo\\modern\\all_ENVI_ALA_masked.tif"
+  },
+  "modern": {
+    "available": true,
+    "bytes": 34361373,
+    "local_source": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\pure-legacy-10000-bundle\\inputs\\paleo\\modern\\ALA_reclass.tif"
+  },
+  "water": {
+    "available": true,
+    "bytes": 9594802,
+    "local_source": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\pure-legacy-10000-bundle\\inputs\\paleo\\modern\\water_mask.tif"
+  },
+  "normalization": {
+    "available": true,
+    "bytes": 596,
+    "local_source": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\pure-legacy-10000-bundle\\inputs\\history\\climate_stats.npz"
+  },
+  "distance": {
+    "available": true,
+    "bytes": 4273,
+    "local_source": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\pure-legacy-10000-bundle\\inputs\\helpers\\LC_complete.csv"
+  },
+  "D_4500_checkpoint": {
+    "available": false,
+    "required_for": "exact production D replay"
+  },
+  "D_4500_confidence": {
+    "available": false,
+    "required_for": "exact production D replay"
+  },
+  "D_5000_checkpoint": {
+    "available": false,
+    "required_for": "exact production D replay"
+  },
+  "D_5000_runtime_plan": {
+    "available": false,
+    "required_for": "exact production D replay"
+  },
+  "dynamic_ice_5000": {
+    "available": false,
+    "required_for": "exact production D replay"
+  },
+  "observer_labels_5000": {
+    "available": true,
+    "package_path": "examples/5ka/observer_labels/LCov_5000",
+    "source": "\\\\dmawi.de\\potsdam\\data\\isipd\\bioing\\user\\lschild\\landcover_recon\\pixel_flow_code\\landcoverchange_redo\\observer_labels",
+    "status": "5 ka raster and class CSV transferred; hashes in sources.json"
+  }
+}

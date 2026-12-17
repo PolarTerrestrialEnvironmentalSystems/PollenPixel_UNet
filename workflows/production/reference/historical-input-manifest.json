@@ -1,0 +1,44 @@
+{
+  "files": {
+    "helpers/LC_complete.csv": {
+      "bytes": 4273,
+      "sha256": "cbe123414be74e380fdac3c72c3b9ab5db26d5728811e43f68f7efd44fd31393"
+    },
+    "history/climate_stats.npz": {
+      "bytes": 596,
+      "sha256": "67c3d8b5dc0e5b9c2f067f7481645692d41f44e37be4fee920e928f556f8909f"
+    },
+    "history/landcover_LCov9500_confidence.tif": {
+      "bytes": 309596535,
+      "sha256": "8b143c1db447edf172e068cb616da49ab0e63ee1473a6d8ccab0a232a7c4f823"
+    },
+    "history/landcover_LCov9500_predicted.tif": {
+      "bytes": 13824785,
+      "sha256": "fb8a91901d8949bc7d1095f79140e5a118df30c044bb0587c85988a4a0925d69"
+    },
+    "history/unet_LCov9500_chain_final.pt": {
+      "bytes": 130761035,
+      "sha256": "c4db1860fe0bfc26ffd646c9c55af81e615b82e1d59b93c5a598b9c49cfa97c5"
+    },
+    "paleo/LCov_10000/band_classes_new.csv": {
+      "bytes": 168,
+      "sha256": "e618874b35e20a7c90c69d60c839f383f82405bbc66ed0a10479830712d99778"
+    },
+    "paleo/LCov_10000/vote_counts_new.tif": {
+      "bytes": 2384706712,
+      "sha256": "ec2bef07166e6aae29faea8643209de77ee4959129ece5efecfb6f2c9dcfc748"
+    },
+    "paleo/modern/ALA_reclass.tif": {
+      "bytes": 34361373,
+      "sha256": "b808ffc1a0f32d5a7281b8e642a5dc0632385a9b610132c3dc2b47f46609d8d0"
+    },
+    "paleo/modern/all_ENVI_ALA_masked.tif": {
+      "bytes": 3425434511,
+      "sha256": "a79161f6a1cbf0a6076c37125190fe105c7a8925178d1213811fce29839564d8"
+    },
+    "paleo/modern/water_mask.tif": {
+      "bytes": 9594802,
+      "sha256": "2a084bdb75c0366f6bf7eeec7c0dae93613caff139448e6cd28d113c0fd44ebf"
+    }
+  }
+}

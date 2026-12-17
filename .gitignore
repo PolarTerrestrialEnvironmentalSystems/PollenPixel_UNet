@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/data/*
+!/data/README.md
+/runs/
+/dist/
+*.partial
+*.pt
+*.npz

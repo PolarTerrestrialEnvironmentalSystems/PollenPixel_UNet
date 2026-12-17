@@ -1,0 +1,8 @@
+# Install the CUDA-compatible torch build for your machine first.
+numpy
+pandas
+rasterio
+affine
+torch
+# Final ice/water export processing only:
+fiona

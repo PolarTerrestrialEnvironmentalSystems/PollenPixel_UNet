@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "checks": {
+    "byte_preserved_scientific_sources_and_reference_files": 120,
+    "python_syntax": "passed",
+    "repository_file_limit_mib": 45,
+    "single_age_package_tests": {"passed": 5, "failed": 0},
+    "full_grid_5ka_postprocessing_replay": {
+      "passed": true,
+      "total_pixels": 149040000,
+      "different_pixels": 0,
+      "freshwater_pixels_written_210": 3607982,
+      "ocean_pixels_255": 76300746,
+      "preserved_ice_pixels_220": 3795861,
+      "final_ice_pixels_220": 3850569,
+      "label_ice_added_pixels": 54708,
+      "label_ice_added_land_pixels": 52120,
+      "label_ice_added_water_pixels": 2588,
+      "unchanged_model_land_pixels": 65280703,
+      "changed_pixels": 3662690
+    }
+  },
+  "limits": [
+    "Full D neural-network training and inference have not been rerun.",
+    "Missing D 4500 weights and confidence, D 5000 weights and frozen runtime plan prevent exact U-Net replay.",
+    "Package transfer tests use small byte fixtures, not a complete production runtime.",
+    "No external code repository or research data archive has been published."
+  ]
+}

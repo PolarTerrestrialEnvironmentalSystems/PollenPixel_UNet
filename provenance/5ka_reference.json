@@ -1,0 +1,44 @@
+{
+  "raw": [
+    {
+      "file": "D/landcover_LCov05000_gaussian_overlap128_predicted.tif",
+      "setup": "D",
+      "age_bp": 5000,
+      "method": "gaussian",
+      "overlap": 128,
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/runs/something_old_new_sequential_BD_20261210_190023/chains/D_swept_onehot/5000/results/D_swept_onehot/inference/gaussian_overlap128/landcover_LCov5000_predicted.tif",
+      "sha256": "ab7fa1ebf028c872a20c2061a82bbf311dbd57b871dce7d866cb04baae153b95",
+      "bytes": 10958762,
+      "origin": "original"
+    }
+  ],
+  "final": [
+    {
+      "from": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\predictions\\sequential_D_ice_water_NE50m_1000_16500_final\\D\\landcover_LCov05000_gaussian_overlap128_predicted_icewater.tif",
+      "to": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\predictions\\sequential_BD_postprocessed\\D\\landcover_LCov5000_predicted.tif",
+      "file": "D/landcover_LCov5000_predicted.tif",
+      "setup": "D",
+      "age_bp": 5000,
+      "bytes": 11217996,
+      "sha256": "f976843de1463c248db583b6e2fff6cf331643d5126df1f4471ef647df58aaee",
+      "source_raw": {
+        "path": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\predictions\\sequential_BD\\D\\landcover_LCov05000_gaussian_overlap128_predicted.tif",
+        "bytes": 10958762,
+        "sha256": "ab7fa1ebf028c872a20c2061a82bbf311dbd57b871dce7d866cb04baae153b95"
+      },
+      "audit": {
+        "freshwater_pixels_written_210": 3607982,
+        "ocean_pixels_255": 76300746,
+        "preserved_ice_pixels_220": 3795861,
+        "final_ice_pixels_220": 3850569,
+        "label_ice_added_pixels": 54708,
+        "label_ice_added_land_pixels": 52120,
+        "label_ice_added_water_pixels": 2588,
+        "unchanged_model_land_pixels": 65280703,
+        "changed_pixels": 3662690
+      },
+      "previous_to": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\predictions\\sequential_BD_postprocessed\\D\\landcover_LCov05000_gaussian_overlap128_predicted.tif"
+    }
+  ],
+  "note": "Source records only. Current portable file locations are in sources.json."
+}

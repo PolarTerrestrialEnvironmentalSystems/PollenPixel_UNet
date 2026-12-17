@@ -1,0 +1,17 @@
+{
+  "age_bp": 13500,
+  "files": {
+    "previous": {
+      "file": "landcover_LCov13500_predicted.tif",
+      "bytes": 10328388,
+      "sha256": "0a2a33329c9d9fdad74ae06ce51c86659381c93fb1ccacea2c8b21f7bd98886b",
+      "source": "\\\\dmawi.de\\potsdam\\data\\isipd\\bioing\\user\\lschild\\FOUNA\\tgs_test\\data\\outputs2\\landcover_LCov13500_predicted.tif"
+    },
+    "confidence": {
+      "file": "landcover_LCov13500_confidence.tif",
+      "bytes": 307195471,
+      "sha256": "1ba4e91ea31aff393e649f84ba4529ee35105cf13daf7408dfd609eec7b8f2a9",
+      "source": "\\\\dmawi.de\\potsdam\\data\\isipd\\bioing\\user\\lschild\\FOUNA\\tgs_test\\data\\outputs2\\landcover_LCov13500_confidence.tif"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "status": "selected_from_completed_spatial_validation",
+  "recorded_date": "2026-11-20",
+  "configuration_file": "final_reconstruction.json",
+  "parameter_sources": {
+    "temperature": "stage_1a",
+    "focal_gamma": "stage_1a",
+    "lr": "stage_1a",
+    "weight_decay": "stage_1a",
+    "lambda_temporal": "stage_1b",
+    "modern_band_scale": "stage_1b",
+    "prev_band_scale": "stage_1b",
+    "conf_gate": "stage_2",
+    "alpha0": "stage_2"
+  },
+  "experiments": {
+    "stage_1a": {
+      "run_directory_name": "stage_a_albedo_20261106_180610",
+      "trial": 23,
+      "completed_trials": 30,
+      "cv_id": "d6421e7812722473d55e6d59c41310dcd2f8d8f8ccbe913772594e8facfa34c8",
+      "years_bp": [1000, 12000, 18000],
+      "mean_validation_macro_f1": 0.46061999084506405
+    },
+    "stage_1b": {
+      "run_directory_name": "stage_b_albedo_30_20261112_204142",
+      "trial": 14,
+      "completed_trials": 30,
+      "windows_bp": [[1000, 1500, 2000], [11000, 11500, 12000], [17000, 17500, 18000]],
+      "mean_validation_macro_f1": 0.42910536646234476
+    },
+    "stage_2": {
+      "run_directory_name": "stage_2_20261116_121855",
+      "validation_seeds": [42, 43, 44],
+      "reported_mean_validation_macro_f1": 0.432636,
+      "reported_seed_std_macro_f1": 0.002817,
+      "reported_score_decimal_places": 6,
+      "selected_conf_gate": 0.4,
+      "selected_alpha0": 0.05,
+      "new_model_fits": 180
+    }
+  },
+  "training_budget": {
+    "steps_per_fit": 1500,
+    "batch_size": 2,
+    "model_base": 64,
+    "workers": 0,
+    "absent_policy": "union"
+  },
+  "test_evaluation": "pending",
+  "verification": "Recorded from experiment outputs supplied in the conversation. The input registration command compares this configuration with the saved Stage 2 winner on Albedo."
+}
