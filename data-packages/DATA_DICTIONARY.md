@@ -40,8 +40,9 @@ confirmed against the manuscript's source documentation before publication.
 
 `observer_labels/LCov_AGE/vote_counts_new.tif` stores raw votes by class plus the
 observation-mask band. Read `band_classes_new.csv` to map 1-based band indices
-to class codes; never assume a band position across files. The corrected 5 ka
-file has 15 vote bands and mask band 16. The mask is positive for observed pixels.
+to class codes; never assume a band position across files. All 39 transferred
+rasters have 15 vote bands and mask band 16, verified against their CSV schemas.
+The mask is positive for observed pixels.
 
 The nonice output codes are 50, 65, 75, 85, 90, 105, 125, 130, 140, 155, 165,
 180, 205 and 210. Ice 220 is prescribed, not learned. Masked water/ocean receives

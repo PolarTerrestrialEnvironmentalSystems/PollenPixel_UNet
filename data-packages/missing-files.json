@@ -1,699 +1,91 @@
 {
-  "release": "2026-12-18-v1",
+  "release": "2026-12-18-v2",
   "shared_package_complete": true,
   "sequential_package_complete": false,
   "included_sequential_files": [
+    "observer_labels/LCov_1000/vote_counts_new.tif",
+    "observer_labels/LCov_1000/band_classes_new.csv",
+    "observer_labels/LCov_1500/vote_counts_new.tif",
+    "observer_labels/LCov_1500/band_classes_new.csv",
+    "observer_labels/LCov_2000/vote_counts_new.tif",
+    "observer_labels/LCov_2000/band_classes_new.csv",
+    "observer_labels/LCov_2500/vote_counts_new.tif",
+    "observer_labels/LCov_2500/band_classes_new.csv",
+    "observer_labels/LCov_3000/vote_counts_new.tif",
+    "observer_labels/LCov_3000/band_classes_new.csv",
+    "observer_labels/LCov_3500/vote_counts_new.tif",
+    "observer_labels/LCov_3500/band_classes_new.csv",
+    "observer_labels/LCov_4000/vote_counts_new.tif",
+    "observer_labels/LCov_4000/band_classes_new.csv",
+    "observer_labels/LCov_4500/vote_counts_new.tif",
+    "observer_labels/LCov_4500/band_classes_new.csv",
     "observer_labels/LCov_5000/vote_counts_new.tif",
     "observer_labels/LCov_5000/band_classes_new.csv",
+    "observer_labels/LCov_5500/vote_counts_new.tif",
+    "observer_labels/LCov_5500/band_classes_new.csv",
+    "observer_labels/LCov_6000/vote_counts_new.tif",
+    "observer_labels/LCov_6000/band_classes_new.csv",
+    "observer_labels/LCov_6500/vote_counts_new.tif",
+    "observer_labels/LCov_6500/band_classes_new.csv",
+    "observer_labels/LCov_7000/vote_counts_new.tif",
+    "observer_labels/LCov_7000/band_classes_new.csv",
+    "observer_labels/LCov_7500/vote_counts_new.tif",
+    "observer_labels/LCov_7500/band_classes_new.csv",
+    "observer_labels/LCov_8000/vote_counts_new.tif",
+    "observer_labels/LCov_8000/band_classes_new.csv",
+    "observer_labels/LCov_8500/vote_counts_new.tif",
+    "observer_labels/LCov_8500/band_classes_new.csv",
+    "observer_labels/LCov_9000/vote_counts_new.tif",
+    "observer_labels/LCov_9000/band_classes_new.csv",
+    "observer_labels/LCov_9500/vote_counts_new.tif",
+    "observer_labels/LCov_9500/band_classes_new.csv",
+    "observer_labels/LCov_10000/vote_counts_new.tif",
+    "observer_labels/LCov_10000/band_classes_new.csv",
+    "observer_labels/LCov_10500/vote_counts_new.tif",
+    "observer_labels/LCov_10500/band_classes_new.csv",
+    "observer_labels/LCov_11000/vote_counts_new.tif",
+    "observer_labels/LCov_11000/band_classes_new.csv",
+    "observer_labels/LCov_11500/vote_counts_new.tif",
+    "observer_labels/LCov_11500/band_classes_new.csv",
+    "observer_labels/LCov_12000/vote_counts_new.tif",
+    "observer_labels/LCov_12000/band_classes_new.csv",
+    "observer_labels/LCov_12500/vote_counts_new.tif",
+    "observer_labels/LCov_12500/band_classes_new.csv",
+    "observer_labels/LCov_13000/vote_counts_new.tif",
+    "observer_labels/LCov_13000/band_classes_new.csv",
+    "observer_labels/LCov_13500/vote_counts_new.tif",
+    "observer_labels/LCov_13500/band_classes_new.csv",
+    "observer_labels/LCov_14000/vote_counts_new.tif",
+    "observer_labels/LCov_14000/band_classes_new.csv",
+    "observer_labels/LCov_14500/vote_counts_new.tif",
+    "observer_labels/LCov_14500/band_classes_new.csv",
+    "observer_labels/LCov_15000/vote_counts_new.tif",
+    "observer_labels/LCov_15000/band_classes_new.csv",
+    "observer_labels/LCov_15500/vote_counts_new.tif",
+    "observer_labels/LCov_15500/band_classes_new.csv",
+    "observer_labels/LCov_16000/vote_counts_new.tif",
+    "observer_labels/LCov_16000/band_classes_new.csv",
+    "observer_labels/LCov_16500/vote_counts_new.tif",
+    "observer_labels/LCov_16500/band_classes_new.csv",
+    "observer_labels/LCov_17000/vote_counts_new.tif",
+    "observer_labels/LCov_17000/band_classes_new.csv",
+    "observer_labels/LCov_17500/vote_counts_new.tif",
+    "observer_labels/LCov_17500/band_classes_new.csv",
+    "observer_labels/LCov_18000/vote_counts_new.tif",
+    "observer_labels/LCov_18000/band_classes_new.csv",
+    "observer_labels/LCov_18500/vote_counts_new.tif",
+    "observer_labels/LCov_18500/band_classes_new.csv",
+    "observer_labels/LCov_19000/vote_counts_new.tif",
+    "observer_labels/LCov_19000/band_classes_new.csv",
+    "observer_labels/LCov_19500/vote_counts_new.tif",
+    "observer_labels/LCov_19500/band_classes_new.csv",
+    "observer_labels/LCov_20000/vote_counts_new.tif",
+    "observer_labels/LCov_20000/band_classes_new.csv",
     "folds/fold_01.json",
     "postprocessing/ne_50m_land.zip",
     "postprocessing/ne_50m_land.source.json"
   ],
   "missing": [
-    {
-      "path": "observer_labels/LCov_1000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_1000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_1500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_1500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_2000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_2000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_2500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_2500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_3000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_3000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_3500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_3500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_4000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_4000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_4500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_4500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_5500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_5500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_6000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_6000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_6500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_6500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_7000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_7000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_7500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_7500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_8000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_8000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_8500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_8500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_9000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_9000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_9500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_9500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_10000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_10000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_10500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_10500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_11000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_11000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_11500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_11500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_12000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_12000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_12500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_12500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_13000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_13000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_13500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_13500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_14000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_14000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_14500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_14500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_15000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_15000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_15500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_15500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_16000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_16000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_16500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_16500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_17000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_17000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_17500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_17500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_18000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_18000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_18500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_18500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_19000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_19000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_19500/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_19500/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_20000/vote_counts_new.tif",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
-    {
-      "path": "observer_labels/LCov_20000/band_classes_new.csv",
-      "required_by": [
-        "production",
-        "validation",
-        "postprocessing"
-      ],
-      "reason": "Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes"
-    },
     {
       "path": "folds/fold_00.json",
       "required_by": [

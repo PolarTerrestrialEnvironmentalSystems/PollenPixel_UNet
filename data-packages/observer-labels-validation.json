@@ -1,0 +1,299 @@
+{
+  "passed": true,
+  "ages_checked": 39,
+  "file_hashes_verified": 78,
+  "grid_matches_shared_predictors": true,
+  "class_set": [
+    "50",
+    "65",
+    "75",
+    "85",
+    "90",
+    "105",
+    "125",
+    "130",
+    "140",
+    "155",
+    "165",
+    "180",
+    "205",
+    "210",
+    "220"
+  ],
+  "rows": [
+    {
+      "age_bp": 1000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 1500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 2000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 2500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 3000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 3500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 4000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 4500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 5000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 5500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 6000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 6500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 7000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 7500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 8000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 8500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 9000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 9500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 10000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 10500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 11000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 11500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 12000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 12500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 13000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 13500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 14000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 14500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 15000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 15500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 16000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 16500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 17000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 17500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 18000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 18500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 19000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 19500,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    },
+    {
+      "age_bp": 20000,
+      "width": 18000,
+      "height": 8280,
+      "bands": 16,
+      "dtype": "uint8"
+    }
+  ],
+  "note": "Metadata and exact-byte validation; no label pixels altered and no model training performed"
+}

@@ -73,8 +73,9 @@ environment paths; review those for your system before submission.
 Two local ZIP packages and checksum manifests are prepared. See the
 [installation/download guide](data-packages/README.md) and
 [exact missing-file list](data-packages/MISSING_FILES.md). The shared package is
-complete; the sequential package currently lacks 118 required inputs and is
-explicitly marked incomplete. Public hosting URLs are not yet configured.
+complete; the sequential package includes all 39 observer-label ages and still
+lacks 42 required inputs. It is explicitly marked incomplete. Public hosting
+URLs are not yet configured.
 
 ```bash
 python tools/data_packages.py list

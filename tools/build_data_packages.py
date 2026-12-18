@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import zipfile
 
-from data_packages import ROOT, read, safe_path, sha
+from data_packages import ROOT, metadata, read, safe_path, sha
 
 AGES = list(range(1000, 20001, 500))
 SHARED = ['paleo/modern/all_ENVI_ALA_masked.tif', 'paleo/modern/ALA_reclass.tif',
@@ -78,6 +78,14 @@ def collect(args):
     repo_sources = read(ROOT / 'provenance/sources.json')['files']
     shared, shared_missing = [], []
     sequential, missing = [], []
+    observer_receipts = {}
+    if args.sequential_source:
+        transfer_path = args.sequential_source / 'observer_labels-transfer.json'
+        if transfer_path.is_file():
+            transfer = read(transfer_path)
+            if not transfer['complete'] or transfer['ages_bp'] != AGES or transfer['file_count'] != 78:
+                raise ValueError('Observer-label transfer receipt is incomplete')
+            observer_receipts = {item['path']: item for item in transfer['files']}
 
     def add(files, absent, relative, source, expected=None, required_by=None, reason='Not available in the selected local sources'):
         required_by = required_by or ['snapshot', 'production', 'validation']
@@ -97,6 +105,8 @@ def collect(args):
             relative = f'observer_labels/LCov_{age}/{name}'
             candidate = args.sequential_source / relative if args.sequential_source else None
             expected = None
+            if candidate is not None and candidate.is_file() and observer_receipts:
+                expected = observer_receipts[f'LCov_{age}/{name}']
             if candidate is None or not candidate.is_file():
                 repo_relative = f'examples/snapshot_5ka/data/observer_labels/LCov_{age}/{name}'
                 candidate = ROOT / repo_relative
@@ -166,6 +176,8 @@ def main():
     parser.add_argument('--natural-earth-source', type=Path)
     parser.add_argument('--output', type=Path, default=ROOT / 'dist/data-packages')
     parser.add_argument('--version', default='2026-12-18-v1')
+    parser.add_argument('--sequential-only', action='store_true',
+                        help='Reuse the catalogued shared package unchanged and rebuild only sequential inputs')
     args = parser.parse_args()
     if any(c not in 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._' for c in args.version):
         parser.error('Version may contain only letters, numbers, dash, dot and underscore')
@@ -184,12 +196,23 @@ def main():
                  modern='Original modern categorical map; never replaced with an adjusted export',
                  normalization='Historical global mean/std used for production/snapshot; validation recomputes TRAIN-only values',
                  distance='Original class-distance CSV, retained even though D distance loss and ecological smoothing are off')
-    catalog['packages']['shared-inputs'], _ = archive('shared-inputs', args.version, shared, [], args.output, manifest_dir, notes)
+    if args.sequential_only:
+        existing, _, _ = metadata(manifest_dir / 'catalog.json', 'shared-inputs')
+        catalog['packages']['shared-inputs'] = existing
+        print(f'Reusing shared package unchanged: {existing["archive"]["filename"]}', flush=True)
+    else:
+        catalog['packages']['shared-inputs'], _ = archive('shared-inputs', args.version, shared, [], args.output, manifest_dir, notes)
     catalog['packages']['sequential-inputs'], sequential_manifest = archive('sequential-inputs', args.version, sequential, missing,
         args.output, manifest_dir, dict(labels='Corrected raw observer votes and matching band-order CSVs',
             folds='Original fold geography; renamed middle-fold reference keeps identical file bytes',
             ice='Only original verified dynamic cache files qualify; recovered presentation masks are not substituted',
             postprocessing='Exact Natural Earth source ZIP and recorded provenance'))
+    transfer_path = args.sequential_source / 'observer_labels-transfer.json' if args.sequential_source else None
+    if transfer_path and transfer_path.is_file():
+        transfer = read(transfer_path)
+        transfer.pop('source_root', None)
+        transfer['source_description'] = 'User-provided corrected landcoverchange_redo/observer_labels shared folder'
+        (manifest_dir / 'observer-labels-transfer.json').write_bytes(encoded(transfer))
     (manifest_dir / 'catalog.json').write_bytes(encoded(catalog))
     report = dict(release=args.version, shared_package_complete=True, sequential_package_complete=not missing,
                   included_sequential_files=[item['path'] for item in sequential_manifest['files']], missing=missing,
@@ -202,7 +225,7 @@ def main():
     lines = ['# Missing files in the locally assembled sequential package', '',
              f'Release `{args.version}`. Shared package: complete. Sequential package: **incomplete**.', '',
              f'Included sequential files: {len(sequential)}. Missing required inputs: **{len(missing)}**.', '',
-             'The list is based on the relevant local workspace inputs. No Albedo or network-share access was used.', '',
+             'The list reflects the selected local inputs and any checksum-verified observer-label transfers. Albedo was not accessed.', '',
              '| Missing file or input | Required for | Reason |', '|---|---|---|']
     for item in missing:
         name = f'`{item["path"]}`' if item['path'] else f'Age {item["age_bp"]} BP dynamic-ice raster (filename unresolved)'

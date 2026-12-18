@@ -1,89 +1,13 @@
 # Missing files in the locally assembled sequential package
 
-Release `2026-12-18-v1`. Shared package: complete. Sequential package: **incomplete**.
+Release `2026-12-18-v2`. Shared package: complete. Sequential package: **incomplete**.
 
-Included sequential files: 5. Missing required inputs: **118**.
+Included sequential files: 81. Missing required inputs: **42**.
 
-The list is based on the relevant local workspace inputs. No Albedo or network-share access was used.
+The list reflects the selected local inputs and any checksum-verified observer-label transfers. Albedo was not accessed.
 
 | Missing file or input | Required for | Reason |
 |---|---|---|
-| `observer_labels/LCov_1000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_1000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_1500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_1500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_2000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_2000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_2500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_2500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_3000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_3000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_3500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_3500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_4000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_4000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_4500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_4500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_5500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_5500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_6000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_6000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_6500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_6500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_7000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_7000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_7500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_7500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_8000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_8000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_8500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_8500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_9000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_9000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_9500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_9500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_10000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_10000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_10500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_10500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_11000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_11000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_11500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_11500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_12000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_12000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_12500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_12500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_13000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_13000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_13500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_13500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_14000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_14000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_14500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_14500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_15000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_15000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_15500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_15500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_16000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_16000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_16500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_16500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_17000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_17000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_17500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_17500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_18000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_18000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_18500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_18500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_19000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_19000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_19500/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_19500/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_20000/vote_counts_new.tif` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
-| `observer_labels/LCov_20000/band_classes_new.csv` | production, validation, postprocessing | Verified corrected December-10 observer labels are not available locally; older experiment labels are not substitutes |
 | `folds/fold_00.json` | validation | Original fold assignment file is absent; do not generate a replacement split |
 | `folds/fold_02.json` | validation | Original fold assignment file is absent; do not generate a replacement split |
 | `dynamic_ice/manifest.json` | production, validation | Original verified dynamic-ice cache manifest is not available locally |

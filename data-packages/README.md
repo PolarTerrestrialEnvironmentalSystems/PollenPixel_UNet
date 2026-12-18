@@ -1,17 +1,18 @@
 # Downloadable input packages
 
-Release: **2026-12-18-v1**. The ZIP files are built locally under
+Catalog release: **2026-12-18-v2**. The shared archive remains at v1; the
+sequential archive is rebuilt at v2. ZIP files are built locally under
 `dist/data-packages/` and are excluded from Git. This directory contains their
 trusted catalog, per-file manifests, metadata and exact missing-input inventory.
 
 | Package | Archive size | Status |
 |---|---:|---|
 | `shared-inputs-2026-12-18-v1.zip` | 3,469,398,731 bytes (3.47 GB) | Complete: five shared inputs. |
-| `sequential-inputs-2026-12-18-v1.zip` | 27,747,023 bytes (27.7 MB) | Incomplete: five available files; 118 missing inputs. |
+| `sequential-inputs-2026-12-18-v2.zip` | 717,985,526 bytes (718 MB) | All 39 observer-label ages included; 42 other inputs still missing. |
 
 The shared package plus the snapshot files in this repository is sufficient to
 prepare/train the independent 5 ka example. The sequential package currently
-contains corrected 5 ka votes/CSV, the verified original middle fold, and the
+contains all 39 corrected vote rasters and matching CSVs, the verified original middle fold, and the
 exact Natural Earth ZIP/source metadata. It is an author staging package, not a
 complete release of the manuscript's sequential inputs.
 
@@ -29,7 +30,7 @@ for download, installation or verification):
 ```bash
 python tools/data_packages.py list
 python tools/data_packages.py install --package shared-inputs --archive dist/data-packages/shared-inputs-2026-12-18-v1.zip
-python tools/data_packages.py install --package sequential-inputs --archive dist/data-packages/sequential-inputs-2026-12-18-v1.zip
+python tools/data_packages.py install --package sequential-inputs --archive dist/data-packages/sequential-inputs-2026-12-18-v2.zip
 python tools/data_packages.py check --workflow snapshot
 ```
 
@@ -39,6 +40,18 @@ never overwritten. At least about 7 GB free space is needed to keep both the
 shared ZIP and its extracted files, before allocating space for training outputs.
 Archives use ZIP64 with stored entries; original GeoTIFF bytes and checksums are
 preserved without recompression or resampling.
+
+If the v1 sequential package is already installed, preserve it and install v2 in
+a new directory:
+
+```bash
+python tools/data_packages.py install --package sequential-inputs --archive dist/data-packages/sequential-inputs-2026-12-18-v2.zip --directory data/packages/sequential-inputs-2026-12-18-v2
+python tools/data_packages.py verify --package sequential-inputs --directory data/packages/sequential-inputs-2026-12-18-v2
+```
+
+Use that directory's `observer_labels/`, `dynamic_ice/` and `folds/` paths in
+workflow arguments. The repository catalog now verifies v2 sequential inputs;
+the old v1 archive and installation are retained as historical artifacts.
 
 To recheck installed bytes:
 
@@ -103,6 +116,12 @@ original software lock is still a release task; no such lock has been fabricated
 
 ## Rebuild with additional local sources
 
+The 39 corrected label pairs were copied read-only from the user-provided shared
+folder into Git-ignored staging at `data/sequential-source/observer_labels/`.
+[Transfer receipts](observer-labels-transfer.json) record all 78 SHA-256 hashes;
+[validation](observer-labels-validation.json) confirms their grids and band
+schemas. The 5 ka files match the original frozen snapshot inputs.
+
 ```bash
 python tools/build_data_packages.py \
   --shared-inputs /path/to/original-shared-inputs \
@@ -111,6 +130,10 @@ python tools/build_data_packages.py \
   --natural-earth-source /path/to/ne_50m_land.source.json \
   --version NEW-RELEASE
 ```
+
+Add `--sequential-only` to reuse the existing catalogued shared package unchanged.
+When staging includes `observer_labels-transfer.json`, its frozen source-copy
+receipts are used to verify every observer-label file during archive assembly.
 
 The optional sequential source has `observer_labels/`, `dynamic_ice/` and `folds/`
 directories matching the paths above. Original ice filenames/layout remain as

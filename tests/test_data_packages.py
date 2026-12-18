@@ -22,7 +22,7 @@ class DataPackageTests(unittest.TestCase):
         self.source = self.root / 'raster.tif'
         self.source.write_bytes(b'original raster bytes\x00\x01')
         self.archives = self.root / 'archives'
-        self.manifests = self.root / 'metadata'
+        self.manifests = self.root / 'data-packages'
         self.archives.mkdir()
         self.manifests.mkdir()
         file = dict(path='paleo/modern/environment.tif', source=str(self.source),
@@ -125,6 +125,24 @@ class DataPackageTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.install()
         self.assertFalse(self.destination.exists())
+
+    def test_sequential_rebuild_reuses_shared_package_unchanged(self):
+        before = packages.read(self.catalog)['packages']['shared-inputs']
+        shared_manifest_before = (self.manifests / before['manifest']).read_bytes()
+        files = [dict(path='observer_labels/LCov_5000/vote_counts_new.tif', source=str(self.source),
+                      bytes=self.source.stat().st_size, sha256=packages.sha(self.source),
+                      required_by=['production', 'validation'])]
+        missing = [dict(path='folds/fold_00.json', required_by=['validation'], reason='missing fixture fold')]
+        argv = ['build_data_packages.py', '--shared-inputs', str(self.root),
+                '--output', str(self.archives), '--version', 'test2', '--sequential-only']
+        with patch.object(builder, 'ROOT', self.root), patch.object(builder, 'collect', return_value=([], [], files, missing)), \
+             patch.object(sys, 'argv', argv), contextlib.redirect_stdout(io.StringIO()):
+            builder.main()
+        after = packages.read(self.catalog)
+        self.assertEqual(after['packages']['shared-inputs'], before)
+        self.assertEqual((self.manifests / before['manifest']).read_bytes(), shared_manifest_before)
+        self.assertTrue((self.archives / 'sequential-inputs-test2.zip').exists())
+        self.assertFalse((self.archives / 'shared-inputs-test2.zip').exists())
 
 
 if __name__ == '__main__':
