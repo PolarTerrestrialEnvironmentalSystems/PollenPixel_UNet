@@ -28,5 +28,13 @@
       },
       "download_url": null
     }
+  },
+  "dataset": {
+    "doi": "10.5281/zenodo.25383933",
+    "doi_url": "https://doi.org/10.5281/zenodo.25383933",
+    "record_url": "https://zenodo.org/records/25383933",
+    "data_release": "albedo-complete-v1",
+    "publication_status": "reserved_upload_in_progress",
+    "download_links_verified": false
   }
 }

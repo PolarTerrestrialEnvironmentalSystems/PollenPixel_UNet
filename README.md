@@ -78,7 +78,9 @@ completeness and counts are in [the release summary](data-packages/CURRENT_RELEA
 Both data packages are complete: 39 observer-label ages, the registered dynamic
 ice cache, all three original folds and shared inputs are included. The
 [Albedo recovery command](docs/albedo_recovery.md) remains available for repeatable
-retrieval. Public hosting URLs are not yet configured.
+retrieval. The dataset DOI is [10.5281/zenodo.25383933](https://doi.org/10.5281/zenodo.25383933).
+Uploads are in progress; public file-download URLs will be configured after
+publication and verification.
 
 ```bash
 python tools/data_packages.py list
@@ -101,6 +103,6 @@ which completed-run checkpoints and confidence files are still needed to replay
 the saved production 5 ka map. A fresh full chain starts at 1 ka and generates
 its own predecessors; it does not need those completed-run checkpoints.
 
-Publication still needs an author-selected code license, data redistribution
-terms, manuscript citation and stable data-archive identifier. No external
-repository or data archive has been published.
+Release metadata still needs an author-selected code license, data redistribution
+terms and the manuscript citation. The reserved dataset DOI is recorded above;
+its public file links still need verification after upload and publication.

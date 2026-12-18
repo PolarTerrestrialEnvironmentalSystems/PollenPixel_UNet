@@ -1,5 +1,9 @@
 # Downloadable input packages
 
+Dataset DOI: [10.5281/zenodo.25383933](https://doi.org/10.5281/zenodo.25383933).
+The DOI has been reserved and uploads are in progress. Package checksums remain
+unchanged; public download URLs will be added after publication and verification.
+
 Both required data packages are now complete. The original ice cache and all
 three fold files were downloaded and verified, and the complete archive was
 installed locally. For current archive names and checksums, see
@@ -75,8 +79,9 @@ never turns a partial package into a complete dataset.
 
 ## Download after hosting
 
-**No public URLs have been assigned yet.** The catalog deliberately uses
-`download_url: null`. Upload the exact ZIPs to the chosen archive and set their
+The Zenodo DOI is reserved; **file-download URLs have not been verified yet**.
+The catalog deliberately uses `download_url: null`. Finish uploading and
+publishing the exact ZIPs, then set their
 URLs in `catalog.json`; preserve the recorded sizes and SHA-256 checksums.
 Then users can run:
 
