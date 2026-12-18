@@ -2,10 +2,13 @@
 
 Prepared archives, download/verification commands and exact inventories are in
 [data-packages/](../data-packages/README.md). The shared package is complete.
-The sequential v2 staging package includes 81 available files, covering all 39
-corrected observer-label ages, and explicitly lists
-[42 missing inputs](../data-packages/MISSING_FILES.md). Its public URL
-is not yet assigned; local archive installation is supported now.
+The pre-recovery sequential v2 archive includes 81 available files, covering all
+39 corrected observer-label ages. Current availability is recorded in
+[the release summary](../data-packages/CURRENT_RELEASE.md) and
+[exact missing-input list](../data-packages/MISSING_FILES.md). The
+[Albedo recovery command](albedo_recovery.md) is prepared to retrieve the original
+ice/fold inputs and rebuild a complete archive. Public URLs are not yet assigned;
+local archive installation is supported now.
 
 ## Full sequential reconstruction and spatial validation
 
@@ -33,9 +36,10 @@ predictions and confidence. It needs no previously trained model. Exact replay
 of completed manuscript runtimes additionally requires their saved plans,
 receipts, final checkpoints and recorded software environment.
 
-All 39 corrected observer-label ages are now in the sequential v2 ZIP. The
-original dynamic-ice cache, folds 00/02 and a locked original environment remain
-unavailable. Large data should be supplied
+All 39 corrected observer-label ages are in the sequential v2 ZIP. Original
+dynamic ice and folds 00/02 are the inputs targeted by the Albedo recovery script;
+their current availability is in the release summary. A locked original
+environment remains a separate release task. Large data should be supplied
 through a separate research archive with a stable identifier and linked here.
 The shared predictor alone is about 3.4 GB. Store local data under `data/`, which
 is ignored by Git.

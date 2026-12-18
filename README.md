@@ -72,14 +72,16 @@ environment paths; review those for your system before submission.
 
 Two local ZIP packages and checksum manifests are prepared. See the
 [installation/download guide](data-packages/README.md) and
-[exact missing-file list](data-packages/MISSING_FILES.md). The shared package is
-complete; the sequential package includes all 39 observer-label ages and still
-lacks 42 required inputs. It is explicitly marked incomplete. Public hosting
-URLs are not yet configured.
+[exact missing-file list](data-packages/MISSING_FILES.md). Current archive names,
+completeness and counts are in [the release summary](data-packages/CURRENT_RELEASE.md).
+All 39 observer-label ages are already included. The
+[Albedo recovery command](docs/albedo_recovery.md) is prepared for the remaining
+original ice/fold inputs when the server returns. Public hosting URLs are not
+yet configured.
 
 ```bash
 python tools/data_packages.py list
-python tools/data_packages.py install --package shared-inputs --archive dist/data-packages/shared-inputs-2026-12-18-v1.zip
+python tools/data_packages.py install --package shared-inputs
 python tools/data_packages.py check --workflow snapshot
 ```
 

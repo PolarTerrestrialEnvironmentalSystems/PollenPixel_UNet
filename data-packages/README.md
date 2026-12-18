@@ -1,6 +1,11 @@
 # Downloadable input packages
 
-Catalog release: **2026-12-18-v2**. The shared archive remains at v1; the
+For the authoritative current status, archive names and missing counts, see
+[CURRENT_RELEASE.md](CURRENT_RELEASE.md). When Albedo is restored, the
+[recovery command](../docs/albedo_recovery.md) downloads, verifies and packages
+the remaining original ice/fold inputs in one operation.
+
+Packages assembled before Albedo recovery: **2026-12-18-v2**. The shared archive remains at v1; the
 sequential archive is rebuilt at v2. ZIP files are built locally under
 `dist/data-packages/` and are excluded from Git. This directory contains their
 trusted catalog, per-file manifests, metadata and exact missing-input inventory.
@@ -11,7 +16,7 @@ trusted catalog, per-file manifests, metadata and exact missing-input inventory.
 | `sequential-inputs-2026-12-18-v2.zip` | 717,985,526 bytes (718 MB) | All 39 observer-label ages included; 42 other inputs still missing. |
 
 The shared package plus the snapshot files in this repository is sufficient to
-prepare/train the independent 5 ka example. The sequential package currently
+prepare/train the independent 5 ka example. The pre-recovery v2 sequential package
 contains all 39 corrected vote rasters and matching CSVs, the verified original middle fold, and the
 exact Natural Earth ZIP/source metadata. It is an author staging package, not a
 complete release of the manuscript's sequential inputs.
@@ -29,8 +34,8 @@ for download, installation or verification):
 
 ```bash
 python tools/data_packages.py list
-python tools/data_packages.py install --package shared-inputs --archive dist/data-packages/shared-inputs-2026-12-18-v1.zip
-python tools/data_packages.py install --package sequential-inputs --archive dist/data-packages/sequential-inputs-2026-12-18-v2.zip
+python tools/data_packages.py install --package shared-inputs
+python tools/data_packages.py install --package sequential-inputs
 python tools/data_packages.py check --workflow snapshot
 ```
 
@@ -61,8 +66,9 @@ python tools/data_packages.py verify --package sequential-inputs
 python tools/data_packages.py check --workflow validation
 ```
 
-The sequential verification confirms all included files but reports
-`complete: false`. Requiring completeness or checking production/validation
+For the pre-recovery v2 archive, verification confirms all included files but
+reports `complete: false`. A successful Albedo recovery builds a later complete
+release. Requiring completeness or checking production/validation
 readiness exits with status 2 while required files remain absent. Verification
 never turns a partial package into a complete dataset.
 

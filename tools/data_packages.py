@@ -156,9 +156,18 @@ def download(package, directory, cache, catalog=CATALOG, url=None):
     return install(package, archive, directory, catalog)
 
 
+def installed_directory(package, data_root, catalog=CATALOG):
+    entry, manifest, _ = metadata(catalog, package)
+    versioned = Path(data_root) / f'{package}-{manifest["package_version"]}'
+    marker = versioned / 'manifest.json'
+    if marker.is_file() and marker.stat().st_size == entry['manifest_receipt']['bytes'] and sha(marker) == entry['manifest_receipt']['sha256']:
+        return versioned
+    return Path(data_root) / package
+
+
 def check_workflow(workflow, data_root, catalog=CATALOG):
     packages = ['shared-inputs'] if workflow == 'snapshot' else ['shared-inputs', 'sequential-inputs']
-    reports = [verify(name, Path(data_root) / name, catalog) for name in packages]
+    reports = [verify(name, installed_directory(name, data_root, catalog), catalog) for name in packages]
     missing = []
     for name in packages:
         _, manifest, _ = metadata(catalog, name)
@@ -179,7 +188,7 @@ def main():
             cmd.add_argument('--url')
             cmd.add_argument('--cache', type=Path, default=ROOT / 'data/downloads')
         elif name == 'install':
-            cmd.add_argument('--archive', type=Path, required=True)
+            cmd.add_argument('--archive', type=Path, help='Defaults to the current catalog archive under dist/data-packages/')
         else:
             cmd.add_argument('--require-complete', action='store_true')
     cmd = sub.add_parser('check')
@@ -197,9 +206,12 @@ def main():
         elif args.action == 'check':
             result = check_workflow(args.workflow, args.data_root, args.catalog)
         else:
-            directory = args.directory or ROOT / 'data/packages' / args.package
+            directory = args.directory or (installed_directory(args.package, ROOT / 'data/packages', args.catalog)
+                                           if args.action == 'verify' else ROOT / 'data/packages' / args.package)
             if args.action == 'install':
-                result = install(args.package, args.archive, directory, args.catalog)
+                entry, _, _ = metadata(args.catalog, args.package)
+                archive = args.archive or ROOT / 'dist/data-packages' / entry['archive']['filename']
+                result = install(args.package, archive, directory, args.catalog)
             elif args.action == 'download':
                 result = download(args.package, directory, args.cache, args.catalog, args.url)
             else:

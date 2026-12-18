@@ -23,9 +23,9 @@ three-fold set remains an external required input.
 ## Prepare and check
 
 Install the [data packages](../../data-packages/README.md) and run
-`python tools/data_packages.py check --workflow validation` first. The current
-sequential staging archive is incomplete; all missing labels, cached ice and
-original folds must be supplied before running this workflow.
+`python tools/data_packages.py check --workflow validation` first. If inputs are
+missing, use the [Albedo recovery guide](../../docs/albedo_recovery.md); all cached
+ice and original folds must be supplied before running this workflow.
 
 From the repository root in the appropriate cluster environment:
 

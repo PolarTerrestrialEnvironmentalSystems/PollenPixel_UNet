@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-18",
+  "status": "prepared and tested offline; real recovery not performed",
+  "entry_point": "tools/recover_albedo_inputs.py",
+  "future_command": "python tools/recover_albedo_inputs.py run --version albedo-complete-v1",
+  "real_ssh_connections": 0,
+  "server_writes": 0,
+  "training_runs": 0,
+  "cluster_submissions": 0,
+  "expected_remote_files": {
+    "dynamic_ice_rasters": 39,
+    "original_ice_manifest": 1,
+    "original_fold_jsons": 3,
+    "note": "Middle fold is re-read to validate association with the two missing folds."
+  },
+  "offline_checks": {
+    "test_cases_verified": 32,
+    "full_suite_run": "31 passed, followed by passing targeted checks for the final source-binding change and added catalog-default installer case",
+    "end_to_end_fixture_download_verify_rebuild_install": "passed; real builder and installer, substituted SSH transport",
+    "completed_fixture_sequential_payload_files": 123,
+    "original_shared_catalog_entry_preserved": true,
+    "new_version_selected_by_readiness_checks": true,
+    "real_binary_raster_scan_and_unknown_land_rejection": "passed on tiny fixtures",
+    "tampered_sources_and_transfers_rejected": true,
+    "missing_or_wrong_age_ice_rejected": true,
+    "original_production_manifest_receipt_checked": true,
+    "production_chain_hash_anchored_to_existing_local_map_export": true,
+    "wrong_or_ambiguous_fold_families_rejected": true,
+    "unsafe_archive_members_rejected": true,
+    "interrupted_ssh_keeps_partial_and_does_not_promote": true,
+    "existing_scientific_source_and_reference_hashes_checked": 121
+  },
+  "current_real_data_release": "2026-12-18-v2",
+  "current_real_missing_inputs": 42,
+  "limits": [
+    "Actual Albedo reachability and continued source-path availability have not been tested.",
+    "The script requires the original files; it never creates replacement masks or folds.",
+    "The current real package has not been marked complete by the fixture tests."
+  ]
+}

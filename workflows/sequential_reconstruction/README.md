@@ -28,9 +28,9 @@ Missing or incompatible sources stop the workflow. See
 ## Prepare and check
 
 Install the [data packages](../../data-packages/README.md) and run
-`python tools/data_packages.py check --workflow production` first. The current
-sequential staging archive is incomplete; the missing-file list must be resolved
-before this workflow can prepare all ages.
+`python tools/data_packages.py check --workflow production` first. If inputs are
+missing, use the [Albedo recovery guide](../../docs/albedo_recovery.md) and resolve
+the missing-file list before preparing all ages.
 
 Run from the repository root in the appropriate cluster environment. Use a new
 suite directory outside the source inputs:

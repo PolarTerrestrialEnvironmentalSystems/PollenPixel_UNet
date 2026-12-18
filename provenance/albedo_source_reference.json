@@ -1,0 +1,8 @@
+{
+  "production_suite": "/albedo/work/projects/p_landcoverUNET/unet/runs/something_old_new_sequential_BD_20261210_190023",
+  "production_chain_sha256": "24c07a1d0c0ef13aa4bd6f56223961a73f8efd43ba1e716f67f521bf598f4d42",
+  "model": "D_swept_onehot",
+  "source_export_receipt": "prediction_manifest_D_recovery.json",
+  "source_export_receipt_sha256": "622e733ac3ac3e6469bc54ee119346117dcc7394f19266fb4552439c6cedbe86",
+  "reference_map_sha256": "ab7fa1ebf028c872a20c2061a82bbf311dbd57b871dce7d866cb04baae153b95"
+}

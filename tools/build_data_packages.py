@@ -27,6 +27,23 @@ def geometry_id(fold):
     return identity(windows)
 
 
+def write_current_release(catalog, directory):
+    lines = ['# Current data package release', '', f'Catalog release: `{catalog["release"]}`.', '',
+             '| Package | Local archive filename | Bytes | Included files | Missing inputs | Status |',
+             '|---|---|---:|---:|---:|---|']
+    for package, entry in catalog['packages'].items():
+        path = directory / entry['manifest']
+        if sha(path) != entry['manifest_receipt']['sha256']:
+            raise ValueError('Manifest differs while writing release summary')
+        manifest = read(path)
+        status = 'complete' if manifest['complete'] else '**incomplete**'
+        lines.append(f'| {package} | `{entry["archive"]["filename"]}` | {entry["archive"]["bytes"]:,} | {len(manifest["files"])} | {len(manifest["missing"])} | {status} |')
+    lines += ['', 'Archive files are under `dist/data-packages/` outside Git. Installation selects the archive named in the current catalog.',
+              'See [the exact missing-input list](MISSING_FILES.md) and [installation instructions](README.md).',
+              'Data completeness does not claim that a new model run or public upload has been performed.', '']
+    (directory / 'CURRENT_RELEASE.md').write_text('\n'.join(lines), encoding='utf-8')
+
+
 def archive(package_id, version, files, missing, output, manifest_dir, descriptions):
     filename = f'{package_id}-{version}.zip'
     target = output / filename
@@ -223,7 +240,7 @@ def main():
                       'Dataset redistribution terms and final archive download URLs require completion before publication'])
     (manifest_dir / 'missing-files.json').write_bytes(encoded(report))
     lines = ['# Missing files in the locally assembled sequential package', '',
-             f'Release `{args.version}`. Shared package: complete. Sequential package: **incomplete**.', '',
+             f'Release `{args.version}`. Shared package: complete. Sequential package: **{"incomplete" if missing else "complete"}**.', '',
              f'Included sequential files: {len(sequential)}. Missing required inputs: **{len(missing)}**.', '',
              'The list reflects the selected local inputs and any checksum-verified observer-label transfers. Albedo was not accessed.', '',
              '| Missing file or input | Required for | Reason |', '|---|---|---|']
@@ -238,6 +255,7 @@ def main():
               '- Replay of an already completed 5 ka production runtime still needs the separate checkpoints/receipts described in `docs/remaining_transfers.md`.',
               '- The exact original software lock, redistribution terms and published URLs remain release tasks, not hidden payload files.', '']
     (manifest_dir / 'MISSING_FILES.md').write_text('\n'.join(lines), encoding='utf-8')
+    write_current_release(catalog, manifest_dir)
     print(json.dumps(dict(output=str(args.output), packages=catalog['packages'], missing_inputs=len(missing)), indent=2), flush=True)
 
 

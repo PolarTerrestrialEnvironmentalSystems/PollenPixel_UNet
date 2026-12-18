@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 import tempfile
 import subprocess
+import shutil
 import unittest
 from unittest.mock import patch
 import zipfile
@@ -83,6 +84,24 @@ class DataPackageTests(unittest.TestCase):
                                  '--require-complete'], capture_output=True, text=True)
         self.assertEqual(result.returncode, 2)
         self.assertIn('incomplete', result.stderr)
+
+    def test_check_selects_the_catalogued_versioned_installation(self):
+        self.install()
+        versioned = self.root / 'installed/shared-inputs-test'
+        self.destination.rename(versioned)
+        report = packages.check_workflow('snapshot', self.root / 'installed', self.catalog)
+        self.assertTrue(report['ready'])
+        self.assertEqual(report['packages'][0]['directory'], str(versioned.resolve()))
+
+    def test_install_cli_uses_current_catalog_archive_by_default(self):
+        entry = packages.read(self.catalog)['packages']['shared-inputs']
+        folder = self.root / 'dist/data-packages'
+        folder.mkdir(parents=True)
+        shutil.copyfile(self.archive, folder / entry['archive']['filename'])
+        argv = ['data_packages.py','--catalog',str(self.catalog),'install','--package','shared-inputs']
+        with patch.object(packages,'ROOT',self.root), patch.object(sys,'argv',argv), contextlib.redirect_stdout(io.StringIO()):
+            packages.main()
+        self.assertTrue((self.root/'data/packages/shared-inputs/manifest.json').exists())
 
     def test_download_stream_installs_only_matching_bytes(self):
         with patch.object(packages.urllib.request, 'urlopen', return_value=io.BytesIO(self.archive.read_bytes())) as request:
