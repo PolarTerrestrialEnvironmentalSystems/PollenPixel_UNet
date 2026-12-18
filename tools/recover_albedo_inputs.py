@@ -290,7 +290,7 @@ def rebuild(args, transfer, receipt, source, installed):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', nargs='?', default='plan', choices=['plan', 'fetch', 'verify', 'rebuild', 'run'])
-    parser.add_argument('--host', default='lschild@albedo0.dmawi.de')
+    parser.add_argument('--host', default='lschild@albedo1.dmawi.de')
     parser.add_argument('--project', default=PROJECT)
     parser.add_argument('--remote-python', default=PROJECT+'/.venv/bin/python')
     parser.add_argument('--production-chain', default=PRODUCTION_CHAIN)

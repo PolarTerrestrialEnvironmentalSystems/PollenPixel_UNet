@@ -25,7 +25,7 @@ Then, with the AWI network/VPN connected and Albedo restored:
 python tools/recover_albedo_inputs.py run --version albedo-complete-v1
 ```
 
-The command opens **one SSH connection** to `lschild@albedo0.dmawi.de`. Use the
+The command opens **one SSH connection** to `lschild@albedo1.dmawi.de`. Use the
 normal SSH authentication prompt; the script never stores a password or disables
 host-key verification. Binary output is saved directly by Python, avoiding
 PowerShell text redirection. Python source executes in memory on Albedo with
