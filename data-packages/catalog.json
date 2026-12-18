@@ -13,7 +13,7 @@
         "bytes": 3469398731,
         "sha256": "40cc0b70110031a25beca5660bb62238a439ac314cbdb30817f0017bd19d8a53"
       },
-      "download_url": null
+      "download_url": "https://zenodo.org/api/records/25383933/files/shared-inputs-2026-12-18-v1.zip/content"
     },
     "sequential-inputs": {
       "manifest": "sequential-inputs.manifest.json",
@@ -26,15 +26,19 @@
         "bytes": 730495206,
         "sha256": "b163e120a405e6c16baf1fdd7a27d6ca3f64268ad8d91c38f72571c34968034f"
       },
-      "download_url": null
+      "download_url": "https://zenodo.org/api/records/25383933/files/sequential-inputs-albedo-complete-v1.zip/content"
     }
   },
   "dataset": {
     "doi": "10.5281/zenodo.25383933",
     "doi_url": "https://doi.org/10.5281/zenodo.25383933",
     "record_url": "https://zenodo.org/records/25383933",
+    "record_id": 25383933,
+    "concept_doi": "10.5281/zenodo.25383932",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.25383932",
     "data_release": "albedo-complete-v1",
-    "publication_status": "reserved_upload_in_progress",
-    "download_links_verified": false
+    "publication_status": "published",
+    "download_links_verified": true,
+    "verification_report": "provenance/zenodo_download_verification.json"
   }
 }

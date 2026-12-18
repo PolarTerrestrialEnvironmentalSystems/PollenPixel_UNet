@@ -1,14 +1,14 @@
 # Inputs for the manuscript workflows and smaller examples
 
 Prepared archives, download/verification commands and exact inventories are in
-[data-packages/](../data-packages/README.md). The shared package is complete.
-The pre-recovery sequential v2 archive includes 81 available files, covering all
-39 corrected observer-label ages. Current availability is recorded in
+[data-packages/](../data-packages/README.md). Both packages are complete and
+published at [Zenodo](https://doi.org/10.5281/zenodo.25383933).
+Current availability is recorded in
 [the release summary](../data-packages/CURRENT_RELEASE.md) and
 [exact missing-input list](../data-packages/MISSING_FILES.md). The
-[Albedo recovery command](albedo_recovery.md) is prepared to retrieve the original
-ice/fold inputs and rebuild a complete archive. Public URLs are not yet assigned;
-local archive installation is supported now.
+[Albedo recovery command](albedo_recovery.md) remains available to retrieve the
+original ice/fold inputs again. The repository downloader uses verified public
+links to this fixed dataset version; no Albedo access is needed.
 
 ## Full sequential reconstruction and spatial validation
 
@@ -39,8 +39,8 @@ receipts, final checkpoints and recorded software environment.
 All 39 corrected observer-label ages, the original dynamic-ice cache and all
 three original fold files are in the complete `albedo-complete-v1` ZIP.
 Recovery receipts document their retrieval and verification. A locked original
-environment remains a separate release task. Large data should be supplied
-through a separate research archive with a stable identifier and linked here.
+environment remains a separate release task. Large data are supplied through
+the Zenodo dataset linked above.
 The shared predictor alone is about 3.4 GB. Store local data under `data/`, which
 is ignored by Git.
 

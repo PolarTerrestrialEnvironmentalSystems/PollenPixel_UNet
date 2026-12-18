@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "record_id": 25383933,
+  "doi": "10.5281/zenodo.25383933",
+  "concept_doi": "10.5281/zenodo.25383932",
+  "record_url": "https://zenodo.org/records/25383933",
+  "files": {
+    "shared-inputs": {
+      "filename": "shared-inputs-2026-12-18-v1.zip",
+      "bytes": 3469398731,
+      "sha256": "40cc0b70110031a25beca5660bb62238a439ac314cbdb30817f0017bd19d8a53",
+      "published_md5": "md5:9f98b4c3c5c5389f134983b0346510f9",
+      "public_get_status": 200,
+      "download_url": "https://zenodo.org/api/records/25383933/files/shared-inputs-2026-12-18-v1.zip/content",
+      "resolved_url": "https://zenodo.org/api/records/25383933/files/shared-inputs-2026-12-18-v1.zip/content",
+      "public_probe_bytes": 64
+    },
+    "sequential-inputs": {
+      "filename": "sequential-inputs-albedo-complete-v1.zip",
+      "bytes": 730495206,
+      "sha256": "b163e120a405e6c16baf1fdd7a27d6ca3f64268ad8d91c38f72571c34968034f",
+      "published_md5": "md5:3475ef2fe2a32915eb15af7ab9fc2086",
+      "public_get_status": 200,
+      "download_url": "https://zenodo.org/api/records/25383933/files/sequential-inputs-albedo-complete-v1.zip/content",
+      "resolved_url": "https://zenodo.org/api/records/25383933/files/sequential-inputs-albedo-complete-v1.zip/content",
+      "public_probe_bytes": 64
+    }
+  },
+  "method": "Published sizes/MD5 matched to local full-file MD5 and pinned SHA-256; anonymous ZIP-header GET probes passed",
+  "note": "The complete public ZIPs were not downloaded again; the downloader checks full SHA-256 on every download"
+}

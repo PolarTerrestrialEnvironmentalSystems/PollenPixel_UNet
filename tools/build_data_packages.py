@@ -255,7 +255,7 @@ def main():
               '- Older 10 ka labels and synthetic fixtures were excluded rather than presented as corrected manuscript inputs.',
               '- Fresh complete chains generate their own weights and confidence. Missing trained checkpoints are not blockers for training from 1 ka.',
               '- Replay of an already completed 5 ka production runtime still needs the separate checkpoints/receipts described in `docs/remaining_transfers.md`.',
-              '- The exact original software lock, redistribution terms and published URLs remain release tasks, not hidden payload files.', '']
+              '- The exact original software lock remains a release task, not a hidden payload file. Published data links and licensing are recorded in the download guide.', '']
     (manifest_dir / 'MISSING_FILES.md').write_text('\n'.join(lines), encoding='utf-8')
     write_current_release(catalog, manifest_dir)
     print(json.dumps(dict(output=str(args.output), packages=catalog['packages'], missing_inputs=len(missing)), indent=2), flush=True)

@@ -71,7 +71,7 @@ environment paths; review those for your system before submission.
 
 ## Data packages and availability
 
-Two local ZIP packages and checksum manifests are prepared. See the
+Two published ZIP packages and checksum manifests are available. See the
 [installation/download guide](data-packages/README.md) and
 [exact missing-file list](data-packages/MISSING_FILES.md). Current archive names,
 completeness and counts are in [the release summary](data-packages/CURRENT_RELEASE.md).
@@ -79,12 +79,14 @@ Both data packages are complete: 39 observer-label ages, the registered dynamic
 ice cache, all three original folds and shared inputs are included. The
 [Albedo recovery command](docs/albedo_recovery.md) remains available for repeatable
 retrieval. The dataset DOI is [10.5281/zenodo.25383933](https://doi.org/10.5281/zenodo.25383933).
-Uploads are in progress; public file-download URLs will be configured after
-publication and verification.
+The all-versions DOI is [10.5281/zenodo.25383932](https://doi.org/10.5281/zenodo.25383932).
+Downloads are pinned to published version 25383933 and verified against the
+repository's SHA-256 checksums.
 
 ```bash
 python tools/data_packages.py list
-python tools/data_packages.py install --package shared-inputs
+python tools/data_packages.py download --package shared-inputs
+python tools/data_packages.py download --package sequential-inputs
 python tools/data_packages.py check --workflow snapshot
 ```
 
@@ -103,6 +105,6 @@ which completed-run checkpoints and confidence files are still needed to replay
 the saved production 5 ka map. A fresh full chain starts at 1 ka and generates
 its own predecessors; it does not need those completed-run checkpoints.
 
-Release metadata still needs an author-selected code license, data redistribution
-terms and the manuscript citation. The reserved dataset DOI is recorded above;
-its public file links still need verification after upload and publication.
+Release metadata still needs an author-selected code license and the manuscript
+citation. The published Zenodo dataset is licensed under CC BY 4.0; this does
+not assign a license to the code.

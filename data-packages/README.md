@@ -1,8 +1,9 @@
 # Downloadable input packages
 
 Dataset DOI: [10.5281/zenodo.25383933](https://doi.org/10.5281/zenodo.25383933).
-The DOI has been reserved and uploads are in progress. Package checksums remain
-unchanged; public download URLs will be added after publication and verification.
+Both packages are published. Downloads use this fixed version; the
+[all-versions DOI](https://doi.org/10.5281/zenodo.25383932) groups dataset releases.
+Package checksums are unchanged. The dataset license is CC BY 4.0.
 
 Both required data packages are now complete. The original ice cache and all
 three fold files were downloaded and verified, and the complete archive was
@@ -77,26 +78,25 @@ release. Requiring completeness or checking production/validation
 readiness exits with status 2 while required files remain absent. Verification
 never turns a partial package into a complete dataset.
 
-## Download after hosting
+## Download from Zenodo
 
-The Zenodo DOI is reserved; **file-download URLs have not been verified yet**.
-The catalog deliberately uses `download_url: null`. Finish uploading and
-publishing the exact ZIPs, then set their
-URLs in `catalog.json`; preserve the recorded sizes and SHA-256 checksums.
-Then users can run:
+The catalog contains verified public links pinned to Zenodo record 25383933.
+From the repository root, download and install both packages:
 
 ```bash
 python tools/data_packages.py download --package shared-inputs
 python tools/data_packages.py download --package sequential-inputs
+python tools/data_packages.py check --workflow validation
 ```
 
-Alternatively, pass an explicit archive URL:
+For the standalone snapshot, only `shared-inputs` is needed. The
+[publication verification report](../provenance/zenodo_download_verification.json)
+records matching published sizes and MD5 checksums against the complete local
+archives and successful anonymous ZIP-header requests. The public ZIPs were not
+downloaded in full again; the downloader checks full SHA-256 on every download.
 
-```bash
-python tools/data_packages.py download --package shared-inputs --url https://YOUR-ARCHIVE/shared-inputs-2026-12-18-v1.zip
-```
-
-Download checks the bytes against the repository's catalog before installation.
+Download checks the bytes against the repository's catalog and installs the
+package automatically.
 The installer checks archive membership, rejects unsafe paths/symlinks, and hashes
 every extracted file. Interrupted or mismatching downloads retain a `.partial`
 file; there is no silent resume or overwrite. A local `--archive` installation
@@ -113,7 +113,7 @@ python examples/snapshot_5ka/run.py preflight --suite runs/5ka-from-package
 python examples/snapshot_5ka/run.py run --suite runs/5ka-from-package --device cuda
 ```
 
-Once the sequential package is complete, the production/validation guides use:
+The production/validation guides use:
 
 ```text
 --historical-inputs data/packages/shared-inputs
@@ -157,5 +157,6 @@ The catalog/manifests are refreshed for that release and should be committed
 together with its code. The optional [raster metadata](raster_metadata.json) and
 [data dictionary](DATA_DICTIONARY.md) describe this original shared dataset.
 
-Data sources, redistribution terms and a code/data citation still need author
-review before public release. The archive build does not publish any files.
+The published dataset supplies its own license and citation metadata. Code
+licensing and the manuscript citation remain separate author decisions.
+The archive build does not publish any files.
