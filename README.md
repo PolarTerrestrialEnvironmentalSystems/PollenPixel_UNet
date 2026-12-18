@@ -1,33 +1,59 @@
-# PollenPixel U-Net — manuscript code
+# PollenPixel U-Net — manuscript workflows
 
-Version D palaeo-land-cover reconstruction, with a **5,000 years BP** example.
-This is a new repository assembled from the code used for the December 2026 D
-reconstruction. The historical trainer and scientific adapters are preserved
-byte for byte. The primary example trains a standalone 5 ka snapshot from fresh
-weights and the modern-map anchor. A separate tool replays the sequential run.
+This repository contains the version D workflows used for the manuscript:
+the full sequential land-cover reconstruction and three separate sequential
+spatial-validation chains. A standalone 5 ka snapshot is provided as a smaller
+example. The historical scientific engines are preserved byte for byte.
 
-## Included
+| Directory | Purpose |
+|---|---|
+| [workflows/sequential_reconstruction/](workflows/sequential_reconstruction/README.md) | Main D production chain: 1,000–20,000 BP, 39 ages. |
+| [workflows/sequential_spatial_validation/](workflows/sequential_spatial_validation/README.md) | Three D fold-specific chains: 39 ages per fold, 117 fits. |
+| [workflows/map_postprocessing/](workflows/map_postprocessing/README.md) | Final prescribed ice/freshwater export processing. |
+| [examples/snapshot_5ka/](examples/snapshot_5ka/README.md) | Smaller independent 5 ka fit, with fresh weights and a modern-map anchor. |
+| [examples/sequential_5ka_replay/](examples/sequential_5ka_replay/README.md) | Reference production maps and optional replay of one sequential age. |
 
-- `workflows/production/`: original sequential map-production engine. It also
-  contains B for provenance; the example tools accept **D only**.
-- `workflows/spatial_validation/`: three D spatial holdout chains, their
-  training-only normalization/statistics and evaluation implementation.
-- `workflows/sensitivity/`: independent D snapshots with normal/reduced labels.
-- `workflows/postprocessing/`: final prescribed ice and Natural Earth freshwater
-  export processing.
-- `examples/5ka/`: original D Gaussian128 map and final postprocessed map, with
-  source hashes, corrected observer votes and the frozen export masks.
-- `tools/single_age.py`: export, verify and replay a completed 5 ka production
-  runtime with its exact inputs and predecessor weights.
-- `tools/snapshot_5ka.py`: prepare, check and train a fresh D snapshot without
-  any historical checkpoint or predecessor prediction/confidence.
+## Main manuscript workflows
 
-See [methods](docs/methods.md), [data requirements](docs/data.md) and
-[source provenance](provenance/sources.json).
+Start with the [sequential reconstruction guide](workflows/sequential_reconstruction/README.md)
+and [spatial-validation guide](workflows/sequential_spatial_validation/README.md).
+Both advance from 1,000 to 20,000 BP in 500-year increments. Later ages load their
+own chain's preceding final weights and Gaussian128 map/confidence, with a fresh
+AdamW optimizer at each age. The validation chains use their own fixed geography,
+training-only normalization/statistics and predecessor outputs. They never use
+production-chain weights or predictions.
 
-## Install
+The production engine was originally packaged with B and D. Its source is
+retained for provenance; the main guide and `submit_d.py` select only D for
+training. The validation engine contains the three D folds.
 
-Use Python 3.11 or 3.12 in a separate environment. Install a PyTorch build suitable
+See [methods](docs/methods.md), [input requirements](docs/data.md) and
+[source provenance](provenance/sources.json). Exact reproduction requires the
+original source inputs, corrected labels for all 39 ages, cached dynamic ice
+and original fold layouts. Those full inputs and an exact software-environment
+archive are not bundled here, and a complete sequential rerun has not been
+performed locally.
+
+## Smaller snapshot example
+
+The [5 ka snapshot](examples/snapshot_5ka/README.md) needs no preceding timeslice
+or trained checkpoint. From the repository root:
+
+```bash
+python examples/snapshot_5ka/run.py prepare --historical-inputs /path/to/shared-inputs --suite runs/5ka-snapshot
+python examples/snapshot_5ka/run.py preflight --suite runs/5ka-snapshot
+python examples/snapshot_5ka/run.py run --suite runs/5ka-snapshot --device cuda
+```
+
+Its 5 ka observer labels and prescribed ice are included. Five shared predictor,
+modern-map and supporting files remain external. Preparation and a real-data
+base-64 U-Net CPU forward/backward passed locally; the 1,500-update fit has not
+been started. This independent example generally produces a different map from
+the sequential manuscript reconstruction.
+
+## Environment and checks
+
+Use Python 3.11 or 3.12 and a separate environment. Install a PyTorch build suitable
 for your GPU, followed by:
 
 ```bash
@@ -36,91 +62,24 @@ python tools/check_repository.py
 python -m unittest discover -s tests -v
 ```
 
-Dependencies are an import inventory, not the original Albedo environment lock.
-Record your Python, CUDA and library versions with any new result. Full-grid
-inference uses substantial RAM (the probability cube alone is about 9 GB).
-The production allocation used one A100 and 64 GB host RAM.
+`requirements.txt` is an import inventory, not the original Albedo environment
+lock. Record Python, CUDA and dependency versions for new runs. Original jobs
+requested one A100 and 64 GB host RAM per fit; the full-grid probability cube
+alone uses about 9 GB. Archived cluster launchers include original account and
+environment paths; review those for your system before submission.
 
-## Train the standalone 5 ka snapshot
+## Data and availability
 
-Provide the five shared inputs listed in [the snapshot guide](docs/snapshot.md).
-No 4.5 ka files or 5 ka trained checkpoint are needed:
+Large data belong in `data/` (ignored by Git) and a separate research data archive.
+The 3.4 GB predictor raster and original modern map remain outside this repo.
+Included files comprise the 26 MB corrected 5 ka votes, example masks, production
+reference maps, code and provenance. Every repository file is below 45 MiB.
 
-```bash
-python tools/snapshot_5ka.py prepare --historical-inputs /path/to/shared-inputs --suite runs/5ka-snapshot
-python tools/snapshot_5ka.py preflight --suite runs/5ka-snapshot
-python tools/snapshot_5ka.py run --suite runs/5ka-snapshot --device cuda
-```
+The [single-age replay guide](examples/sequential_5ka_replay/README.md) describes
+which completed-run checkpoints and confidence files are still needed to replay
+the saved production 5 ka map. A fresh full chain starts at 1 ka and generates
+its own predecessors; it does not need those completed-run checkpoints.
 
-The run trains the real base-64 D U-Net for 1500 optimizer updates with fresh
-AdamW, modern map in both categorical inputs, and the included corrected 5 ka
-observer votes. It writes the final checkpoint and four map/confidence pairs;
-`gaussian_overlap128` is the primary output. This independent snapshot will
-generally differ from the sequential manuscript map supplied as a reference.
-Preparation and real-input CPU forward/backward passed locally; the prepared
-run is at `runs/5ka-snapshot/` (ignored by Git). The full fit has not been started.
-
-## Replay the original sequential 5 ka run
-
-The 5 ka run is a continuation from **4.5 ka**. Observer labels alone cannot
-reproduce it. Export its completed production runtime on a machine that has all
-of its inputs, the 4.5 ka predecessor checkpoint, and its final 5 ka checkpoint:
-
-```bash
-python tools/single_age.py export --runtime /path/to/chains/D_swept_onehot/5000 --destination /data/unet-5ka
-python tools/single_age.py verify --package /data/unet-5ka
-python tools/single_age.py infer --package /data/unet-5ka --output runs/5ka-inference --device cuda
-```
-
-`infer` reuses the saved final 5 ka weights and reproduces the unadjusted
-Gaussian probability average with overlap 128 and sigma 64. To rerun training
-from the saved 4.5 ka weights, with fresh AdamW:
-
-```bash
-python tools/single_age.py train --package /data/unet-5ka --output runs/5ka-training --device cuda
-```
-
-Training preserves the saved windows, class schema, statistics and random
-partition; it produces the four original inference variants. Floating point
-results can vary across hardware/software environments. `compare` checks raster
-grid and pixel values against the included unadjusted reference:
-
-```bash
-python tools/single_age.py compare --actual runs/5ka-inference/inference/landcover_LCov5000_predicted.tif --expected examples/5ka/landcover_LCov5000_raw.tif
-```
-
-The final ice/water-adjusted map requires the separate export processing step;
-its imposed categories are not model probabilities or sequential feedback.
-This part of the 5 ka workflow is runnable using only the included files:
-
-```bash
-python tools/postprocess_5ka.py --output runs/5ka-export/landcover_LCov5000_final.tif
-```
-
-It uses the original policy kernel and checks every output pixel against the
-included final reference map. Raw observer votes and the matching class CSV are
-included under `examples/5ka/observer_labels/LCov_5000/`; the label-ice mask is
-already derived from that source.
-
-## Data and repository size
-
-Large inputs belong in `data/` (ignored by Git) and eventually in a research data
-archive with a stable identifier. A single-age package still contains a 3.4 GB
-predictor raster, observer votes, confidence and checkpoints.
-Do not split these into Git commits just to evade file limits. The repository
-includes the 26 MB 5 ka vote raster, reference maps and masks; the complete input
-archive is separate. Every repository file is below the project's 45 MiB limit.
-
-**Current completeness:** code, 5 ka labels, reference maps and export masks are
-included, and the final export can be replayed locally.
-The standalone snapshot uses the available shared predictors and modern map
-and does not require the missing sequential checkpoints. The 3.4 GB predictor
-and 34 MB modern map remain outside this Git repository.
-For replay of the original sequential map, exact D predecessor weights and
-confidence and the final D checkpoint must still be transferred from the
-production run. No complete sequential D replay has been claimed. Older 5 ka checkpoints
-from other experiments must not be substituted.
-
-Publication still needs an author-selected code license, dataset redistribution
-terms, manuscript citation and a stable data-archive identifier. No license or
-external repository has been created on the authors' behalf.
+Publication still needs an author-selected code license, data redistribution
+terms, manuscript citation and stable data-archive identifier. No external
+repository or data archive has been published.

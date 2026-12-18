@@ -4,491 +4,494 @@
   "sources": {
     "production": {
       "source_directory": "something-old-new-sequential-BD-bundle",
-      "manifest_sha256": "46f842f9d461856afe7f86d336cbc3b19530b1a34a2098bc4b948ae673577841"
+      "manifest_sha256": "46f842f9d461856afe7f86d336cbc3b19530b1a34a2098bc4b948ae673577841",
+      "repository_directory": "workflows/sequential_reconstruction/engine"
     },
     "spatial_validation": {
       "source_directory": "something-old-new-spatial-D-bundle",
-      "manifest_sha256": "aeaeff1a9292bd0ba7da2b697902f65d8297816062d855b5de8f37ed63be7b90"
+      "manifest_sha256": "aeaeff1a9292bd0ba7da2b697902f65d8297816062d855b5de8f37ed63be7b90",
+      "repository_directory": "workflows/sequential_spatial_validation/engine"
     },
     "sensitivity": {
       "source_directory": "reviewer-snapshots-D-bundle",
-      "manifest_sha256": "30e2a125386990b24c0b11bb661dd000b30a05e3aa30ccdbcbdea9e3b71be6ed"
+      "manifest_sha256": "30e2a125386990b24c0b11bb661dd000b30a05e3aa30ccdbcbdea9e3b71be6ed",
+      "repository_directory": "examples/snapshot_5ka/engine"
     }
   },
   "files": {
-    "workflows/production/audit_ice_labels.py": {
+    "workflows/sequential_reconstruction/engine/audit_ice_labels.py": {
       "bytes": 4004,
       "sha256": "0df1309c2a6f57cac30a0adde14507c9814028897ed5e5230d2f9b63581c788d"
     },
-    "workflows/production/categorical_inputs.py": {
+    "workflows/sequential_reconstruction/engine/categorical_inputs.py": {
       "bytes": 7459,
       "sha256": "dde437c29405b21900fa6d4b13702851a2a3ba237ca4a6c7012e14b232aa315e"
     },
-    "workflows/production/compare_structure.py": {
+    "workflows/sequential_reconstruction/engine/compare_structure.py": {
       "bytes": 6559,
       "sha256": "62e3c6ac0a879aba115b2815aade60642e58797102b0985f04351683aa577772"
     },
-    "workflows/production/core.py": {
+    "workflows/sequential_reconstruction/engine/core.py": {
       "bytes": 14793,
       "sha256": "4f466806483507e3291d6c96afceee7d9fc50e353d20de504e5c8f5410a4ea8b"
     },
-    "workflows/production/experiment.py": {
+    "workflows/sequential_reconstruction/engine/experiment.py": {
       "bytes": 21530,
       "sha256": "eb520abe8729cca280ea2f62930cad0b81d351666af35226bf5e1cf489ed6870"
     },
-    "workflows/production/ice.py": {
+    "workflows/sequential_reconstruction/engine/ice.py": {
       "bytes": 14326,
       "sha256": "734e41429c0bd675fe04b4d1f8fce3a633e074b9fdc24b908ebebe3fb44cc5d1"
     },
-    "workflows/production/ice_union.py": {
+    "workflows/sequential_reconstruction/engine/ice_union.py": {
       "bytes": 4037,
       "sha256": "2844dad836ee146559d8fe5b0047ff83c0949fa91c114cb6eed59c5fb9f9d52c"
     },
-    "workflows/production/inference.py": {
+    "workflows/sequential_reconstruction/engine/inference.py": {
       "bytes": 6966,
       "sha256": "236f9c6c57efefd9b8f733e3e63348ceab3646cbabf2994ea59dae44241555ed"
     },
-    "workflows/production/policy.py": {
+    "workflows/sequential_reconstruction/engine/policy.py": {
       "bytes": 313,
       "sha256": "9729bebbbbe872c987732f9de234dfbdc2808e87de5773d0fbc809fd9d3b24b1"
     },
-    "workflows/production/prepare.sh": {
+    "workflows/sequential_reconstruction/engine/prepare.sh": {
       "bytes": 448,
       "sha256": "5c496b74fa72f0fb36b0b70d3abbc059edafd0c5ab9355fee67a15a1696cada3"
     },
-    "workflows/production/README.md": {
+    "workflows/sequential_reconstruction/engine/README.md": {
       "bytes": 8713,
       "sha256": "290aac23b5e3d1a1a5fb4eb3c07f3bfe598d8717526152f4ac451108b433d573"
     },
-    "workflows/production/reference/final_reconstruction.json": {
+    "workflows/sequential_reconstruction/engine/reference/final_reconstruction.json": {
       "bytes": 1202,
       "sha256": "efed80054a2940ac01e80f9291b40df1e01ae050b7512c46a975b4b7bd04f427"
     },
-    "workflows/production/reference/final_reconstruction.provenance.json": {
+    "workflows/sequential_reconstruction/engine/reference/final_reconstruction.provenance.json": {
       "bytes": 1834,
       "sha256": "25c3329d2050953ec06123b4f83f6edbb8f40e82e85806008620c819945e0754"
     },
-    "workflows/production/reference/FIRST_RELEASE_README.md": {
+    "workflows/sequential_reconstruction/engine/reference/FIRST_RELEASE_README.md": {
       "bytes": 12492,
       "sha256": "50abc6723f03ecc9725105995aeac06fab34469e91f6ed0e43cbc06e68027665"
     },
-    "workflows/production/reference/historical-input-manifest.json": {
+    "workflows/sequential_reconstruction/engine/reference/historical-input-manifest.json": {
       "bytes": 1632,
       "sha256": "19a328754019c94bf389e70bfadc6721a844e197a9138deaa0c5edb48094383f"
     },
-    "workflows/production/reference/predecessor-13500-manifest.json": {
+    "workflows/sequential_reconstruction/engine/reference/predecessor-13500-manifest.json": {
       "bytes": 719,
       "sha256": "9505261921963a496a4f27d4b4b232a93b7daceb9d65c8f901454a66a8191637"
     },
-    "workflows/production/reference/spatial_fold_01.json": {
+    "workflows/sequential_reconstruction/engine/reference/spatial_fold_01.json": {
       "bytes": 1389104,
       "sha256": "d08980889bc0a8c8262635670d7fdfac4f086ef4bb63fcfeb349ec999a8a8619"
     },
-    "workflows/production/reference/TUNING_METHODS.md": {
+    "workflows/sequential_reconstruction/engine/reference/TUNING_METHODS.md": {
       "bytes": 5426,
       "sha256": "1505e43c9fb52f8d45bde2727d8022d02bc6887b978a4d1c1de5c9f7686a6cb6"
     },
-    "workflows/production/sequential.py": {
+    "workflows/sequential_reconstruction/engine/sequential.py": {
       "bytes": 16215,
       "sha256": "2e9aa53d399a623393672008ef5b35321fc590f0f9407756e50da1035cbd3b8a"
     },
-    "workflows/production/source/config/__init__.py": {
+    "workflows/sequential_reconstruction/engine/source/config/__init__.py": {
       "bytes": 80,
       "sha256": "b6f6ff474ef8132fa46eef795507d804dcd69ed67d8e66d918b450c1d145254e"
     },
-    "workflows/production/source/data/dataloader.py": {
+    "workflows/sequential_reconstruction/engine/source/data/dataloader.py": {
       "bytes": 9556,
       "sha256": "adf72e3a211f336a5c4f98a3ee2586af1b1148740cd3af0a94cf27cf18abe6c2"
     },
-    "workflows/production/source/losses/paleo.py": {
+    "workflows/sequential_reconstruction/engine/source/losses/paleo.py": {
       "bytes": 11803,
       "sha256": "47fc3e7cd0dafbf769e7fb111c4d0cf6674de660a59008b6d765245baa5642cf"
     },
-    "workflows/production/source/models/unet.py": {
+    "workflows/sequential_reconstruction/engine/source/models/unet.py": {
       "bytes": 2707,
       "sha256": "92cef6742bffa11439e0af6858ecba5d3189c43b8541fbade922dd2490729e4c"
     },
-    "workflows/production/source/train_timeslices.py": {
+    "workflows/sequential_reconstruction/engine/source/train_timeslices.py": {
       "bytes": 87262,
       "sha256": "5632d6cb611bc8d7c6b59684a659bc64d1e4b41c527d7ac7f853246f00b5e96a"
     },
-    "workflows/production/source/utils/dist_matrix.py": {
+    "workflows/sequential_reconstruction/engine/source/utils/dist_matrix.py": {
       "bytes": 2226,
       "sha256": "687646db2f17f98ce48b9c9f8d88ed57b408a20b9e236b8861a723591ae5165e"
     },
-    "workflows/production/source/utils/dist_matrix2.py": {
+    "workflows/sequential_reconstruction/engine/source/utils/dist_matrix2.py": {
       "bytes": 2284,
       "sha256": "9560c6c727b2ab5898fe5377e5be78ac7475066e9361de18ab058b3c45f6fea2"
     },
-    "workflows/production/source/utils/raster_grid.py": {
+    "workflows/sequential_reconstruction/engine/source/utils/raster_grid.py": {
       "bytes": 2607,
       "sha256": "383e72a39041dc5e5f8afe578868b41b5d45d9186b2eeb68ce16817bf4eef654"
     },
-    "workflows/production/status.py": {
+    "workflows/sequential_reconstruction/engine/status.py": {
       "bytes": 690,
       "sha256": "9d34dd72d4417e261ddbcd85f4f6e223f514b72d5762f767fbb7ffa80d8c40ee"
     },
-    "workflows/production/submit.py": {
+    "workflows/sequential_reconstruction/engine/submit.py": {
       "bytes": 2424,
       "sha256": "2825ccbcdaf704494ab4bf00fc8ae7423ccbbe3214b6b9b2c29ae4d223c0578d"
     },
-    "workflows/production/submit.sh": {
+    "workflows/sequential_reconstruction/engine/submit.sh": {
       "bytes": 317,
       "sha256": "56048c03e0d1a6327bd06cacec49bc1d8c0e7c0ecf369d304016e368b7bfa924"
     },
-    "workflows/production/temporal.py": {
+    "workflows/sequential_reconstruction/engine/temporal.py": {
       "bytes": 1404,
       "sha256": "aa714fbc96127d8e4f011b4f627de6031b165ec0f29ad335bdfe60c8f7fe5906"
     },
-    "workflows/production/worker.sbatch": {
+    "workflows/sequential_reconstruction/engine/worker.sbatch": {
       "bytes": 684,
       "sha256": "02b3d03f128867ccf67d7b0e68b7c644fd48048a6a4869951c89a50e982f262c"
     },
-    "workflows/production/manifest.json": {
+    "workflows/sequential_reconstruction/engine/manifest.json": {
       "bytes": 3143,
       "sha256": "46f842f9d461856afe7f86d336cbc3b19530b1a34a2098bc4b948ae673577841"
     },
-    "workflows/spatial_validation/audit_ice_labels.py": {
+    "workflows/sequential_spatial_validation/engine/audit_ice_labels.py": {
       "bytes": 4004,
       "sha256": "0df1309c2a6f57cac30a0adde14507c9814028897ed5e5230d2f9b63581c788d"
     },
-    "workflows/spatial_validation/categorical_inputs.py": {
+    "workflows/sequential_spatial_validation/engine/categorical_inputs.py": {
       "bytes": 7459,
       "sha256": "dde437c29405b21900fa6d4b13702851a2a3ba237ca4a6c7012e14b232aa315e"
     },
-    "workflows/spatial_validation/compare_structure.py": {
+    "workflows/sequential_spatial_validation/engine/compare_structure.py": {
       "bytes": 6559,
       "sha256": "62e3c6ac0a879aba115b2815aade60642e58797102b0985f04351683aa577772"
     },
-    "workflows/spatial_validation/core.py": {
+    "workflows/sequential_spatial_validation/engine/core.py": {
       "bytes": 15188,
       "sha256": "b26e95b23373e91c7a4cd96ead553dbecbe09dccc79ac849eb0e92b5b995f059"
     },
-    "workflows/spatial_validation/experiment.py": {
+    "workflows/sequential_spatial_validation/engine/experiment.py": {
       "bytes": 21098,
       "sha256": "6957f8e542fb6c1ebfd27f107129fdf1edf79a3e6432d3abc2fb7e289bb4f7fe"
     },
-    "workflows/spatial_validation/fold_geometry.py": {
+    "workflows/sequential_spatial_validation/engine/fold_geometry.py": {
       "bytes": 9451,
       "sha256": "69de711fea5d31f073a5c3f3ae58ad4ce5ef2a2b7f800a180c82ce2451b08e4f"
     },
-    "workflows/spatial_validation/ice.py": {
+    "workflows/sequential_spatial_validation/engine/ice.py": {
       "bytes": 14326,
       "sha256": "734e41429c0bd675fe04b4d1f8fce3a633e074b9fdc24b908ebebe3fb44cc5d1"
     },
-    "workflows/spatial_validation/ice_union.py": {
+    "workflows/sequential_spatial_validation/engine/ice_union.py": {
       "bytes": 4037,
       "sha256": "2844dad836ee146559d8fe5b0047ff83c0949fa91c114cb6eed59c5fb9f9d52c"
     },
-    "workflows/spatial_validation/inference.py": {
+    "workflows/sequential_spatial_validation/engine/inference.py": {
       "bytes": 7161,
       "sha256": "285f0b42b000bdb8f9e6d270ddf9b0345bca6619b5b12fdb7e06a87cf6c7c280"
     },
-    "workflows/spatial_validation/policy.py": {
+    "workflows/sequential_spatial_validation/engine/policy.py": {
       "bytes": 311,
       "sha256": "46bd8a954314232189ac5c5526aa4b03f198619b22506f2693e7a14263fa03d2"
     },
-    "workflows/spatial_validation/prepare.sh": {
+    "workflows/sequential_spatial_validation/engine/prepare.sh": {
       "bytes": 448,
       "sha256": "5c496b74fa72f0fb36b0b70d3abbc059edafd0c5ab9355fee67a15a1696cada3"
     },
-    "workflows/spatial_validation/README.md": {
+    "workflows/sequential_spatial_validation/engine/README.md": {
       "bytes": 10270,
       "sha256": "8d026d0048a289d7500759fb224e45a19f0d2db8197a153b880a9bf401342de1"
     },
-    "workflows/spatial_validation/reference/final_reconstruction.json": {
+    "workflows/sequential_spatial_validation/engine/reference/final_reconstruction.json": {
       "bytes": 1202,
       "sha256": "efed80054a2940ac01e80f9291b40df1e01ae050b7512c46a975b4b7bd04f427"
     },
-    "workflows/spatial_validation/reference/final_reconstruction.provenance.json": {
+    "workflows/sequential_spatial_validation/engine/reference/final_reconstruction.provenance.json": {
       "bytes": 1834,
       "sha256": "25c3329d2050953ec06123b4f83f6edbb8f40e82e85806008620c819945e0754"
     },
-    "workflows/spatial_validation/reference/FIRST_RELEASE_README.md": {
+    "workflows/sequential_spatial_validation/engine/reference/FIRST_RELEASE_README.md": {
       "bytes": 12492,
       "sha256": "50abc6723f03ecc9725105995aeac06fab34469e91f6ed0e43cbc06e68027665"
     },
-    "workflows/spatial_validation/reference/fold_reference.json": {
+    "workflows/sequential_spatial_validation/engine/reference/fold_reference.json": {
       "bytes": 390,
       "sha256": "bbbbc2868adef46de493db384a77b0095c532078004759d81170ea926b3552f1"
     },
-    "workflows/spatial_validation/reference/historical-input-manifest.json": {
+    "workflows/sequential_spatial_validation/engine/reference/historical-input-manifest.json": {
       "bytes": 1632,
       "sha256": "19a328754019c94bf389e70bfadc6721a844e197a9138deaa0c5edb48094383f"
     },
-    "workflows/spatial_validation/reference/predecessor-13500-manifest.json": {
+    "workflows/sequential_spatial_validation/engine/reference/predecessor-13500-manifest.json": {
       "bytes": 719,
       "sha256": "9505261921963a496a4f27d4b4b232a93b7daceb9d65c8f901454a66a8191637"
     },
-    "workflows/spatial_validation/reference/spatial_fold_01.json": {
+    "workflows/sequential_spatial_validation/engine/reference/spatial_fold_01.json": {
       "bytes": 1389104,
       "sha256": "d08980889bc0a8c8262635670d7fdfac4f086ef4bb63fcfeb349ec999a8a8619"
     },
-    "workflows/spatial_validation/reference/TUNING_METHODS.md": {
+    "workflows/sequential_spatial_validation/engine/reference/TUNING_METHODS.md": {
       "bytes": 5426,
       "sha256": "1505e43c9fb52f8d45bde2727d8022d02bc6887b978a4d1c1de5c9f7686a6cb6"
     },
-    "workflows/spatial_validation/sequential.py": {
+    "workflows/sequential_spatial_validation/engine/sequential.py": {
       "bytes": 13849,
       "sha256": "14f244c21ffc4f882cbf353782d6a62c2854de0ddd341e0629c3224624a904d0"
     },
-    "workflows/spatial_validation/source/config/__init__.py": {
+    "workflows/sequential_spatial_validation/engine/source/config/__init__.py": {
       "bytes": 80,
       "sha256": "b6f6ff474ef8132fa46eef795507d804dcd69ed67d8e66d918b450c1d145254e"
     },
-    "workflows/spatial_validation/source/data/dataloader.py": {
+    "workflows/sequential_spatial_validation/engine/source/data/dataloader.py": {
       "bytes": 9556,
       "sha256": "adf72e3a211f336a5c4f98a3ee2586af1b1148740cd3af0a94cf27cf18abe6c2"
     },
-    "workflows/spatial_validation/source/losses/paleo.py": {
+    "workflows/sequential_spatial_validation/engine/source/losses/paleo.py": {
       "bytes": 11803,
       "sha256": "47fc3e7cd0dafbf769e7fb111c4d0cf6674de660a59008b6d765245baa5642cf"
     },
-    "workflows/spatial_validation/source/models/unet.py": {
+    "workflows/sequential_spatial_validation/engine/source/models/unet.py": {
       "bytes": 2707,
       "sha256": "92cef6742bffa11439e0af6858ecba5d3189c43b8541fbade922dd2490729e4c"
     },
-    "workflows/spatial_validation/source/train_timeslices.py": {
+    "workflows/sequential_spatial_validation/engine/source/train_timeslices.py": {
       "bytes": 87262,
       "sha256": "5632d6cb611bc8d7c6b59684a659bc64d1e4b41c527d7ac7f853246f00b5e96a"
     },
-    "workflows/spatial_validation/source/utils/dist_matrix.py": {
+    "workflows/sequential_spatial_validation/engine/source/utils/dist_matrix.py": {
       "bytes": 2226,
       "sha256": "687646db2f17f98ce48b9c9f8d88ed57b408a20b9e236b8861a723591ae5165e"
     },
-    "workflows/spatial_validation/source/utils/dist_matrix2.py": {
+    "workflows/sequential_spatial_validation/engine/source/utils/dist_matrix2.py": {
       "bytes": 2284,
       "sha256": "9560c6c727b2ab5898fe5377e5be78ac7475066e9361de18ab058b3c45f6fea2"
     },
-    "workflows/spatial_validation/source/utils/raster_grid.py": {
+    "workflows/sequential_spatial_validation/engine/source/utils/raster_grid.py": {
       "bytes": 2607,
       "sha256": "383e72a39041dc5e5f8afe578868b41b5d45d9186b2eeb68ce16817bf4eef654"
     },
-    "workflows/spatial_validation/spatial_support.py": {
+    "workflows/sequential_spatial_validation/engine/spatial_support.py": {
       "bytes": 17726,
       "sha256": "6463f6c7efdbb63be82321b8856b16d80b2acbda8193c0bfb1445fb89b532d86"
     },
-    "workflows/spatial_validation/status.py": {
+    "workflows/sequential_spatial_validation/engine/status.py": {
       "bytes": 690,
       "sha256": "9d34dd72d4417e261ddbcd85f4f6e223f514b72d5762f767fbb7ffa80d8c40ee"
     },
-    "workflows/spatial_validation/submit.py": {
+    "workflows/sequential_spatial_validation/engine/submit.py": {
       "bytes": 2422,
       "sha256": "88ff64891ac537278b4b33d86884160dd3dfa5424b0b13c8307d054e84894ac6"
     },
-    "workflows/spatial_validation/submit.sh": {
+    "workflows/sequential_spatial_validation/engine/submit.sh": {
       "bytes": 317,
       "sha256": "56048c03e0d1a6327bd06cacec49bc1d8c0e7c0ecf369d304016e368b7bfa924"
     },
-    "workflows/spatial_validation/temporal.py": {
+    "workflows/sequential_spatial_validation/engine/temporal.py": {
       "bytes": 1404,
       "sha256": "aa714fbc96127d8e4f011b4f627de6031b165ec0f29ad335bdfe60c8f7fe5906"
     },
-    "workflows/spatial_validation/worker.sbatch": {
+    "workflows/sequential_spatial_validation/engine/worker.sbatch": {
       "bytes": 684,
       "sha256": "02b3d03f128867ccf67d7b0e68b7c644fd48048a6a4869951c89a50e982f262c"
     },
-    "workflows/spatial_validation/manifest.json": {
+    "workflows/sequential_spatial_validation/engine/manifest.json": {
       "bytes": 3437,
       "sha256": "aeaeff1a9292bd0ba7da2b697902f65d8297816062d855b5de8f37ed63be7b90"
     },
-    "workflows/sensitivity/categorical_inputs.py": {
+    "examples/snapshot_5ka/engine/categorical_inputs.py": {
       "bytes": 7459,
       "sha256": "dde437c29405b21900fa6d4b13702851a2a3ba237ca4a6c7012e14b232aa315e"
     },
-    "workflows/sensitivity/core.py": {
+    "examples/snapshot_5ka/engine/core.py": {
       "bytes": 14793,
       "sha256": "4f466806483507e3291d6c96afceee7d9fc50e353d20de504e5c8f5410a4ea8b"
     },
-    "workflows/sensitivity/experiment.py": {
+    "examples/snapshot_5ka/engine/experiment.py": {
       "bytes": 22148,
       "sha256": "6cea3c4adaefe6f31627df6e0b238146688d6371059bbda7a1ef7fec2d6e7683"
     },
-    "workflows/sensitivity/ice.py": {
+    "examples/snapshot_5ka/engine/ice.py": {
       "bytes": 14326,
       "sha256": "734e41429c0bd675fe04b4d1f8fce3a633e074b9fdc24b908ebebe3fb44cc5d1"
     },
-    "workflows/sensitivity/ice_union.py": {
+    "examples/snapshot_5ka/engine/ice_union.py": {
       "bytes": 4037,
       "sha256": "2844dad836ee146559d8fe5b0047ff83c0949fa91c114cb6eed59c5fb9f9d52c"
     },
-    "workflows/sensitivity/inference.py": {
+    "examples/snapshot_5ka/engine/inference.py": {
       "bytes": 6966,
       "sha256": "236f9c6c57efefd9b8f733e3e63348ceab3646cbabf2994ea59dae44241555ed"
     },
-    "workflows/sensitivity/policy.py": {
+    "examples/snapshot_5ka/engine/policy.py": {
       "bytes": 531,
       "sha256": "bcf011e8f7b811ab93cc6ad997074e515d6b7ade34dd2300c399945589e52da5"
     },
-    "workflows/sensitivity/prepare.sh": {
+    "examples/snapshot_5ka/engine/prepare.sh": {
       "bytes": 441,
       "sha256": "51f5411ec595f5d4ff7b587e488ef176bd30695ecc69b2cd9edbc21451f35e84"
     },
-    "workflows/sensitivity/README.md": {
+    "examples/snapshot_5ka/engine/README.md": {
       "bytes": 7637,
       "sha256": "1330d16d6ff0e4eb0db71f7cf94b1a7910bf63f18b65e5d244c3611485360efb"
     },
-    "workflows/sensitivity/reference/final_reconstruction.json": {
+    "examples/snapshot_5ka/engine/reference/final_reconstruction.json": {
       "bytes": 1202,
       "sha256": "efed80054a2940ac01e80f9291b40df1e01ae050b7512c46a975b4b7bd04f427"
     },
-    "workflows/sensitivity/reference/final_reconstruction.provenance.json": {
+    "examples/snapshot_5ka/engine/reference/final_reconstruction.provenance.json": {
       "bytes": 1834,
       "sha256": "25c3329d2050953ec06123b4f83f6edbb8f40e82e85806008620c819945e0754"
     },
-    "workflows/sensitivity/reference/FIRST_RELEASE_README.md": {
+    "examples/snapshot_5ka/engine/reference/FIRST_RELEASE_README.md": {
       "bytes": 12492,
       "sha256": "50abc6723f03ecc9725105995aeac06fab34469e91f6ed0e43cbc06e68027665"
     },
-    "workflows/sensitivity/reference/historical-input-manifest.json": {
+    "examples/snapshot_5ka/engine/reference/historical-input-manifest.json": {
       "bytes": 1632,
       "sha256": "19a328754019c94bf389e70bfadc6721a844e197a9138deaa0c5edb48094383f"
     },
-    "workflows/sensitivity/reference/predecessor-13500-manifest.json": {
+    "examples/snapshot_5ka/engine/reference/predecessor-13500-manifest.json": {
       "bytes": 719,
       "sha256": "9505261921963a496a4f27d4b4b232a93b7daceb9d65c8f901454a66a8191637"
     },
-    "workflows/sensitivity/reference/spatial_fold_01.json": {
+    "examples/snapshot_5ka/engine/reference/spatial_fold_01.json": {
       "bytes": 1389104,
       "sha256": "d08980889bc0a8c8262635670d7fdfac4f086ef4bb63fcfeb349ec999a8a8619"
     },
-    "workflows/sensitivity/reference/TUNING_METHODS.md": {
+    "examples/snapshot_5ka/engine/reference/TUNING_METHODS.md": {
       "bytes": 5426,
       "sha256": "1505e43c9fb52f8d45bde2727d8022d02bc6887b978a4d1c1de5c9f7686a6cb6"
     },
-    "workflows/sensitivity/snapshots.py": {
+    "examples/snapshot_5ka/engine/snapshots.py": {
       "bytes": 11148,
       "sha256": "2e5be733632cef635c9ce4725159f92f0019b60d65ebd11123f6ba68537585d8"
     },
-    "workflows/sensitivity/source/config/__init__.py": {
+    "examples/snapshot_5ka/engine/source/config/__init__.py": {
       "bytes": 80,
       "sha256": "b6f6ff474ef8132fa46eef795507d804dcd69ed67d8e66d918b450c1d145254e"
     },
-    "workflows/sensitivity/source/data/dataloader.py": {
+    "examples/snapshot_5ka/engine/source/data/dataloader.py": {
       "bytes": 9556,
       "sha256": "adf72e3a211f336a5c4f98a3ee2586af1b1148740cd3af0a94cf27cf18abe6c2"
     },
-    "workflows/sensitivity/source/losses/paleo.py": {
+    "examples/snapshot_5ka/engine/source/losses/paleo.py": {
       "bytes": 11803,
       "sha256": "47fc3e7cd0dafbf769e7fb111c4d0cf6674de660a59008b6d765245baa5642cf"
     },
-    "workflows/sensitivity/source/models/unet.py": {
+    "examples/snapshot_5ka/engine/source/models/unet.py": {
       "bytes": 2707,
       "sha256": "92cef6742bffa11439e0af6858ecba5d3189c43b8541fbade922dd2490729e4c"
     },
-    "workflows/sensitivity/source/train_timeslices.py": {
+    "examples/snapshot_5ka/engine/source/train_timeslices.py": {
       "bytes": 87262,
       "sha256": "5632d6cb611bc8d7c6b59684a659bc64d1e4b41c527d7ac7f853246f00b5e96a"
     },
-    "workflows/sensitivity/source/utils/dist_matrix.py": {
+    "examples/snapshot_5ka/engine/source/utils/dist_matrix.py": {
       "bytes": 2226,
       "sha256": "687646db2f17f98ce48b9c9f8d88ed57b408a20b9e236b8861a723591ae5165e"
     },
-    "workflows/sensitivity/source/utils/dist_matrix2.py": {
+    "examples/snapshot_5ka/engine/source/utils/dist_matrix2.py": {
       "bytes": 2284,
       "sha256": "9560c6c727b2ab5898fe5377e5be78ac7475066e9361de18ab058b3c45f6fea2"
     },
-    "workflows/sensitivity/source/utils/raster_grid.py": {
+    "examples/snapshot_5ka/engine/source/utils/raster_grid.py": {
       "bytes": 2607,
       "sha256": "383e72a39041dc5e5f8afe578868b41b5d45d9186b2eeb68ce16817bf4eef654"
     },
-    "workflows/sensitivity/status.py": {
+    "examples/snapshot_5ka/engine/status.py": {
       "bytes": 1176,
       "sha256": "c632f4fe33280e03526d0fec2e281c0cc2b30ce2a0cc3d0e9ca3a1069e3116da"
     },
-    "workflows/sensitivity/submit.py": {
+    "examples/snapshot_5ka/engine/submit.py": {
       "bytes": 2670,
       "sha256": "33c08cda60f8ae62a2476ed71bc33d2b840b46209b28a2f6f9e4182874c375e0"
     },
-    "workflows/sensitivity/submit.sh": {
+    "examples/snapshot_5ka/engine/submit.sh": {
       "bytes": 317,
       "sha256": "56048c03e0d1a6327bd06cacec49bc1d8c0e7c0ecf369d304016e368b7bfa924"
     },
-    "workflows/sensitivity/support.py": {
+    "examples/snapshot_5ka/engine/support.py": {
       "bytes": 4150,
       "sha256": "b069db780c8e8fbb99bdd179820471749d256b5889e13901a984de0f992ccd95"
     },
-    "workflows/sensitivity/temporal.py": {
+    "examples/snapshot_5ka/engine/temporal.py": {
       "bytes": 1404,
       "sha256": "aa714fbc96127d8e4f011b4f627de6031b165ec0f29ad335bdfe60c8f7fe5906"
     },
-    "workflows/sensitivity/worker.sbatch": {
+    "examples/snapshot_5ka/engine/worker.sbatch": {
       "bytes": 690,
       "sha256": "77ccb4d36cc24d3bc9ec5699a8a42a5441906b6fa2bd5e5c67bf56da42e7fce4"
     },
-    "workflows/sensitivity/manifest.json": {
+    "examples/snapshot_5ka/engine/manifest.json": {
       "bytes": 3036,
       "sha256": "30e2a125386990b24c0b11bb661dd000b30a05e3aa30ccdbcbdea9e3b71be6ed"
     },
-    "workflows/postprocessing/apply_striped.py": {
+    "workflows/map_postprocessing/engine/apply_striped.py": {
       "bytes": 6594,
       "sha256": "b9bcc361f565b5310e5088d49643c17fc9864822af864c0497d5963c4e612bec"
     },
-    "workflows/postprocessing/archive_batch_metadata.py": {
+    "workflows/map_postprocessing/engine/archive_batch_metadata.py": {
       "bytes": 1583,
       "sha256": "193c3b01f680d5f5a8b50d8ab97dd7a33d8476e2c3f9652abee997f491eb9fa1"
     },
-    "workflows/postprocessing/download_natural_earth.py": {
+    "workflows/map_postprocessing/engine/download_natural_earth.py": {
       "bytes": 2430,
       "sha256": "f79eb7fa4e8df2bd0138d4976513cc1663c9ebe3d3da7c882f340e6200384444"
     },
-    "workflows/postprocessing/D_BATCH.md": {
+    "workflows/map_postprocessing/engine/D_BATCH.md": {
       "bytes": 4175,
       "sha256": "d96518c3483b7405489fe5d6fad2e5371193b7d5344a26c3d583bea0f0aed534"
     },
-    "workflows/postprocessing/label_ice_policy.py": {
+    "workflows/map_postprocessing/engine/label_ice_policy.py": {
       "bytes": 5157,
       "sha256": "2d1a4ecedbd043ada58d3721fbff194785bd6d5ffb8a1bb95a93cbdb7a656a21"
     },
-    "workflows/postprocessing/README.md": {
+    "workflows/map_postprocessing/engine/README.md": {
       "bytes": 9940,
       "sha256": "e345658f44b8c730f80f3038082637cc1e84b6d248051836bb83c4359330f356"
     },
-    "workflows/postprocessing/summarize_batch.py": {
+    "workflows/map_postprocessing/engine/summarize_batch.py": {
       "bytes": 1604,
       "sha256": "db32dead92b2513521adaad0632193ed54b08452da4e4b988ea535528bbb1e28"
     },
-    "workflows/postprocessing/test_water_postprocess.py": {
+    "workflows/map_postprocessing/engine/test_water_postprocess.py": {
       "bytes": 3289,
       "sha256": "85d1e1cd47c77c2ed5ddee6bbf00e424b65ddc8ae7b5f32413899fce4f50fc01"
     },
-    "workflows/postprocessing/validate_available_postprocess.py": {
+    "workflows/map_postprocessing/engine/validate_available_postprocess.py": {
       "bytes": 4572,
       "sha256": "f17b6d148ba1682298d1bde4fd968dcedfb219ba804b253c5c2b4e8359233ef4"
     },
-    "workflows/postprocessing/validate_striped_apply.py": {
+    "workflows/map_postprocessing/engine/validate_striped_apply.py": {
       "bytes": 3911,
       "sha256": "602dd630e56a8a3af2c5a3758ecd822cfe51321b5acf656fb61601550eba99a7"
     },
-    "workflows/postprocessing/water_postprocess.py": {
+    "workflows/map_postprocessing/engine/water_postprocess.py": {
       "bytes": 24402,
       "sha256": "80fad000a242f780620202aa731b80f23073fced246fac2bdbc2624a822a59b8"
     },
-    "examples/5ka/observer_labels/LCov_5000/vote_counts_new.tif": {
+    "examples/snapshot_5ka/data/observer_labels/LCov_5000/vote_counts_new.tif": {
       "bytes": 25860085,
       "sha256": "0c6cfb8ca13425c24f342274660d4fd7e784e130f2aef17aa18d57db1e46f150"
     },
-    "examples/5ka/observer_labels/LCov_5000/band_classes_new.csv": {
+    "examples/snapshot_5ka/data/observer_labels/LCov_5000/band_classes_new.csv": {
       "bytes": 168,
       "sha256": "e618874b35e20a7c90c69d60c839f383f82405bbc66ed0a10479830712d99778"
     },
-    "examples/5ka/landcover_LCov5000_raw.tif": {
+    "examples/sequential_5ka_replay/data/landcover_LCov5000_raw.tif": {
       "bytes": 10958762,
       "sha256": "ab7fa1ebf028c872a20c2061a82bbf311dbd57b871dce7d866cb04baae153b95"
     },
-    "examples/5ka/landcover_LCov5000_final.tif": {
+    "examples/sequential_5ka_replay/data/landcover_LCov5000_final.tif": {
       "bytes": 11217996,
       "sha256": "f976843de1463c248db583b6e2fff6cf331643d5126df1f4471ef647df58aaee"
     },
-    "examples/5ka/masks/water_mask.tif": {
+    "examples/sequential_5ka_replay/data/masks/water_mask.tif": {
       "bytes": 9594802,
       "sha256": "2a084bdb75c0366f6bf7eeec7c0dae93613caff139448e6cd28d113c0fd44ebf"
     },
-    "examples/5ka/masks/land_domain.tif": {
+    "examples/sequential_5ka_replay/data/masks/land_domain.tif": {
       "bytes": 384603,
       "sha256": "1a43a6d637f5510104f0289bf2978c92fc9b962a092846f8ba8e406ca7af773e"
     },
-    "examples/5ka/masks/label_ice_5000.tif": {
+    "examples/sequential_5ka_replay/data/masks/label_ice_5000.tif": {
       "bytes": 396818,
       "sha256": "200be5ba670c8f36ed3f17d1a7336b10159cacfaf15a00c942e7d2ad13b99a8a"
     },
@@ -496,7 +499,7 @@
       "bytes": 858,
       "sha256": "0503f090aa2cf9b4f7735eb8a078f37a7173a2aeefe674a860ff1e87e8b45266"
     },
-    "examples/5ka/masks/prescribed_ice_5000.tif": {
+    "examples/snapshot_5ka/data/prescribed_ice_5000.tif": {
       "bytes": 441185,
       "sha256": "7f2f27229b05e9b277b9eca093ea2f73fbaec8ef30ff7cabe390d73512f96430"
     }

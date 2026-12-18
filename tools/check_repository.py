@@ -7,6 +7,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def excluded(path):
+    parts = path.relative_to(ROOT).parts
+    return parts[0] in ('data', 'runs', '.git') or '__pycache__' in parts
+
+
 def main():
     provenance = json.loads((ROOT / 'provenance/sources.json').read_text(encoding='utf-8'))
     count = 0
@@ -16,10 +21,9 @@ def main():
             raise ValueError(f'Changed source or reference: {relative}')
         count += 1
     for path in ROOT.rglob('*.py'):
-        if 'data' not in path.relative_to(ROOT).parts:
+        if not excluded(path):
             ast.parse(path.read_text(encoding='utf-8-sig'), filename=str(path))
-    candidates = [p for p in ROOT.rglob('*') if p.is_file() and
-                  not any(part in ('data', 'runs', '.git', '__pycache__') for part in p.relative_to(ROOT).parts)]
+    candidates = [p for p in ROOT.rglob('*') if p.is_file() and not excluded(p)]
     too_large = [str(p.relative_to(ROOT)) for p in candidates if p.stat().st_size >= 45 * 1024 * 1024]
     if too_large:
         raise ValueError(f'Files exceed repository policy (45 MiB): {too_large}')

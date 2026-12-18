@@ -34,7 +34,7 @@ predictor raster is not committed to Git. Copy only these shared inputs when
 preparing a public data archive; the older package's historical labels and
 checkpoints are not snapshot dependencies.
 
-The corrected 5 ka labels and class CSV are included in `examples/5ka/`. The
+The corrected 5 ka labels and class CSV are included in `examples/snapshot_5ka/data/`. The
 standalone prescribed ice mask is also included. It recovers the *prescribed*
 220 pixels in the frozen raw D output, where 220 is excluded from learned output
 classes. It uses no learned vegetation classes and excludes the additional
@@ -47,15 +47,15 @@ source hash and pixel count are in `provenance/snapshot_ice.json`.
 From the new repository root:
 
 ```bash
-python tools/snapshot_5ka.py prepare --historical-inputs /path/to/shared-inputs --suite runs/5ka-snapshot
-python tools/snapshot_5ka.py preflight --suite runs/5ka-snapshot
-python tools/snapshot_5ka.py run --suite runs/5ka-snapshot --device cuda
+python examples/snapshot_5ka/run.py prepare --historical-inputs /path/to/shared-inputs --suite runs/5ka-snapshot
+python examples/snapshot_5ka/run.py preflight --suite runs/5ka-snapshot
+python examples/snapshot_5ka/run.py run --suite runs/5ka-snapshot --device cuda
 ```
 
 For the current Windows workspace, the prepare command is:
 
 ```powershell
-python tools/snapshot_5ka.py prepare --historical-inputs ../pure-legacy-10000-bundle/inputs --suite runs/5ka-snapshot
+python examples/snapshot_5ka/run.py prepare --historical-inputs ../pure-legacy-10000-bundle/inputs --suite runs/5ka-snapshot
 ```
 
 Preparation writes a frozen plan, input hashes, anchor confidence, eligible

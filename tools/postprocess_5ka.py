@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'workflows/postprocessing'))
+sys.path.insert(0, str(ROOT / 'workflows/map_postprocessing/engine'))
 from single_age import sha
 
 
@@ -19,7 +19,7 @@ def main():
     import rasterio as rio
     from rasterio.windows import Window
     from water_postprocess import aligned, correct_block
-    folder = ROOT / 'examples/5ka'
+    folder = ROOT / 'examples/sequential_5ka_replay/data'
     manifest = json.loads((ROOT / 'provenance/sources.json').read_text(encoding='utf-8'))
     paths = [folder / 'landcover_LCov5000_raw.tif', folder / 'masks/water_mask.tif',
              folder / 'masks/land_domain.tif', folder / 'masks/label_ice_5000.tif']

@@ -46,7 +46,7 @@
   },
   "observer_labels_5000": {
     "available": true,
-    "package_path": "examples/5ka/observer_labels/LCov_5000",
+    "package_path": "examples/snapshot_5ka/data/observer_labels/LCov_5000",
     "source": "\\\\dmawi.de\\potsdam\\data\\isipd\\bioing\\user\\lschild\\landcover_recon\\pixel_flow_code\\landcoverchange_redo\\observer_labels",
     "status": "5 ka raster and class CSV transferred; hashes in sources.json"
   }

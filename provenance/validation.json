@@ -1,5 +1,14 @@
 {
   "date": "2026-12-17",
+  "repository_organization_2026_12_18": {
+    "scientific_source_and_reference_hashes_preserved": 121,
+    "unit_and_controller_tests_passed": 7,
+    "local_documentation_links_checked": 26,
+    "d_only_controller": "39 D jobs, correct dependencies, no B jobs, duplicate guard verified using a mock scheduler",
+    "prepared_snapshot": "path-only relocation; moved inputs and plan/preflight seals verified",
+    "new_training_runs": 0,
+    "cluster_submissions": 0
+  },
   "checks": {
     "byte_preserved_scientific_sources_and_reference_files": 121,
     "python_syntax": "passed",

@@ -5,7 +5,7 @@ from pathlib import Path
 import shutil
 import sys
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def load_engine(folder):
@@ -21,7 +21,7 @@ def prepare(historical, suite):
     from rasterio.windows import Window
     import torch
 
-    engine = load_engine(ROOT / 'workflows/sensitivity')
+    engine = load_engine(ROOT / 'examples/snapshot_5ka/engine')
     from core import aligned, compute_tiles, mapping, read, save, sha
     from utils.dist_matrix2 import load_distance_csv, build_aligned_distance
 
@@ -31,7 +31,7 @@ def prepare(historical, suite):
         raise FileExistsError(suite)
     if suite.is_relative_to(historical) or historical.is_relative_to(suite):
         raise ValueError('Run directory must be separate from historical inputs')
-    label_dir = ROOT / 'examples/5ka/observer_labels/LCov_5000'
+    label_dir = ROOT / 'examples/snapshot_5ka/data/observer_labels/LCov_5000'
     inputs = dict(labels=str(label_dir / 'vote_counts_new.tif'),
                   mapping=str(label_dir / 'band_classes_new.csv'),
                   environment=str(historical / 'paleo/modern/all_ENVI_ALA_masked.tif'),
@@ -39,9 +39,9 @@ def prepare(historical, suite):
                   water=str(historical / 'paleo/modern/water_mask.tif'),
                   stats=str(historical / 'history/climate_stats.npz'),
                   distance=str(historical / 'helpers/LC_complete.csv'),
-                  ice=str(ROOT / 'examples/5ka/masks/prescribed_ice_5000.tif'))
+                  ice=str(ROOT / 'examples/snapshot_5ka/data/prescribed_ice_5000.tif'))
     inputs = {key: str(Path(path).resolve(strict=True)) for key, path in inputs.items()}
-    original = read(ROOT / 'workflows/sensitivity/reference/historical-input-manifest.json')['files']
+    original = read(ROOT / 'examples/snapshot_5ka/engine/reference/historical-input-manifest.json')['files']
     source_files = read(ROOT / 'provenance/sources.json')['files']
     receipts = {}
     for key, value in inputs.items():
@@ -150,14 +150,14 @@ def prepare(historical, suite):
                 label_report=counts, models=engine.specs(5000),
                 inference=[dict(method=m, overlap=o) for m in ['legacy', 'gaussian'] for o in [64, 128]],
                 split_policy='seeded legacy random 90/10; exploratory snapshot, not spatial validation',
-                bundle_manifest_sha256=sha(ROOT / 'workflows/sensitivity/manifest.json'),
+                bundle_manifest_sha256=sha(ROOT / 'examples/snapshot_5ka/engine/manifest.json'),
                 synthetic=False, source_checkpoint_used=False, warm_checkpoint=None,
                 budget_policy='fixed 1500 updates; sparse reduction disabled; final-step checkpoint',
                 initialization_policy='fresh weights/AdamW; modern anchor at 5000 BP',
                 ice_policy='frozen prescribed dynamic/modern ice recovered from raw D map code 220; no learned categories used',
                 fixed_off=['warm_start', 'HNM', 'rare_boost', 'distance_loss', 'rare_oversample',
                            'rare_specialist', 'rare_centered_windows', 'F1_confidence', 'ensemble'])
-    shutil.copytree(ROOT / 'workflows/sensitivity', suite / 'control',
+    shutil.copytree(ROOT / 'examples/snapshot_5ka/engine', suite / 'control',
                     ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
     (suite / 'results').mkdir()
     (suite / 'logs').mkdir()

@@ -1,38 +1,64 @@
-# Single-age data package
+# Inputs for the manuscript workflows and smaller examples
 
-For a **fresh standalone snapshot**, use [snapshot.md](snapshot.md). It requires
-the included 5 ka labels/mask and five shared inputs, with no predecessor weights,
-map or confidence. The table below applies to exact sequential production replay.
+## Full sequential reconstruction and spatial validation
 
-The full-grid 5 ka package needs:
+The [production D chain](../workflows/sequential_reconstruction/README.md) and
+[three spatial-validation chains](../workflows/sequential_spatial_validation/README.md)
+require the original registered data:
 
-| Input | Reason |
-|---|---|
-| Corrected `LCov_5000/vote_counts_new.tif` and `band_classes_new.csv` | Raw observer votes, mask and class order |
-| `all_ENVI_ALA_masked.tif` | Twelve registered predictor bands; about 3.4 GB |
-| Original `ALA_reclass.tif`, `water_mask.tif` | Modern categorical input and water |
-| Actual cached dynamic ice, its manifest and effective union | Exact 5 ka ice prescription |
-| Frozen plan, normalization and distance CSV | Statistics, windows, schema and configuration |
-| D 4500 final checkpoint, Gaussian128 prediction and confidence | Sequential initialization and feedback |
-| D 5000 final checkpoint | Replay inference without training |
-| Completion and provenance receipts | Bind weights/maps/data to the same production run |
+- Corrected observer votes and matching class CSV for every age from 1,000 to
+  20,000 BP at 500-year increments: 39 `LCov_AGE/` directories.
+- Twelve-band `all_ENVI_ALA_masked.tif`, original `ALA_reclass.tif` and
+  `water_mask.tif` on the same grid, plus the historical `climate_stats.npz`
+  and `LC_complete.csv` supporting files.
+- Verified dynamic-ice cache and manifest for all 39 ages. The engines combine
+  dynamic ice with original modern-map ice; missing ages are not extrapolated.
+- For validation, all three original fold layouts (`fold_00.json`, `fold_01.json`,
+  `fold_02.json`) with their original shared test geography and buffers.
 
-The existing local 5 ka historical snapshot checkpoint belongs to a different
-experiment. A production D map without matching confidence/weights is insufficient.
-For fold replay, export the fold-specific inputs and weights instead; the new
-single-age tool deliberately accepts production `D_swept_onehot` only.
+Production retains the historical global predictor normalization. Validation
+computes training-only normalization/statistics separately for each fold.
+Class bands are aligned by code and all corrected-label nonice classes are
+retained. Engine preparation checks source identities, grids and schema.
 
-`tools/single_age.py export` verifies the frozen runtime plan, engine manifest,
-input receipts and final-checkpoint receipt, copies inputs with no transformation,
-and writes relative references plus SHA-256 and byte counts. The destination
-must be new and outside the source runtime. Verification uses only Python's
-standard library. Retain the completed package directory on a data archive;
-its `package.json` is the index. The tool does not upload data or assign a DOI.
-Review raw data redistribution rights before publishing the archive.
+A fresh complete chain starts at 1 ka and generates its own later checkpoints,
+predictions and confidence. It needs no previously trained model. Exact replay
+of completed manuscript runtimes additionally requires their saved plans,
+receipts, final checkpoints and recorded software environment.
 
-The 26 MB corrected 5 ka vote raster and its class CSV are included in
-`examples/5ka/observer_labels/LCov_5000/`. Derived export masks and the exact
-water source are also included, enabling a complete final-map export replay.
-`provenance/local_input_inventory.json` describes the source files found during
-assembly. It is an availability inventory, not a seal of the eventual full
-reproduction package.
+The full 39-age labels/ice collection, all original folds and a locked original
+environment are not bundled in this repository. Large data should be supplied
+through a separate research archive with a stable identifier and linked here.
+The shared predictor alone is about 3.4 GB. Store local data under `data/`, which
+is ignored by Git.
+
+## Standalone 5 ka snapshot
+
+See [the snapshot guide](../examples/snapshot_5ka/README.md). Its corrected
+26 MB vote raster, class CSV and frozen prescribed-ice mask are included in
+`examples/snapshot_5ka/data/`. It requires only the five shared inputs listed
+in that guide, with no preceding map, confidence or trained checkpoint.
+
+The shared files are available in the parent workspace at
+`pure-legacy-10000-bundle/inputs/`; their locations are recorded in
+`provenance/local_input_inventory.json`. The historical package's unrelated
+labels and checkpoints are not snapshot dependencies.
+
+## Replay of the completed production 5 ka result
+
+See [the sequential-age replay guide](../examples/sequential_5ka_replay/README.md).
+Unlike a fresh snapshot, retraining that sequential age requires its D 4.5 ka
+checkpoint, Gaussian128 prediction and confidence. Inference-only replay also
+needs its final D 5 ka weights. Those weights/confidence and the frozen runtime
+plan still need transfer from the original production run.
+
+`tools/single_age.py export` packages that runtime with byte counts, SHA-256
+receipts and portable references. Its export destination must be new and outside
+the source runtime. Verification uses Python's standard library. The completed
+package directory can be archived separately, with `package.json` as its index.
+The tool does not upload data or assign an archive identifier.
+
+The raw/final production reference maps and masks in
+`examples/sequential_5ka_replay/data/` support a complete final-map export replay
+without neural-network training. Older 5 ka checkpoints from other experiments
+must not replace production D weights.
