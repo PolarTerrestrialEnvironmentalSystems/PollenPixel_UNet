@@ -36,5 +36,13 @@
     "Actual Albedo reachability and continued source-path availability have not been tested.",
     "The script requires the original files; it never creates replacement masks or folds.",
     "The current real package has not been marked complete by the fixture tests."
-  ]
+  ],
+  "fold_discovery_fix_2026_12_18": {
+    "trigger": "User's authenticated Albedo run reported multiple different original-fold candidates before producing any archive bytes",
+    "comparison": "Compare all three fold geometry fingerprints; preserve source-byte receipts but ignore metadata-only differences for duplicate detection",
+    "genuinely_different_layouts": "Still rejected, with candidate paths and geometry hashes included in the error",
+    "ssh_diagnostics": "Live stderr tee plus persistent ssh.stderr.log and failure.json; encoded command omitted from CLI failure",
+    "offline_recovery_tests_passed": 13,
+    "real_successful_data_recovery": "pending"
+  }
 }

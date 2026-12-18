@@ -181,12 +181,30 @@ class AlbedoRecoveryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             exporter.inventory(dict(config,ice_manifest=str(manifest)),self.geometry)
 
-    def test_ambiguous_fold_discovery_stops_without_exporting(self):
+    def test_metadata_only_fold_copies_are_not_ambiguous(self):
         for i, folder in enumerate(['data_tgs/prepared/selection_source/stage_1b_setup','data_tgs/prepared/stage_1a/folds']):
             for n, fold in enumerate(self.folds):
                 self.write(self.remote / folder / f'fold_{n:02d}.json', dict(fold,extra_metadata=i))
-        with self.assertRaises(ValueError):
+        with contextlib.redirect_stderr(io.StringIO()):
+            receipt = exporter.inventory(dict(self.config,fold_dir=None),self.geometry)
+        selection = receipt['fold_selection']
+        self.assertEqual(len(selection['candidates']),2)
+        self.assertEqual(selection['candidates'][0]['geometry_sha256'],selection['candidates'][1]['geometry_sha256'])
+        self.assertNotEqual(selection['candidates'][0]['file_sha256'],selection['candidates'][1]['file_sha256'])
+        self.assertEqual(selection['selected_directory'],str(self.remote/'data_tgs/prepared/selection_source/stage_1b_setup'))
+
+    def test_different_fold_geometry_still_reports_candidates_and_stops(self):
+        directories = ['data_tgs/prepared/selection_source/stage_1b_setup','data_tgs/prepared/stage_1a/folds']
+        for i, folder in enumerate(directories):
+            folds = self.folds if i == 0 else [self.folds[2],self.folds[1],self.folds[0]]
+            for n, fold in enumerate(folds):
+                self.write(self.remote/folder/f'fold_{n:02d}.json',fold)
+        with self.assertRaises(ValueError) as error:
             exporter.inventory(dict(self.config,fold_dir=None),self.geometry)
+        self.assertIn('--fold-dir',str(error.exception))
+        for folder in directories:
+            self.assertIn(str(self.remote/folder),str(error.exception))
+        self.assertIn(self.geometry.geometry_id(self.folds[0]),str(error.exception))
 
     def test_symlink_tar_member_rejected_before_extraction(self):
         transfer = self.transfer()
@@ -203,12 +221,29 @@ class AlbedoRecoveryTests(unittest.TestCase):
             fold_dir=str(self.fold_root),max_transfer_mib=128)
         def fail(command, **options):
             options['stdout'].write(b'interrupted archive')
-            raise subprocess.CalledProcessError(255,command)
+            raise subprocess.CalledProcessError(255,command,stderr=b'fixture ssh connection error')
         with patch.object(recovery,'ROOT',self.repo), patch.object(recovery,'expected_contract',return_value=self.expected), \
              patch.object(recovery,'remote_script',return_value=b'fixture'), contextlib.redirect_stdout(io.StringIO()):
-            with self.assertRaises(subprocess.CalledProcessError): recovery.download(args,runner=fail)
+            with self.assertRaises(recovery.RecoveryDownloadError) as error:
+                recovery.download(args,runner=fail)
         self.assertEqual(len(list((self.repo/'data/albedo-recovery').glob('*/inputs.tar.partial'))),1)
         self.assertFalse((self.source/'dynamic_ice').exists())
+        log = next((self.repo/'data/albedo-recovery').glob('*/ssh.stderr.log'))
+        self.assertEqual(log.read_bytes(),b'fixture ssh connection error')
+        self.assertIn(str(log),str(error.exception))
+        self.assertEqual(contract.read(log.parent/'failure.json')['returncode'],255)
+
+    def test_ssh_stderr_is_visible_and_saved_without_corrupting_binary_stdout(self):
+        log = self.root/'stderr.log'
+        output = self.root/'binary-output'
+        code = "import sys; sys.stderr.write('prompt: '); sys.stderr.flush(); value=sys.stdin.buffer.read(); sys.stdout.buffer.write(value); sys.stderr.write('ValueError: fixture failure\\n'); sys.exit(1)"
+        with output.open('wb') as stream, contextlib.redirect_stderr(io.StringIO()) as console:
+            with self.assertRaises(subprocess.CalledProcessError) as error:
+                recovery.stream_ssh([sys.executable,'-u','-c',code],input=b'\x00binary\xff',stdout=stream,stderr_log=log)
+        self.assertEqual(output.read_bytes(),b'\x00binary\xff')
+        self.assertIn('prompt: ',console.getvalue())
+        self.assertIn('ValueError: fixture failure',log.read_text())
+        self.assertEqual(error.exception.returncode,1)
 
     @unittest.skipUnless(HAS_RASTERS, 'NumPy/Rasterio needed for the real raster checks')
     def test_real_raster_scan_accepts_binary_and_rejects_unknown_land(self):

@@ -48,9 +48,18 @@ def inventory(config, geometry):
         candidates.append(paths)
     if not candidates:
         raise ValueError('Original three-fold setup not found; supply --fold-dir. No replacement folds will be generated.')
-    fingerprints = {tuple(contract.sha(p) for p in paths) for paths in candidates}
+    candidate_details = [dict(directory=str(paths[0].parent),
+                              geometry_sha256=[geometry.geometry_id(contract.read(p)) for p in paths],
+                              file_sha256=[contract.sha(p) for p in paths]) for paths in candidates]
+    fingerprints = {tuple(item['geometry_sha256']) for item in candidate_details}
     if len(fingerprints) != 1:
-        raise ValueError('Multiple different original-fold candidates; specify --fold-dir explicitly')
+        details = '\n'.join(item['directory'] + ': ' + ', '.join(
+            f'fold_{i:02d}={digest}' for i, digest in enumerate(item['geometry_sha256']))
+            for item in candidate_details)
+        raise ValueError('Multiple different original-fold geometries; specify --fold-dir explicitly.\n' + details)
+    if len(candidates) > 1:
+        print(f'Found {len(candidates)} copies with identical fold geometry; using {candidates[0][0].parent}',
+              file=sys.stderr, flush=True)
     selected = [('dynamic_ice/manifest.json', manifest)]
     for age, entry in entries:
         path = contract.within(manifest.parent, entry['file'])
@@ -63,7 +72,9 @@ def inventory(config, geometry):
     if sum(item['bytes'] for item in files) > config['max_bytes']:
         raise ValueError('Transfer exceeds configured byte limit')
     return dict(schema_version=1, request_sha256=contract.identity(config), files=files,
-                ice_mask_id=ice['mask_id'], exported_utc=datetime.now(timezone.utc).isoformat())
+                ice_mask_id=ice['mask_id'], exported_utc=datetime.now(timezone.utc).isoformat(),
+                fold_selection=dict(selected_directory=str(candidates[0][0].parent), candidates=candidate_details,
+                                    comparison='All three fold geometries; metadata byte differences do not change partitions'))
 
 
 class CheckedReader:

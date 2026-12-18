@@ -2,6 +2,7 @@
 import argparse
 import ast
 import base64
+import codecs
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import hashlib
@@ -14,6 +15,7 @@ import shlex
 import subprocess
 import sys
 import tarfile
+import threading
 import uuid
 
 import albedo_input_contract as contract
@@ -24,6 +26,64 @@ PROJECT = '/albedo/work/projects/p_landcoverUNET/unet'
 ICE_PLAN = PROJECT + '/runs/historical_selected_icefix_20261209_103534/suite/control/plan.json'
 PRODUCTION_CHAIN = PROJECT + '/runs/something_old_new_sequential_BD_20261210_190023/control/chain.json'
 GEOMETRY = ROOT / 'workflows/sequential_spatial_validation/engine/fold_geometry.py'
+
+
+class RecoveryDownloadError(RuntimeError):
+    """The SSH/export failure has a persistent stderr log and untouched staging."""
+
+
+def stream_ssh(command, *, input, stdout, stderr_log, check=True):
+    """Keep SSH prompts/progress visible while saving the complete error output."""
+    with Path(stderr_log).open('xb') as log, subprocess.Popen(
+            command, stdin=subprocess.PIPE, stdout=stdout, stderr=subprocess.PIPE) as process:
+        failures = []
+
+        def copy_stderr():
+            decoder = codecs.getincrementaldecoder('utf-8')(errors='replace')
+            try:
+                while True:
+                    block = os.read(process.stderr.fileno(), 8192)
+                    if not block:
+                        break
+                    log.write(block)
+                    log.flush()
+                    try:
+                        sys.stderr.write(decoder.decode(block))
+                        sys.stderr.flush()
+                    except (OSError, ValueError):
+                        pass  # still retain the log if the output console was closed
+            except BaseException as error:
+                failures.append(error)
+
+        thread = threading.Thread(target=copy_stderr, daemon=True)
+        thread.start()
+        try:
+            try:
+                process.stdin.write(input)
+            except BrokenPipeError:
+                pass  # the SSH/remote error is read from stderr below
+            try:
+                process.stdin.close()
+            except BrokenPipeError:
+                pass
+            process.wait()
+        except BaseException:
+            process.kill()
+            process.wait()
+            try:
+                process.stdin.close()
+            except BrokenPipeError:
+                pass
+            raise
+        finally:
+            thread.join()
+            process.stderr.close()
+        if failures:
+            raise OSError('Could not retain SSH stderr') from failures[0]
+        if check and process.returncode:
+            log.flush()
+            raise subprocess.CalledProcessError(process.returncode, command, stderr=Path(stderr_log).read_bytes()[-16384:])
+    return subprocess.CompletedProcess(command, process.returncode)
 
 
 def load_geometry():
@@ -63,7 +123,7 @@ def remote_script():
     return script.encode('utf-8')
 
 
-def download(args, runner=subprocess.run):
+def download(args, runner=None):
     if not re.fullmatch('[A-Za-z0-9_.@-]+', args.host) or args.host.startswith('-'):
         raise ValueError('Invalid SSH host')
     if args.remote_python.startswith('-') or '\n' in args.remote_python:
@@ -82,8 +142,24 @@ def download(args, runner=subprocess.run):
     print(f'Opening one SSH connection to {args.host}; authenticate at the SSH prompt.', flush=True)
     print(f'Local transfer directory: {transfer}', flush=True)
     partial = transfer / 'inputs.tar.partial'
-    with partial.open('xb') as stream:
-        runner(ssh, input=remote_script(), stdout=stream, check=True)
+    error_log = transfer / 'ssh.stderr.log'
+    try:
+        with partial.open('xb') as stream:
+            if runner is None:
+                stream_ssh(ssh, input=remote_script(), stdout=stream, stderr_log=error_log)
+            else:
+                result = runner(ssh, input=remote_script(), stdout=stream, check=True)
+                error_log.write_bytes(getattr(result, 'stderr', None) or b'')
+    except subprocess.CalledProcessError as error:
+        if not error_log.exists():
+            message = error.stderr or b''
+            error_log.write_bytes(message.encode('utf-8') if isinstance(message, str) else message)
+        failure = dict(host=args.host, returncode=error.returncode, stderr_log=str(error_log),
+                       partial_bytes=partial.stat().st_size, inputs_promoted=False, catalog_changed=False)
+        (transfer / 'failure.json').write_bytes(builder.encoded(failure))
+        raise RecoveryDownloadError(
+            f'Albedo SSH/export exited with status {error.returncode}. '
+            f'No inputs were promoted and the catalog is unchanged.\nError log: {error_log}') from None
     archive = transfer / 'inputs.tar'
     partial.rename(archive)
     return transfer
@@ -327,4 +403,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except RecoveryDownloadError as error:
+        print(f'Recovery stopped: {error}', file=sys.stderr)
+        raise SystemExit(2)

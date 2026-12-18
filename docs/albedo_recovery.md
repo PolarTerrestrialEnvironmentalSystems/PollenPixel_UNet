@@ -1,9 +1,9 @@
 # Recover the original Albedo ice cache and folds
 
-The recovery command is prepared and tested offline. **Albedo has not been
-contacted**, and the real sequential package remains incomplete until recovery
-succeeds. It downloads original inputs, verifies them, rebuilds the sequential
+The recovery command downloads original inputs, verifies them, rebuilds the sequential
 archive and installs the new version. It starts no training or Slurm jobs.
+Current data availability is in [the release summary](../data-packages/CURRENT_RELEASE.md);
+the package remains incomplete until a real recovery succeeds.
 
 ## When Albedo is available again
 
@@ -58,8 +58,12 @@ data_tgs/prepared/pilot_five_ages
 ```
 
 A candidate must contain all three original fold files and match the archived
-middle-fold geometry. Different valid candidates cause an error rather than an
-arbitrary choice. There is no recursive search or replacement-fold generation.
+middle-fold geometry. The complete three-fold geometry fingerprints are compared
+across candidates. Copies that differ only in JSON metadata use the original
+preparer's search order above; their source-byte and geometry hashes are recorded
+in the transfer receipt. Differences in actual train/validation/test/buffer
+assignments still stop recovery and list every candidate directory/fingerprint.
+There is no recursive search or replacement-fold generation.
 
 If the files have moved, supply exact paths:
 
@@ -109,6 +113,7 @@ Raw transfers and verification receipts are retained under:
 ```text
 data/albedo-recovery/TIMESTAMP-ID/
   request.json
+  ssh.stderr.log
   inputs.tar
   files/
   verification.json
@@ -158,6 +163,13 @@ prevents concurrent combined recoveries. A new archive/install version is requir
 if the selected version already exists. If archive creation succeeded but final
 installation was interrupted, use the standard local package installer with a
 new extraction directory rather than downloading again.
+
+SSH prompts, progress and remote tracebacks remain visible and are also saved
+in `ssh.stderr.log`. An unsuccessful SSH/export command writes `failure.json`
+with its exit status and leaves the partial archive untouched. The terminal
+reports the log path instead of printing the long encoded SSH command. If fold
+geometries genuinely differ, that log identifies the candidate paths and hashes
+needed to select the original set with `--fold-dir`.
 
 The offline tests use tiny synthetic inputs and replace SSH with a local Python
 exporter. They exercise the real verification, archive builder and installer;
