@@ -1,0 +1,13 @@
+{
+  "package": "sequential-inputs",
+  "directory": "C:\\Users\\lschild\\Documents\\ChatGPT\\HPC set up\\manuscript-unet\\data\\packages\\sequential-inputs-albedo-complete-v1",
+  "verified_files": 123,
+  "complete": true,
+  "missing_required": 0,
+  "version": "albedo-complete-v1",
+  "transfer_directory": "data\\albedo-recovery\\20261218T123249Z-f0410c76",
+  "shared_package_unchanged": true,
+  "training_runs": 0,
+  "cluster_submissions": 0,
+  "remote_writes": 0
+}

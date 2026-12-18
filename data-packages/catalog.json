@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-18-v2",
+  "release": "albedo-complete-v1",
   "packages": {
     "shared-inputs": {
       "manifest": "shared-inputs.manifest.json",
@@ -18,13 +18,13 @@
     "sequential-inputs": {
       "manifest": "sequential-inputs.manifest.json",
       "manifest_receipt": {
-        "bytes": 36340,
-        "sha256": "d9cc881c58301751c0ceff81c5267766a6cd7d2f7b01864ac87786bc5dea7760"
+        "bytes": 33809,
+        "sha256": "9f3f551ce49e97ac0408c865d9b0d798ed9553b73b918b8629f11639543f435d"
       },
       "archive": {
-        "filename": "sequential-inputs-2026-12-18-v2.zip",
-        "bytes": 717985526,
-        "sha256": "a664ca3cf825e595754595e2a3921443e7f153a290487ff2676ad1284655204b"
+        "filename": "sequential-inputs-albedo-complete-v1.zip",
+        "bytes": 730495206,
+        "sha256": "b163e120a405e6c16baf1fdd7a27d6ca3f64268ad8d91c38f72571c34968034f"
       },
       "download_url": null
     }

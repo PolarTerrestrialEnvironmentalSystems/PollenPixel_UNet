@@ -30,8 +30,8 @@
     "interrupted_ssh_keeps_partial_and_does_not_promote": true,
     "existing_scientific_source_and_reference_hashes_checked": 121
   },
-  "current_real_data_release": "2026-12-18-v2",
-  "current_real_missing_inputs": 42,
+  "pre_recovery_data_release": "2026-12-18-v2",
+  "pre_recovery_missing_inputs": 42,
   "limits": [
     "Actual Albedo reachability and continued source-path availability have not been tested.",
     "The script requires the original files; it never creates replacement masks or folds.",
@@ -43,6 +43,7 @@
     "genuinely_different_layouts": "Still rejected, with candidate paths and geometry hashes included in the error",
     "ssh_diagnostics": "Live stderr tee plus persistent ssh.stderr.log and failure.json; encoded command omitted from CLI failure",
     "offline_recovery_tests_passed": 13,
-    "real_successful_data_recovery": "pending"
-  }
+    "real_successful_data_recovery": "Subsequently completed; see provenance/albedo_recovery_completed.json"
+  },
+  "completed_recovery": "provenance/albedo_recovery_completed.json"
 }

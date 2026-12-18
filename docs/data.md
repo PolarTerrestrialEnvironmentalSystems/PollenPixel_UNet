@@ -36,9 +36,9 @@ predictions and confidence. It needs no previously trained model. Exact replay
 of completed manuscript runtimes additionally requires their saved plans,
 receipts, final checkpoints and recorded software environment.
 
-All 39 corrected observer-label ages are in the sequential v2 ZIP. Original
-dynamic ice and folds 00/02 are the inputs targeted by the Albedo recovery script;
-their current availability is in the release summary. A locked original
+All 39 corrected observer-label ages, the original dynamic-ice cache and all
+three original fold files are in the complete `albedo-complete-v1` ZIP.
+Recovery receipts document their retrieval and verification. A locked original
 environment remains a separate release task. Large data should be supplied
 through a separate research archive with a stable identifier and linked here.
 The shared predictor alone is about 3.4 GB. Store local data under `data/`, which

@@ -26,6 +26,10 @@ Install the [data packages](../../data-packages/README.md) and run
 `python tools/data_packages.py check --workflow validation` first. If inputs are
 missing, use the [Albedo recovery guide](../../docs/albedo_recovery.md); all cached
 ice and original folds must be supplied before running this workflow.
+The readiness output prints the selected installation directories. For a
+versioned installation, substitute that directory for `data/packages/sequential-inputs`
+in the arguments below; the current local complete installation is
+`data/packages/sequential-inputs-albedo-complete-v1/`.
 
 From the repository root in the appropriate cluster environment:
 

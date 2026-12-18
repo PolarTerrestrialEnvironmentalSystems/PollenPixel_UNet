@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "request_sha256": "0b2b36741c87afe957e198f418e019f9c53d7a293703cd80c8aff91407fdbbc0",
+  "files": [
+    {
+      "path": "dynamic_ice/manifest.json",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/manifest.json",
+      "bytes": 12129,
+      "sha256": "e70099f0fbcce1a93c85db591fdd04ef8360c712ea8471b03568eea3446ff6a9"
+    },
+    {
+      "path": "dynamic_ice/ice_1000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_1000.tif",
+      "bytes": 249734,
+      "sha256": "112b8c6b2d2d7a0d629f61b1fcf923a2f537e2cc83eb22aa32c36fa0b6b913ed"
+    },
+    {
+      "path": "dynamic_ice/ice_1500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_1500.tif",
+      "bytes": 249258,
+      "sha256": "78156ad3055f4002e0aeecd37d355192e379d269487f42ebdf88e0d462ec6fe7"
+    },
+    {
+      "path": "dynamic_ice/ice_2000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_2000.tif",
+      "bytes": 249258,
+      "sha256": "4bf33d29cddbdaabb859fe3d0dbbee09f391e86a6d8cc29ba7d56b8dbef2f826"
+    },
+    {
+      "path": "dynamic_ice/by_age/2500/ice_2500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/2500/ice_2500.tif",
+      "bytes": 249246,
+      "sha256": "c26882ee7783c4096c20775971db1a5d8bb726a70b39525358b7df853ad528ae"
+    },
+    {
+      "path": "dynamic_ice/by_age/3000/ice_3000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/3000/ice_3000.tif",
+      "bytes": 249258,
+      "sha256": "054f218aef84b35fb3014d0f74cc2b901226c571d493cbb8f7e40c413984ce59"
+    },
+    {
+      "path": "dynamic_ice/by_age/3500/ice_3500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/3500/ice_3500.tif",
+      "bytes": 249258,
+      "sha256": "2400496a8dd9216401434c30061119c135e8325d311be331460e9e6d74c01327"
+    },
+    {
+      "path": "dynamic_ice/by_age/4000/ice_4000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/4000/ice_4000.tif",
+      "bytes": 249246,
+      "sha256": "2e9d62cddc7888cddb15f08375778dd4dd60308b2a4ca41939c53e0bdf6aaba5"
+    },
+    {
+      "path": "dynamic_ice/by_age/4500/ice_4500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/4500/ice_4500.tif",
+      "bytes": 249258,
+      "sha256": "6aa95e4696bb8e1731830dbe54305e86fa6f3d65e6a02f22f5b8711e3eb4da8e"
+    },
+    {
+      "path": "dynamic_ice/by_age/5000/ice_5000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/5000/ice_5000.tif",
+      "bytes": 249258,
+      "sha256": "73b1c8c0818f546752d9ec36a2ab697beae50bdf35b33bb884550e6612b862ca"
+    },
+    {
+      "path": "dynamic_ice/by_age/5500/ice_5500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/5500/ice_5500.tif",
+      "bytes": 249258,
+      "sha256": "17178769398cf2ceddb5b457877277bc1c4c48b15384302474d8308f85b8624e"
+    },
+    {
+      "path": "dynamic_ice/by_age/6000/ice_6000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/6000/ice_6000.tif",
+      "bytes": 250014,
+      "sha256": "8dfb94371c8d4b3599af5c03ad5b2fe6efbbdf03990a687859a400bcc40391b7"
+    },
+    {
+      "path": "dynamic_ice/by_age/6500/ice_6500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/6500/ice_6500.tif",
+      "bytes": 250024,
+      "sha256": "ab487c597997018a78d5923bf71dc1cff395312e397ee9b0a15c2f6540139e9a"
+    },
+    {
+      "path": "dynamic_ice/by_age/7000/ice_7000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/7000/ice_7000.tif",
+      "bytes": 250012,
+      "sha256": "072709e4b7287d32cc3865baa8c8f2f1e830eaede2160888e61c5e70e1e48420"
+    },
+    {
+      "path": "dynamic_ice/by_age/7500/ice_7500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/7500/ice_7500.tif",
+      "bytes": 250024,
+      "sha256": "fce8f507fba1b7b9d733fb3ba33e672c3d1644abac949fbf24ed1595b5e08c11"
+    },
+    {
+      "path": "dynamic_ice/by_age/8000/ice_8000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/8000/ice_8000.tif",
+      "bytes": 250012,
+      "sha256": "5f2aa80cd520efb7dd166d6edeb2dfc7a87307a1225b6c59e1dccefcd6af23c7"
+    },
+    {
+      "path": "dynamic_ice/by_age/8500/ice_8500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/8500/ice_8500.tif",
+      "bytes": 250024,
+      "sha256": "50f80a39a4af8d9084abbd62a7988dc0f7cc2fd89a78751783afc388eecfa4d5"
+    },
+    {
+      "path": "dynamic_ice/by_age/9000/ice_9000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/9000/ice_9000.tif",
+      "bytes": 250026,
+      "sha256": "251cbbfeb0393a6808c482d91a7788a48c394eeb79dc2da4fa4cd3dced321343"
+    },
+    {
+      "path": "dynamic_ice/by_age/9500/ice_9500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/9500/ice_9500.tif",
+      "bytes": 250026,
+      "sha256": "448d36d65c91e30dbe24a6b9ffbf4c56d2440fe17ed08c7e27d15e6beb45b286"
+    },
+    {
+      "path": "dynamic_ice/by_age/10000/ice_10000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/10000/ice_10000.tif",
+      "bytes": 249735,
+      "sha256": "e31346a2c5062b8ab40c4ab87e9fafec62a8519bc87417dfb6e8e6cbd21abe58"
+    },
+    {
+      "path": "dynamic_ice/by_age/10500/ice_10500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/10500/ice_10500.tif",
+      "bytes": 250027,
+      "sha256": "4193de65b0411d0d62af429daa940fddaac071f86a8e7a6be766226b239f16f6"
+    },
+    {
+      "path": "dynamic_ice/ice_11000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_11000.tif",
+      "bytes": 250027,
+      "sha256": "fdba72af0361fc864fe9ce3781530d77856a60ac1a0291edc5098eced1b17814"
+    },
+    {
+      "path": "dynamic_ice/ice_11500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_11500.tif",
+      "bytes": 255643,
+      "sha256": "0d6057d13e39a6bb35ee11f0db425952ce1cb551de19a46cd79e91130473d170"
+    },
+    {
+      "path": "dynamic_ice/ice_12000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_12000.tif",
+      "bytes": 255185,
+      "sha256": "9482d8dad1d1b1938660e3d643ae71de7ce081868f2e5edad929b6a802506145"
+    },
+    {
+      "path": "dynamic_ice/by_age/12500/ice_12500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/12500/ice_12500.tif",
+      "bytes": 254721,
+      "sha256": "f75986c40f6235607c5e6fac0fa40f78ac07c1b178674426ab131fd72099a2bb"
+    },
+    {
+      "path": "dynamic_ice/by_age/13000/ice_13000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/13000/ice_13000.tif",
+      "bytes": 253713,
+      "sha256": "3ad3745db6e6588c9b90c7c651873e3f3918b834ce5c54c75f3ca39a0e436a51"
+    },
+    {
+      "path": "dynamic_ice/by_age/13500/ice_13500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/13500/ice_13500.tif",
+      "bytes": 255511,
+      "sha256": "8950980ec43912ce894b5ab0f05786a5c4f3f96eae038d3d7253fee2eb413d10"
+    },
+    {
+      "path": "dynamic_ice/by_age/14000/ice_14000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/14000/ice_14000.tif",
+      "bytes": 261867,
+      "sha256": "c99d0f70fb8a9abd1f59dba6efcdd640e279a53906a6aa532355ed6e08d43a01"
+    },
+    {
+      "path": "dynamic_ice/by_age/14500/ice_14500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/14500/ice_14500.tif",
+      "bytes": 260243,
+      "sha256": "f2e74571a7590078795342647369ef07d86545131734250613abde65f8994eeb"
+    },
+    {
+      "path": "dynamic_ice/by_age/15000/ice_15000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/15000/ice_15000.tif",
+      "bytes": 261991,
+      "sha256": "1bb0c3eff68dba57a597f1ddad5f96893dd75c3c38fca873f683e3aafc374295"
+    },
+    {
+      "path": "dynamic_ice/by_age/15500/ice_15500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/15500/ice_15500.tif",
+      "bytes": 265085,
+      "sha256": "3b973b0558238c87bc3f292740707ab3da5ee83bc52c6b58246c1fb626b8f761"
+    },
+    {
+      "path": "dynamic_ice/by_age/16000/ice_16000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/16000/ice_16000.tif",
+      "bytes": 268011,
+      "sha256": "73894f045f29fd813a2d943963b2249f50af66377d96d32bc26b0b3b8a211b8b"
+    },
+    {
+      "path": "dynamic_ice/by_age/16500/ice_16500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/16500/ice_16500.tif",
+      "bytes": 266830,
+      "sha256": "8e2dcf4284886ab67c32e8a57ea2798fb4d3096557bb06b537e6c3a1ca32b497"
+    },
+    {
+      "path": "dynamic_ice/ice_17000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_17000.tif",
+      "bytes": 271000,
+      "sha256": "dcd5fc695a41801dfafb1658dab281ffcac478b238288edfec5848d413a5160e"
+    },
+    {
+      "path": "dynamic_ice/ice_17500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_17500.tif",
+      "bytes": 272004,
+      "sha256": "f706d28ef5fc7ab983d08087c56b920f3f71f5e09dd9987e25fd24361cf22192"
+    },
+    {
+      "path": "dynamic_ice/ice_18000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/ice_18000.tif",
+      "bytes": 270908,
+      "sha256": "30c7c6a0652fa36c403d5b4a2bc93db17b76984da89ee9ff50619f2165c59364"
+    },
+    {
+      "path": "dynamic_ice/by_age/18500/ice_18500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/18500/ice_18500.tif",
+      "bytes": 270388,
+      "sha256": "390fc1a0dd3663e049c390a2f62e038ae20521470da2a6499e00569dd0023a25"
+    },
+    {
+      "path": "dynamic_ice/by_age/19000/ice_19000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/19000/ice_19000.tif",
+      "bytes": 268564,
+      "sha256": "7b1a8d62b754fa27950f83d2b2e4c53e651ccd2ce0c9cdfa6bd02586e6a6c5a4"
+    },
+    {
+      "path": "dynamic_ice/by_age/19500/ice_19500.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/19500/ice_19500.tif",
+      "bytes": 269110,
+      "sha256": "41b17c0463027632baa9cb9a38462c367a4d7d685f0ee3de44013b7e13c302fd"
+    },
+    {
+      "path": "dynamic_ice/by_age/20000/ice_20000.tif",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/reconstruction_fold2_39_b8/data/ice_masks/by_age/20000/ice_20000.tif",
+      "bytes": 271636,
+      "sha256": "4852c86e7fc4c87086dad9fc450a6f36da5cd520a9a069a8659caa5ac23b59f2"
+    },
+    {
+      "path": "folds/fold_00.json",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup/fold_00.json",
+      "bytes": 1295473,
+      "sha256": "05f2b2bb9fae231e8abc9d6acc00f64e766cd176916f609b7480db7677b0645c"
+    },
+    {
+      "path": "folds/fold_01.json",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup/fold_01.json",
+      "bytes": 1295789,
+      "sha256": "042ee65b89504c46aa88edf690010a27771f441584573a196f32a1db3b4441b8"
+    },
+    {
+      "path": "folds/fold_02.json",
+      "source": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup/fold_02.json",
+      "bytes": 1295713,
+      "sha256": "6c92716339c1811f4b7f70fb1503b7598b19b01ca789ca68f625410d9dcffc43"
+    }
+  ],
+  "ice_mask_id": "b699374d23c43effb3f6399c5d5811aec209b573695c7c10b51baa82523e208d",
+  "exported_utc": "2026-12-18T12:32:56.401638+00:00",
+  "fold_selection": {
+    "selected_directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup",
+    "candidates": [
+      {
+        "directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup",
+        "geometry_sha256": [
+          "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+          "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+          "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+        ],
+        "file_sha256": [
+          "05f2b2bb9fae231e8abc9d6acc00f64e766cd176916f609b7480db7677b0645c",
+          "042ee65b89504c46aa88edf690010a27771f441584573a196f32a1db3b4441b8",
+          "6c92716339c1811f4b7f70fb1503b7598b19b01ca789ca68f625410d9dcffc43"
+        ]
+      },
+      {
+        "directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/stage_1a/folds",
+        "geometry_sha256": [
+          "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+          "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+          "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+        ],
+        "file_sha256": [
+          "62bb6e5bb92688f675eda67020373a7f3a1d5c45a3a966bf4603e1c12ab05bec",
+          "b303f7dd8d1add8f2228f0b580c6c638d90aa4cffa5972a29fdf2053edeca260",
+          "7fdd7af5a59c931eed74bfa27846de07cd5a41c62e6ea5fc53151cff17a55fd8"
+        ]
+      },
+      {
+        "directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/pilot_five_ages",
+        "geometry_sha256": [
+          "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+          "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+          "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+        ],
+        "file_sha256": [
+          "e67c1d6f6972910ae97809e4de5f8ed05fcd2865bcf25e9671343d36fc26bb9b",
+          "1aa7eb9bd3b151372225f1d47f614333ca90a390ce3aed9eef74d0da3be4659b",
+          "27c8776d7c9282ee1a60933b3fad62cd38571ec8ae09a7f770a1bf2b11e951e0"
+        ]
+      }
+    ],
+    "comparison": "All three fold geometries; metadata byte differences do not change partitions"
+  }
+}

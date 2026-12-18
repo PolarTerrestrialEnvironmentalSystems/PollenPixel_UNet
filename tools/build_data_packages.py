@@ -242,14 +242,16 @@ def main():
     lines = ['# Missing files in the locally assembled sequential package', '',
              f'Release `{args.version}`. Shared package: complete. Sequential package: **{"incomplete" if missing else "complete"}**.', '',
              f'Included sequential files: {len(sequential)}. Missing required inputs: **{len(missing)}**.', '',
-             'The list reflects the selected local inputs and any checksum-verified observer-label transfers. Albedo was not accessed.', '',
+             'The list reflects the selected local inputs and checksum-verified transfers. Archive assembly reads local files only.', '',
              '| Missing file or input | Required for | Reason |', '|---|---|---|']
     for item in missing:
         name = f'`{item["path"]}`' if item['path'] else f'Age {item["age_bp"]} BP dynamic-ice raster (filename unresolved)'
         lines.append(f'| {name} | {", ".join(item["required_by"])} | {item["reason"]} |')
-    lines += ['', '## Important distinctions', '',
-              '- Exact cached ice filenames cannot be listed until the original manifest is obtained. All 39 required ages are listed individually above.',
-              '- The archived middle-fold file is included as `folds/fold_01.json` after its geometry fingerprint was checked; its bytes are unchanged.',
+    ice_note = ('- Exact cached ice filenames cannot be listed until the original manifest is obtained. All 39 required ages are listed individually above.'
+                if any(item.get('path') is None for item in missing) else
+                '- Cached ice filenames are resolved from the original manifest; the package manifest lists every included file.')
+    lines += ['', '## Important distinctions', '', ice_note,
+              '- The middle-fold geometry is checked against the archived reference; the selected original source JSON bytes are preserved.',
               '- Older 10 ka labels and synthetic fixtures were excluded rather than presented as corrected manuscript inputs.',
               '- Fresh complete chains generate their own weights and confidence. Missing trained checkpoints are not blockers for training from 1 ka.',
               '- Replay of an already completed 5 ka production runtime still needs the separate checkpoints/receipts described in `docs/remaining_transfers.md`.',

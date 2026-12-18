@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "package_id": "sequential-inputs",
-  "package_version": "2026-12-18-v2",
-  "complete": false,
+  "package_version": "albedo-complete-v1",
+  "complete": true,
   "files": [
     {
       "path": "observer_labels/LCov_1000/vote_counts_new.tif",
@@ -785,10 +785,386 @@
       ]
     },
     {
-      "path": "folds/fold_01.json",
-      "bytes": 1389104,
-      "sha256": "d08980889bc0a8c8262635670d7fdfac4f086ef4bb63fcfeb349ec999a8a8619",
+      "path": "folds/fold_00.json",
+      "bytes": 1295473,
+      "sha256": "05f2b2bb9fae231e8abc9d6acc00f64e766cd176916f609b7480db7677b0645c",
       "required_by": [
+        "validation"
+      ]
+    },
+    {
+      "path": "folds/fold_01.json",
+      "bytes": 1295789,
+      "sha256": "042ee65b89504c46aa88edf690010a27771f441584573a196f32a1db3b4441b8",
+      "required_by": [
+        "validation"
+      ]
+    },
+    {
+      "path": "folds/fold_02.json",
+      "bytes": 1295713,
+      "sha256": "6c92716339c1811f4b7f70fb1503b7598b19b01ca789ca68f625410d9dcffc43",
+      "required_by": [
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/manifest.json",
+      "bytes": 12129,
+      "sha256": "e70099f0fbcce1a93c85db591fdd04ef8360c712ea8471b03568eea3446ff6a9",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_1000.tif",
+      "bytes": 249734,
+      "sha256": "112b8c6b2d2d7a0d629f61b1fcf923a2f537e2cc83eb22aa32c36fa0b6b913ed",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_1500.tif",
+      "bytes": 249258,
+      "sha256": "78156ad3055f4002e0aeecd37d355192e379d269487f42ebdf88e0d462ec6fe7",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_2000.tif",
+      "bytes": 249258,
+      "sha256": "4bf33d29cddbdaabb859fe3d0dbbee09f391e86a6d8cc29ba7d56b8dbef2f826",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/2500/ice_2500.tif",
+      "bytes": 249246,
+      "sha256": "c26882ee7783c4096c20775971db1a5d8bb726a70b39525358b7df853ad528ae",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/3000/ice_3000.tif",
+      "bytes": 249258,
+      "sha256": "054f218aef84b35fb3014d0f74cc2b901226c571d493cbb8f7e40c413984ce59",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/3500/ice_3500.tif",
+      "bytes": 249258,
+      "sha256": "2400496a8dd9216401434c30061119c135e8325d311be331460e9e6d74c01327",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/4000/ice_4000.tif",
+      "bytes": 249246,
+      "sha256": "2e9d62cddc7888cddb15f08375778dd4dd60308b2a4ca41939c53e0bdf6aaba5",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/4500/ice_4500.tif",
+      "bytes": 249258,
+      "sha256": "6aa95e4696bb8e1731830dbe54305e86fa6f3d65e6a02f22f5b8711e3eb4da8e",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/5000/ice_5000.tif",
+      "bytes": 249258,
+      "sha256": "73b1c8c0818f546752d9ec36a2ab697beae50bdf35b33bb884550e6612b862ca",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/5500/ice_5500.tif",
+      "bytes": 249258,
+      "sha256": "17178769398cf2ceddb5b457877277bc1c4c48b15384302474d8308f85b8624e",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/6000/ice_6000.tif",
+      "bytes": 250014,
+      "sha256": "8dfb94371c8d4b3599af5c03ad5b2fe6efbbdf03990a687859a400bcc40391b7",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/6500/ice_6500.tif",
+      "bytes": 250024,
+      "sha256": "ab487c597997018a78d5923bf71dc1cff395312e397ee9b0a15c2f6540139e9a",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/7000/ice_7000.tif",
+      "bytes": 250012,
+      "sha256": "072709e4b7287d32cc3865baa8c8f2f1e830eaede2160888e61c5e70e1e48420",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/7500/ice_7500.tif",
+      "bytes": 250024,
+      "sha256": "fce8f507fba1b7b9d733fb3ba33e672c3d1644abac949fbf24ed1595b5e08c11",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/8000/ice_8000.tif",
+      "bytes": 250012,
+      "sha256": "5f2aa80cd520efb7dd166d6edeb2dfc7a87307a1225b6c59e1dccefcd6af23c7",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/8500/ice_8500.tif",
+      "bytes": 250024,
+      "sha256": "50f80a39a4af8d9084abbd62a7988dc0f7cc2fd89a78751783afc388eecfa4d5",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/9000/ice_9000.tif",
+      "bytes": 250026,
+      "sha256": "251cbbfeb0393a6808c482d91a7788a48c394eeb79dc2da4fa4cd3dced321343",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/9500/ice_9500.tif",
+      "bytes": 250026,
+      "sha256": "448d36d65c91e30dbe24a6b9ffbf4c56d2440fe17ed08c7e27d15e6beb45b286",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/10000/ice_10000.tif",
+      "bytes": 249735,
+      "sha256": "e31346a2c5062b8ab40c4ab87e9fafec62a8519bc87417dfb6e8e6cbd21abe58",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/10500/ice_10500.tif",
+      "bytes": 250027,
+      "sha256": "4193de65b0411d0d62af429daa940fddaac071f86a8e7a6be766226b239f16f6",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_11000.tif",
+      "bytes": 250027,
+      "sha256": "fdba72af0361fc864fe9ce3781530d77856a60ac1a0291edc5098eced1b17814",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_11500.tif",
+      "bytes": 255643,
+      "sha256": "0d6057d13e39a6bb35ee11f0db425952ce1cb551de19a46cd79e91130473d170",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_12000.tif",
+      "bytes": 255185,
+      "sha256": "9482d8dad1d1b1938660e3d643ae71de7ce081868f2e5edad929b6a802506145",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/12500/ice_12500.tif",
+      "bytes": 254721,
+      "sha256": "f75986c40f6235607c5e6fac0fa40f78ac07c1b178674426ab131fd72099a2bb",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/13000/ice_13000.tif",
+      "bytes": 253713,
+      "sha256": "3ad3745db6e6588c9b90c7c651873e3f3918b834ce5c54c75f3ca39a0e436a51",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/13500/ice_13500.tif",
+      "bytes": 255511,
+      "sha256": "8950980ec43912ce894b5ab0f05786a5c4f3f96eae038d3d7253fee2eb413d10",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/14000/ice_14000.tif",
+      "bytes": 261867,
+      "sha256": "c99d0f70fb8a9abd1f59dba6efcdd640e279a53906a6aa532355ed6e08d43a01",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/14500/ice_14500.tif",
+      "bytes": 260243,
+      "sha256": "f2e74571a7590078795342647369ef07d86545131734250613abde65f8994eeb",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/15000/ice_15000.tif",
+      "bytes": 261991,
+      "sha256": "1bb0c3eff68dba57a597f1ddad5f96893dd75c3c38fca873f683e3aafc374295",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/15500/ice_15500.tif",
+      "bytes": 265085,
+      "sha256": "3b973b0558238c87bc3f292740707ab3da5ee83bc52c6b58246c1fb626b8f761",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/16000/ice_16000.tif",
+      "bytes": 268011,
+      "sha256": "73894f045f29fd813a2d943963b2249f50af66377d96d32bc26b0b3b8a211b8b",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/16500/ice_16500.tif",
+      "bytes": 266830,
+      "sha256": "8e2dcf4284886ab67c32e8a57ea2798fb4d3096557bb06b537e6c3a1ca32b497",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_17000.tif",
+      "bytes": 271000,
+      "sha256": "dcd5fc695a41801dfafb1658dab281ffcac478b238288edfec5848d413a5160e",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_17500.tif",
+      "bytes": 272004,
+      "sha256": "f706d28ef5fc7ab983d08087c56b920f3f71f5e09dd9987e25fd24361cf22192",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/ice_18000.tif",
+      "bytes": 270908,
+      "sha256": "30c7c6a0652fa36c403d5b4a2bc93db17b76984da89ee9ff50619f2165c59364",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/18500/ice_18500.tif",
+      "bytes": 270388,
+      "sha256": "390fc1a0dd3663e049c390a2f62e038ae20521470da2a6499e00569dd0023a25",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/19000/ice_19000.tif",
+      "bytes": 268564,
+      "sha256": "7b1a8d62b754fa27950f83d2b2e4c53e651ccd2ce0c9cdfa6bd02586e6a6c5a4",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/19500/ice_19500.tif",
+      "bytes": 269110,
+      "sha256": "41b17c0463027632baa9cb9a38462c367a4d7d685f0ee3de44013b7e13c302fd",
+      "required_by": [
+        "production",
+        "validation"
+      ]
+    },
+    {
+      "path": "dynamic_ice/by_age/20000/ice_20000.tif",
+      "bytes": 271636,
+      "sha256": "4852c86e7fc4c87086dad9fc450a6f36da5cd520a9a069a8659caa5ac23b59f2",
+      "required_by": [
+        "production",
         "validation"
       ]
     },
@@ -809,420 +1185,7 @@
       ]
     }
   ],
-  "missing": [
-    {
-      "path": "folds/fold_00.json",
-      "required_by": [
-        "validation"
-      ],
-      "reason": "Original fold assignment file is absent; do not generate a replacement split"
-    },
-    {
-      "path": "folds/fold_02.json",
-      "required_by": [
-        "validation"
-      ],
-      "reason": "Original fold assignment file is absent; do not generate a replacement split"
-    },
-    {
-      "path": "dynamic_ice/manifest.json",
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original verified dynamic-ice cache manifest is not available locally"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_1000",
-      "age_bp": 1000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-1000 dynamic mask missing; exact filename must come from masks[\"1000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_1500",
-      "age_bp": 1500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-1500 dynamic mask missing; exact filename must come from masks[\"1500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_2000",
-      "age_bp": 2000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-2000 dynamic mask missing; exact filename must come from masks[\"2000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_2500",
-      "age_bp": 2500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-2500 dynamic mask missing; exact filename must come from masks[\"2500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_3000",
-      "age_bp": 3000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-3000 dynamic mask missing; exact filename must come from masks[\"3000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_3500",
-      "age_bp": 3500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-3500 dynamic mask missing; exact filename must come from masks[\"3500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_4000",
-      "age_bp": 4000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-4000 dynamic mask missing; exact filename must come from masks[\"4000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_4500",
-      "age_bp": 4500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-4500 dynamic mask missing; exact filename must come from masks[\"4500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_5000",
-      "age_bp": 5000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-5000 dynamic mask missing; exact filename must come from masks[\"5000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_5500",
-      "age_bp": 5500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-5500 dynamic mask missing; exact filename must come from masks[\"5500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_6000",
-      "age_bp": 6000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-6000 dynamic mask missing; exact filename must come from masks[\"6000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_6500",
-      "age_bp": 6500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-6500 dynamic mask missing; exact filename must come from masks[\"6500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_7000",
-      "age_bp": 7000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-7000 dynamic mask missing; exact filename must come from masks[\"7000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_7500",
-      "age_bp": 7500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-7500 dynamic mask missing; exact filename must come from masks[\"7500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_8000",
-      "age_bp": 8000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-8000 dynamic mask missing; exact filename must come from masks[\"8000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_8500",
-      "age_bp": 8500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-8500 dynamic mask missing; exact filename must come from masks[\"8500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_9000",
-      "age_bp": 9000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-9000 dynamic mask missing; exact filename must come from masks[\"9000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_9500",
-      "age_bp": 9500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-9500 dynamic mask missing; exact filename must come from masks[\"9500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_10000",
-      "age_bp": 10000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-10000 dynamic mask missing; exact filename must come from masks[\"10000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_10500",
-      "age_bp": 10500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-10500 dynamic mask missing; exact filename must come from masks[\"10500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_11000",
-      "age_bp": 11000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-11000 dynamic mask missing; exact filename must come from masks[\"11000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_11500",
-      "age_bp": 11500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-11500 dynamic mask missing; exact filename must come from masks[\"11500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_12000",
-      "age_bp": 12000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-12000 dynamic mask missing; exact filename must come from masks[\"12000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_12500",
-      "age_bp": 12500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-12500 dynamic mask missing; exact filename must come from masks[\"12500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_13000",
-      "age_bp": 13000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-13000 dynamic mask missing; exact filename must come from masks[\"13000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_13500",
-      "age_bp": 13500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-13500 dynamic mask missing; exact filename must come from masks[\"13500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_14000",
-      "age_bp": 14000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-14000 dynamic mask missing; exact filename must come from masks[\"14000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_14500",
-      "age_bp": 14500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-14500 dynamic mask missing; exact filename must come from masks[\"14500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_15000",
-      "age_bp": 15000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-15000 dynamic mask missing; exact filename must come from masks[\"15000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_15500",
-      "age_bp": 15500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-15500 dynamic mask missing; exact filename must come from masks[\"15500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_16000",
-      "age_bp": 16000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-16000 dynamic mask missing; exact filename must come from masks[\"16000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_16500",
-      "age_bp": 16500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-16500 dynamic mask missing; exact filename must come from masks[\"16500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_17000",
-      "age_bp": 17000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-17000 dynamic mask missing; exact filename must come from masks[\"17000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_17500",
-      "age_bp": 17500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-17500 dynamic mask missing; exact filename must come from masks[\"17500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_18000",
-      "age_bp": 18000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-18000 dynamic mask missing; exact filename must come from masks[\"18000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_18500",
-      "age_bp": 18500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-18500 dynamic mask missing; exact filename must come from masks[\"18500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_19000",
-      "age_bp": 19000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-19000 dynamic mask missing; exact filename must come from masks[\"19000\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_19500",
-      "age_bp": 19500,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-19500 dynamic mask missing; exact filename must come from masks[\"19500\"][\"file\"] in the missing ice manifest"
-    },
-    {
-      "path": null,
-      "input_id": "dynamic_ice_20000",
-      "age_bp": 20000,
-      "required_by": [
-        "production",
-        "validation"
-      ],
-      "reason": "Original age-20000 dynamic mask missing; exact filename must come from masks[\"20000\"][\"file\"] in the missing ice manifest"
-    }
-  ],
+  "missing": [],
   "descriptions": {
     "labels": "Corrected raw observer votes and matching band-order CSVs",
     "folds": "Original fold geography; renamed middle-fold reference keeps identical file bytes",

@@ -231,6 +231,10 @@ def receive(transfer, expected):
 
 
 def verify_rasters(directory, ice, shared, expected):
+    from geospatial_runtime import configure_rasterio_data
+    runtime = configure_rasterio_data()
+    if runtime['bundled_proj']:
+        print('Using Rasterio bundled PROJ database: ' + runtime['proj_data'], flush=True)
     import numpy as np
     import rasterio as rio
     spec = importlib.util.spec_from_file_location('_albedo_raster_grid', ROOT / 'workflows/sequential_reconstruction/engine/source/utils/raster_grid.py')

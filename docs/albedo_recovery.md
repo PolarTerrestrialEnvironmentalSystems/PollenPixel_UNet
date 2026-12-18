@@ -11,7 +11,8 @@ Run from the repository root in a terminal with OpenSSH (`ssh`) and Python 3.11+
 available. Local raster verification needs NumPy, Rasterio and Affine from the
 project environment; the remote exporter uses only Python's standard library.
 The existing shared inputs, corrected observer-label staging/receipts and an
-extracted sequential v2 package must remain available locally.
+extracted sequential package containing the Natural Earth inputs must remain
+available locally.
 
 First inspect the offline plan:
 
@@ -74,7 +75,7 @@ python tools/recover_albedo_inputs.py run --version albedo-complete-v1 --ice-man
 Other options include `--host`, `--remote-python`, `--production-chain`,
 `--ice-source-plan`, `--shared-inputs`, `--sequential-source` and
 `--existing-package`. An explicit ice source plan bypasses production-chain
-discovery. `--existing-package` should point to the extracted v2 directory if
+discovery. `--existing-package` should point to an existing extracted package directory if
 automatic local detection does not find it.
 
 ## What is downloaded and checked
@@ -163,6 +164,13 @@ prevents concurrent combined recoveries. A new archive/install version is requir
 if the selected version already exists. If archive creation succeeded but final
 installation was interrupted, use the standard local package installer with a
 new extraction directory rather than downloading again.
+
+If the transfer succeeded but local raster verification failed, reuse its
+`inputs.tar` with `rebuild --transfer ...`; do not run `run` again just to repeat
+the download. Local verification selects Rasterio's bundled PROJ/GDAL data when
+available, preventing a system PostGIS installation's incompatible `proj.db`
+from taking precedence. This selection affects only the running Python process
+and does not edit Windows or PostgreSQL settings.
 
 SSH prompts, progress and remote tracebacks remain visible and are also saved
 in `ssh.stderr.log`. An unsuccessful SSH/export command writes `failure.json`

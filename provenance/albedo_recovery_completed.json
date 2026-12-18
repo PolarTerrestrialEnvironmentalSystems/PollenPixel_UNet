@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-18",
+  "completed": true,
+  "release": "albedo-complete-v1",
+  "transfer_directory": "data/albedo-recovery/20261218T123249Z-f0410c76",
+  "source_transfer_receipt": "data-packages/albedo-transfer.json",
+  "transfer_archive_sha256": "4868068e28c7dacbab51ca40eddd0bd286ceadb609003935b7728b986c1ebfa7",
+  "transferred_original_files": 43,
+  "verified_ice_ages": [
+    {
+      "age_bp": 1000,
+      "ice_land_pixels": 2863314,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 1500,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 2000,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 2500,
+      "ice_land_pixels": 2801102,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 3000,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 3500,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 4000,
+      "ice_land_pixels": 2801102,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 4500,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 5000,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 5500,
+      "ice_land_pixels": 2864016,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 6000,
+      "ice_land_pixels": 2925753,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 6500,
+      "ice_land_pixels": 3033861,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 7000,
+      "ice_land_pixels": 2970947,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 7500,
+      "ice_land_pixels": 3033861,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 8000,
+      "ice_land_pixels": 2970947,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 8500,
+      "ice_land_pixels": 3033861,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 9000,
+      "ice_land_pixels": 2988667,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 9500,
+      "ice_land_pixels": 2988667,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 10000,
+      "ice_land_pixels": 2924382,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 10500,
+      "ice_land_pixels": 2988667,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 11000,
+      "ice_land_pixels": 2988667,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 11500,
+      "ice_land_pixels": 9041371,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 12000,
+      "ice_land_pixels": 10056824,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 12500,
+      "ice_land_pixels": 11308184,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 13000,
+      "ice_land_pixels": 14580544,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 13500,
+      "ice_land_pixels": 16157647,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 14000,
+      "ice_land_pixels": 18675236,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 14500,
+      "ice_land_pixels": 24899520,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 15000,
+      "ice_land_pixels": 29046951,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 15500,
+      "ice_land_pixels": 31023574,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 16000,
+      "ice_land_pixels": 32215045,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 16500,
+      "ice_land_pixels": 32599787,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 17000,
+      "ice_land_pixels": 35453037,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 17500,
+      "ice_land_pixels": 35890891,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 18000,
+      "ice_land_pixels": 36928808,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 18500,
+      "ice_land_pixels": 37672059,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 19000,
+      "ice_land_pixels": 37963891,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 19500,
+      "ice_land_pixels": 38295773,
+      "unknown_land_pixels": 0
+    },
+    {
+      "age_bp": 20000,
+      "ice_land_pixels": 38751129,
+      "unknown_land_pixels": 0
+    }
+  ],
+  "fold_geometry_sha256": [
+    "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+    "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+    "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+  ],
+  "fold_selection": {
+    "selected_directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup",
+    "candidates": [
+      {
+        "directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/selection_source/stage_1b_setup",
+        "geometry_sha256": [
+          "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+          "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+          "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+        ],
+        "file_sha256": [
+          "05f2b2bb9fae231e8abc9d6acc00f64e766cd176916f609b7480db7677b0645c",
+          "042ee65b89504c46aa88edf690010a27771f441584573a196f32a1db3b4441b8",
+          "6c92716339c1811f4b7f70fb1503b7598b19b01ca789ca68f625410d9dcffc43"
+        ]
+      },
+      {
+        "directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/stage_1a/folds",
+        "geometry_sha256": [
+          "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+          "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+          "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+        ],
+        "file_sha256": [
+          "62bb6e5bb92688f675eda67020373a7f3a1d5c45a3a966bf4603e1c12ab05bec",
+          "b303f7dd8d1add8f2228f0b580c6c638d90aa4cffa5972a29fdf2053edeca260",
+          "7fdd7af5a59c931eed74bfa27846de07cd5a41c62e6ea5fc53151cff17a55fd8"
+        ]
+      },
+      {
+        "directory": "/albedo/work/projects/p_landcoverUNET/unet/data_tgs/prepared/pilot_five_ages",
+        "geometry_sha256": [
+          "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+          "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+          "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+        ],
+        "file_sha256": [
+          "e67c1d6f6972910ae97809e4de5f8ed05fcd2865bcf25e9671343d36fc26bb9b",
+          "1aa7eb9bd3b151372225f1d47f614333ca90a390ce3aed9eef74d0da3be4659b",
+          "27c8776d7c9282ee1a60933b3fad62cd38571ec8ae09a7f770a1bf2b11e951e0"
+        ]
+      }
+    ],
+    "comparison": "All three fold geometries; metadata byte differences do not change partitions"
+  },
+  "ice_source_name": "TOPicemsk.GLACD26kN9894GE90227A6005GGrBgic.nc",
+  "ice_source_sha256": "58acc9b9279d8bb6699a726fca30f88188cfff7e9f56aa79d8f3e605daec1ace",
+  "ice_source_id": "bda40f2bb5d78bfd1aecaeddcb5f5a4a1bb7f9027a3690d83b795d32ebea9ba4",
+  "ice_manifest_id": "b699374d23c43effb3f6399c5d5811aec209b573695c7c10b51baa82523e208d",
+  "archive": {
+    "filename": "sequential-inputs-albedo-complete-v1.zip",
+    "bytes": 730495206,
+    "sha256": "b163e120a405e6c16baf1fdd7a27d6ca3f64268ad8d91c38f72571c34968034f"
+  },
+  "shared_archive": {
+    "filename": "shared-inputs-2026-12-18-v1.zip",
+    "bytes": 3469398731,
+    "sha256": "40cc0b70110031a25beca5660bb62238a439ac314cbdb30817f0017bd19d8a53"
+  },
+  "installed_sequential_files": 123,
+  "installed_shared_files": 5,
+  "missing_inputs": 0,
+  "validation_workflow_readiness": true,
+  "shared_package_unchanged": true,
+  "projection_fix": "Rasterio bundled PROJ/GDAL data selected for the running process only",
+  "user_python_3_15_epsg_check": "passed",
+  "training_runs": 0,
+  "cluster_submissions": 0,
+  "note": "User downloaded original inputs from Albedo. Local verification and rebuilding resumed offline from that saved transfer; no redownload was needed."
+}

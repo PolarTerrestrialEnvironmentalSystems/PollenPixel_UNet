@@ -23,6 +23,8 @@ import build_data_packages as builder
 import recover_albedo_inputs as recovery
 
 try:
+    from geospatial_runtime import configure_rasterio_data
+    configure_rasterio_data()
     import numpy as np
     import rasterio as rio
     from affine import Affine

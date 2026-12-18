@@ -30,9 +30,10 @@ training. The validation engine contains the three D folds.
 See [methods](docs/methods.md), [input requirements](docs/data.md) and
 [source provenance](provenance/sources.json). Exact reproduction requires the
 original source inputs, corrected labels for all 39 ages, cached dynamic ice
-and original fold layouts. Those full inputs and an exact software-environment
-archive are not bundled here, and a complete sequential rerun has not been
-performed locally.
+and original fold layouts. All required input data are now available in the two
+prepared ZIP archives, outside Git. A verified original software-environment
+archive remains a separate release task; a complete sequential model rerun has
+not been performed locally.
 
 ## Smaller snapshot example
 
@@ -74,10 +75,10 @@ Two local ZIP packages and checksum manifests are prepared. See the
 [installation/download guide](data-packages/README.md) and
 [exact missing-file list](data-packages/MISSING_FILES.md). Current archive names,
 completeness and counts are in [the release summary](data-packages/CURRENT_RELEASE.md).
-All 39 observer-label ages are already included. The
-[Albedo recovery command](docs/albedo_recovery.md) is prepared for the remaining
-original ice/fold inputs when the server returns. Public hosting URLs are not
-yet configured.
+Both data packages are complete: 39 observer-label ages, the registered dynamic
+ice cache, all three original folds and shared inputs are included. The
+[Albedo recovery command](docs/albedo_recovery.md) remains available for repeatable
+retrieval. Public hosting URLs are not yet configured.
 
 ```bash
 python tools/data_packages.py list

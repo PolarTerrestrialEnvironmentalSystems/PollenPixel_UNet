@@ -53,6 +53,10 @@ class legend should accompany the final author-approved data citation.
 `folds/fold_00.json` through `fold_02.json` define the original train, validation,
 permanent test and buffer geography. They do not provide D's current class weights
 or normalization. Fold statistics are calculated from each fold's training scope.
+The distributed source JSON bytes are preserved from Albedo. Metadata may differ
+from older archived copies while the geometry matches; the middle fold matches
+the archived geometry fingerprint and all three source geometries are recorded
+in the completed-recovery provenance.
 
 `dynamic_ice/manifest.json` binds each cached binary mask to its original source,
 age, grid and hash. Thresholding/alignment policy and actual filenames must come

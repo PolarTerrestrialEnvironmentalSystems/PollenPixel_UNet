@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "release": "2026-12-18-v2",
+  "release": "albedo-complete-v1",
   "shared_package": {
     "archive_bytes": 3469398731,
     "archive_sha256": "40cc0b70110031a25beca5660bb62238a439ac314cbdb30817f0017bd19d8a53",
@@ -10,19 +10,23 @@
     "installed_snapshot_readiness": "passed"
   },
   "sequential_package": {
-    "archive_bytes": 717985526,
-    "archive_sha256": "a664ca3cf825e595754595e2a3921443e7f153a290487ff2676ad1284655204b",
-    "complete": false,
-    "included_files_verified": 81,
+    "archive_bytes": 730495206,
+    "archive_sha256": "b163e120a405e6c16baf1fdd7a27d6ca3f64268ad8d91c38f72571c34968034f",
+    "complete": true,
+    "included_files_verified": 123,
     "missing_corrected_label_files": 0,
-    "missing_dynamic_ice_rasters": 39,
-    "missing_dynamic_ice_manifest": 1,
-    "missing_original_fold_files": 2,
-    "total_missing_inputs": 42,
+    "missing_dynamic_ice_rasters": 0,
+    "missing_dynamic_ice_manifest": 0,
+    "missing_original_fold_files": 0,
+    "total_missing_inputs": 0,
     "archive_installation_and_extracted_checksums": "passed",
-    "require_complete_check": "Still incomplete; missing only original dynamic-ice cache and two fold files",
-    "installed_directory": "data/packages/sequential-inputs-2026-12-18-v2",
-    "included_middle_fold_geometry_sha256": "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5"
+    "require_complete_check": "complete; all required inputs present and checked",
+    "installed_directory": "data/packages/sequential-inputs-albedo-complete-v1",
+    "included_middle_fold_geometry_sha256": "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+    "binary_ice_rasters_checked": 39,
+    "unknown_ice_pixels_on_land": 0,
+    "spatial_fold_layouts_checked": 3,
+    "validation_workflow_readiness": true
   },
   "snapshot_preparation_from_extracted_shared_package": {
     "passed": true,
@@ -47,11 +51,20 @@
     "transfer_receipts": "data-packages/observer-labels-transfer.json",
     "validation_report": "data-packages/observer-labels-validation.json"
   },
-  "unit_and_controller_tests": {"passed": 19, "failed": 0},
-  "local_documentation_links_checked": 40,
+  "unit_and_controller_tests": {
+    "passed": 35,
+    "failed": 0
+  },
+  "local_documentation_links_checked": 56,
   "download_transport_tests": "mock responses only; no external downloads or publication",
   "scientific_source_and_reference_hashes_preserved": 121,
   "git_index_source_receipts": "All 121 preserved files checked against staged Git bytes; input CSV/provenance newline conversions disabled",
   "public_download_urls": "not assigned",
-  "cluster_submissions": 0
+  "cluster_submissions": 0,
+  "completed_recovery": "provenance/albedo_recovery_completed.json",
+  "geospatial_runtime_fix": {
+    "conflicting_postgis_proj_database_regression": "passed",
+    "python_3_15_epsg_check": "passed",
+    "system_environment_modified": false
+  }
 }

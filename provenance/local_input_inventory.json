@@ -41,8 +41,8 @@
     "required_for": "exact production D replay"
   },
   "dynamic_ice_5000": {
-    "available": false,
-    "required_for": "exact production D replay"
+    "available": true,
+    "package_path": "data/packages/sequential-inputs-albedo-complete-v1/dynamic_ice/by_age/5000/ice_5000.tif"
   },
   "observer_labels_5000": {
     "available": true,
@@ -99,5 +99,23 @@
     "archive": "sequential-inputs-2026-12-18-v2.zip",
     "transfer_receipts": "data-packages/observer-labels-transfer.json",
     "validation": "data-packages/observer-labels-validation.json"
+  },
+  "dynamic_ice_all_39": {
+    "available": true,
+    "masks": 39,
+    "manifest": "data/packages/sequential-inputs-albedo-complete-v1/dynamic_ice/manifest.json"
+  },
+  "original_spatial_folds": {
+    "available": true,
+    "files": [
+      "data/packages/sequential-inputs-albedo-complete-v1/folds/fold_00.json",
+      "data/packages/sequential-inputs-albedo-complete-v1/folds/fold_01.json",
+      "data/packages/sequential-inputs-albedo-complete-v1/folds/fold_02.json"
+    ],
+    "geometry_sha256": [
+      "d8a2f71f9d59191fb3a5474c8fac9efa5293a6d42180d29061e21ea7c35f50ce",
+      "e7f083792207ddb85749689071402c8a42337ebb4695def5b3fee1440efe85e5",
+      "98d7fd1eb602c717a0af3d9bf2ea8df0cbcf799b1e382a6635db2f1047e4de3c"
+    ]
   }
 }

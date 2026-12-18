@@ -1,31 +1,32 @@
 # Downloadable input packages
 
-For the authoritative current status, archive names and missing counts, see
-[CURRENT_RELEASE.md](CURRENT_RELEASE.md). When Albedo is restored, the
-[recovery command](../docs/albedo_recovery.md) downloads, verifies and packages
-the remaining original ice/fold inputs in one operation.
+Both required data packages are now complete. The original ice cache and all
+three fold files were downloaded and verified, and the complete archive was
+installed locally. For current archive names and checksums, see
+[CURRENT_RELEASE.md](CURRENT_RELEASE.md) and [catalog.json](catalog.json).
+The [completed verification report](../provenance/albedo_recovery_completed.json)
+and [original server-file receipts](albedo-transfer.json) record the recovered inputs.
+The [recovery command](../docs/albedo_recovery.md) remains available for repeatable retrieval.
 
-Packages assembled before Albedo recovery: **2026-12-18-v2**. The shared archive remains at v1; the
-sequential archive is rebuilt at v2. ZIP files are built locally under
+Current release: **albedo-complete-v1**. The shared archive remains unchanged
+from 2026-12-18-v1. ZIP files are built locally under
 `dist/data-packages/` and are excluded from Git. This directory contains their
 trusted catalog, per-file manifests, metadata and exact missing-input inventory.
 
 | Package | Archive size | Status |
 |---|---:|---|
 | `shared-inputs-2026-12-18-v1.zip` | 3,469,398,731 bytes (3.47 GB) | Complete: five shared inputs. |
-| `sequential-inputs-2026-12-18-v2.zip` | 717,985,526 bytes (718 MB) | All 39 observer-label ages included; 42 other inputs still missing. |
+| `sequential-inputs-albedo-complete-v1.zip` | 730,495,206 bytes (730 MB) | Complete: 123 input files, all 39 ages and all three folds. |
 
 The shared package plus the snapshot files in this repository is sufficient to
-prepare/train the independent 5 ka example. The pre-recovery v2 sequential package
-contains all 39 corrected vote rasters and matching CSVs, the verified original middle fold, and the
-exact Natural Earth ZIP/source metadata. It is an author staging package, not a
-complete release of the manuscript's sequential inputs.
+prepare/train the independent 5 ka example. The complete sequential package adds
+all 39 corrected vote/CSV pairs, their registered dynamic-ice cache, all three
+original folds, and the exact Natural Earth export source. Pre-recovery v1/v2
+archives are retained locally as historical staging versions.
 
-See [MISSING_FILES.md](MISSING_FILES.md) for every absent label file, fold and
-ice-mask age, or [missing-files.json](missing-files.json) for machine-readable
-records. The real cached ice filenames cannot be known until its original
-manifest is supplied; the 39 required ages are listed individually without
-inventing filenames.
+There are no missing required inputs. [MISSING_FILES.md](MISSING_FILES.md) and
+[missing-files.json](missing-files.json) record that status. The per-file manifest
+preserves the original ice-cache filenames, including nested age directories.
 
 ## Install from the local archives
 
@@ -41,22 +42,22 @@ python tools/data_packages.py check --workflow snapshot
 
 The default extraction directories are `data/packages/shared-inputs/` and
 `data/packages/sequential-inputs/`, ignored by Git. Existing destinations are
-never overwritten. At least about 7 GB free space is needed to keep both the
-shared ZIP and its extracted files, before allocating space for training outputs.
+never overwritten. Allow about 8.5 GB to keep both current ZIPs and extracted
+datasets, before allocating space for training outputs or older versions.
 Archives use ZIP64 with stored entries; original GeoTIFF bytes and checksums are
 preserved without recompression or resampling.
 
-If the v1 sequential package is already installed, preserve it and install v2 in
-a new directory:
+If an older sequential package is already installed, preserve it and install
+the current complete package in a new directory:
 
 ```bash
-python tools/data_packages.py install --package sequential-inputs --archive dist/data-packages/sequential-inputs-2026-12-18-v2.zip --directory data/packages/sequential-inputs-2026-12-18-v2
-python tools/data_packages.py verify --package sequential-inputs --directory data/packages/sequential-inputs-2026-12-18-v2
+python tools/data_packages.py install --package sequential-inputs --directory data/packages/sequential-inputs-albedo-complete-v1
+python tools/data_packages.py verify --package sequential-inputs --directory data/packages/sequential-inputs-albedo-complete-v1
 ```
 
 Use that directory's `observer_labels/`, `dynamic_ice/` and `folds/` paths in
-workflow arguments. The repository catalog now verifies v2 sequential inputs;
-the old v1 archive and installation are retained as historical artifacts.
+workflow arguments. The repository catalog now verifies the complete sequential release;
+older archives and installations can be retained as historical artifacts.
 
 To recheck installed bytes:
 
