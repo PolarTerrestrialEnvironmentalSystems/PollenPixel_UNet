@@ -22,15 +22,20 @@ three-fold set remains an external required input.
 
 ## Prepare and check
 
+Install the [data packages](../../data-packages/README.md) and run
+`python tools/data_packages.py check --workflow validation` first. The current
+sequential staging archive is incomplete; all missing labels, cached ice and
+original folds must be supplied before running this workflow.
+
 From the repository root in the appropriate cluster environment:
 
 ```bash
 python workflows/sequential_spatial_validation/engine/sequential.py prepare \
   --suite /path/to/new-validation-suite \
-  --label-root /path/to/corrected-observer-labels \
-  --historical-inputs /path/to/shared-inputs \
-  --ice-manifest /path/to/verified-ice-cache/manifest.json \
-  --fold-dir /path/to/original-three-folds
+  --label-root data/packages/sequential-inputs/observer_labels \
+  --historical-inputs data/packages/shared-inputs \
+  --ice-manifest data/packages/sequential-inputs/dynamic_ice/manifest.json \
+  --fold-dir data/packages/sequential-inputs/folds
 python /path/to/new-validation-suite/control/sequential.py preflight --suite /path/to/new-validation-suite
 ```
 

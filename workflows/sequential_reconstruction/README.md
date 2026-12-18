@@ -27,15 +27,20 @@ Missing or incompatible sources stop the workflow. See
 
 ## Prepare and check
 
+Install the [data packages](../../data-packages/README.md) and run
+`python tools/data_packages.py check --workflow production` first. The current
+sequential staging archive is incomplete; the missing-file list must be resolved
+before this workflow can prepare all ages.
+
 Run from the repository root in the appropriate cluster environment. Use a new
 suite directory outside the source inputs:
 
 ```bash
 python workflows/sequential_reconstruction/engine/sequential.py prepare \
   --suite /path/to/new-production-suite \
-  --label-root /path/to/corrected-observer-labels \
-  --historical-inputs /path/to/shared-inputs \
-  --ice-manifest /path/to/verified-ice-cache/manifest.json
+  --label-root data/packages/sequential-inputs/observer_labels \
+  --historical-inputs data/packages/shared-inputs \
+  --ice-manifest data/packages/sequential-inputs/dynamic_ice/manifest.json
 python /path/to/new-production-suite/control/sequential.py preflight --suite /path/to/new-production-suite
 ```
 

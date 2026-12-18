@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "release": "2026-12-18-v1",
+  "packages": {
+    "shared-inputs": {
+      "manifest": "shared-inputs.manifest.json",
+      "manifest_receipt": {
+        "bytes": 2138,
+        "sha256": "6ed69e688757a6cfe2ce29be3db13344b9145db7baf730da55a40f6d13ec19d3"
+      },
+      "archive": {
+        "filename": "shared-inputs-2026-12-18-v1.zip",
+        "bytes": 3469398731,
+        "sha256": "40cc0b70110031a25beca5660bb62238a439ac314cbdb30817f0017bd19d8a53"
+      },
+      "download_url": null
+    },
+    "sequential-inputs": {
+      "manifest": "sequential-inputs.manifest.json",
+      "manifest_receipt": {
+        "bytes": 38667,
+        "sha256": "d21cb727c8078bfc2714dae71d3fed22d76800f5e52da4dc91a4c57770e7e78b"
+      },
+      "archive": {
+        "filename": "sequential-inputs-2026-12-18-v1.zip",
+        "bytes": 27747023,
+        "sha256": "3d66a44c53a40d123dba3bd30f2dc99a4dc99dd6cfaf2a51afb7e55ab3ca4604"
+      },
+      "download_url": null
+    }
+  }
+}

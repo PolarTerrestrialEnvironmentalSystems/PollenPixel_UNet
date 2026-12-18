@@ -1,0 +1,99 @@
+{
+  "paleo/modern/all_ENVI_ALA_masked.tif": {
+    "width": 18000,
+    "height": 8280,
+    "bands": 12,
+    "crs": "EPSG:4326",
+    "transform": [
+      0.0027777777777780004,
+      0.0,
+      -171.99999999999937,
+      0.0,
+      -0.002777777777777999,
+      72.0000000000048,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dtypes": [
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32",
+      "float32"
+    ],
+    "nodata": "NaN",
+    "band_descriptions": [
+      "CHELSA_bio1_1981-2010_V.2.1",
+      "CHELSA_bio10_1981-2010_V.2.1",
+      "CHELSA_bio11_1981-2010_V.2.1",
+      "CHELSA_bio12_1981-2010_V.2.1",
+      "CHELSA_bio18_1981-2010_V.2.1",
+      "CHELSA_bio19_1981-2010_V.2.1",
+      "CHELSA_bio4_1981-2010_V.2.1",
+      "CHELSA_bio7_1981-2010_V.2.1",
+      "CHELSA_gdd0_1981-2010_V.2.1",
+      "CHELSA_gdd10_1981-2010_V.2.1",
+      "CHELSA_gdd5_1981-2010_V.2.1",
+      "ETOPO1_Ice_g_geotiff"
+    ],
+    "compression": "Compression.lzw"
+  },
+  "paleo/modern/ALA_reclass.tif": {
+    "width": 18000,
+    "height": 8280,
+    "bands": 1,
+    "crs": "EPSG:4326",
+    "transform": [
+      0.0027777777777780004,
+      0.0,
+      -171.99999999999937,
+      0.0,
+      -0.002777777777778001,
+      71.99999999999858,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dtypes": [
+      "float32"
+    ],
+    "nodata": "NaN",
+    "band_descriptions": [
+      "C3S-LC-L4-LCCS-Map-300m-P1Y-2020-v2.1.1"
+    ],
+    "compression": "Compression.lzw"
+  },
+  "paleo/modern/water_mask.tif": {
+    "width": 18000,
+    "height": 8280,
+    "bands": 1,
+    "crs": "EPSG:4326",
+    "transform": [
+      0.0027777777777780004,
+      0.0,
+      -171.99999999999937,
+      0.0,
+      -0.002777777777778001,
+      71.99999999999858,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dtypes": [
+      "float32"
+    ],
+    "nodata": "NaN",
+    "band_descriptions": [
+      "C3S-LC-L4-LCCS-Map-300m-P1Y-2020-v2.1.1"
+    ],
+    "compression": "Compression.lzw"
+  }
+}

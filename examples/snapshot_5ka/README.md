@@ -16,6 +16,11 @@ production map or the spatial fold maps.
 
 ## Shared inputs outside Git
 
+The complete shared-input ZIP is prepared. Follow the
+[package installation guide](../../data-packages/README.md), then use
+`--historical-inputs data/packages/shared-inputs` from the repository root.
+No source-server mount or parent-workspace directory is needed after installation.
+
 Supply a directory with these five files and this layout:
 
 ```text

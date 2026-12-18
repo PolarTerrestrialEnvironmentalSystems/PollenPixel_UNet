@@ -7,3 +7,6 @@
 # Scientific source snapshots are byte-preserved for SHA-256 verification.
 workflows/** -text
 examples/snapshot_5ka/engine/** -text
+# These input/provenance files also have frozen byte-level receipts.
+examples/snapshot_5ka/data/** -text
+provenance/natural_earth_source.json -text

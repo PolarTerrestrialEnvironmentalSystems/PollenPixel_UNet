@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def excluded(path):
     parts = path.relative_to(ROOT).parts
-    return parts[0] in ('data', 'runs', '.git') or '__pycache__' in parts
+    return parts[0] in ('data', 'runs', 'dist', '.git') or '__pycache__' in parts
 
 
 def main():

@@ -40,7 +40,7 @@ The [5 ka snapshot](examples/snapshot_5ka/README.md) needs no preceding timeslic
 or trained checkpoint. From the repository root:
 
 ```bash
-python examples/snapshot_5ka/run.py prepare --historical-inputs /path/to/shared-inputs --suite runs/5ka-snapshot
+python examples/snapshot_5ka/run.py prepare --historical-inputs data/packages/shared-inputs --suite runs/5ka-snapshot
 python examples/snapshot_5ka/run.py preflight --suite runs/5ka-snapshot
 python examples/snapshot_5ka/run.py run --suite runs/5ka-snapshot --device cuda
 ```
@@ -68,10 +68,27 @@ requested one A100 and 64 GB host RAM per fit; the full-grid probability cube
 alone uses about 9 GB. Archived cluster launchers include original account and
 environment paths; review those for your system before submission.
 
-## Data and availability
+## Data packages and availability
+
+Two local ZIP packages and checksum manifests are prepared. See the
+[installation/download guide](data-packages/README.md) and
+[exact missing-file list](data-packages/MISSING_FILES.md). The shared package is
+complete; the sequential package currently lacks 118 required inputs and is
+explicitly marked incomplete. Public hosting URLs are not yet configured.
+
+```bash
+python tools/data_packages.py list
+python tools/data_packages.py install --package shared-inputs --archive dist/data-packages/shared-inputs-2026-12-18-v1.zip
+python tools/data_packages.py check --workflow snapshot
+```
+
+Use `--historical-inputs data/packages/shared-inputs` for the snapshot after
+installation. Download, extraction and verification use only Python's standard
+library; model training uses the environment described above.
 
 Large data belong in `data/` (ignored by Git) and a separate research data archive.
-The 3.4 GB predictor raster and original modern map remain outside this repo.
+The 3.4 GB predictor raster and original modern map are in the shared ZIP,
+outside Git.
 Included files comprise the 26 MB corrected 5 ka votes, example masks, production
 reference maps, code and provenance. Every repository file is below 45 MiB.
 

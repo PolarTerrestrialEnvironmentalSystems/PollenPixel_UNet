@@ -1,5 +1,11 @@
 # Inputs for the manuscript workflows and smaller examples
 
+Prepared archives, download/verification commands and exact inventories are in
+[data-packages/](../data-packages/README.md). The shared package is complete.
+The sequential staging package includes five available files and explicitly
+lists [118 missing inputs](../data-packages/MISSING_FILES.md). Its public URL
+is not yet assigned; local archive installation is supported now.
+
 ## Full sequential reconstruction and spatial validation
 
 The [production D chain](../workflows/sequential_reconstruction/README.md) and
